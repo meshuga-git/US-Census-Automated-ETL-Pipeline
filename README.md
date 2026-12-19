@@ -1,4 +1,4 @@
-# CensusETL M3
+# CensusETL
 
 Acquire, standardize, audit, and maintain historical U.S. Census data locally
 with **Python 3.11**, DuckDB, Parquet, and CSV. Version **1.0.0** delivers data acquisition, analytical pipeline, acceptance reports, source replay audits, verified backup and restore, and unattended job tools. The application
