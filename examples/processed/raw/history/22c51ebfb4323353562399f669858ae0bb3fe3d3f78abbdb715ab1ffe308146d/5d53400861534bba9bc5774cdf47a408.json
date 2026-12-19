@@ -1,0 +1,27 @@
+{
+  "attempts": 1,
+  "byte_count": 1075332,
+  "context": {
+    "dataset": "acs/acs1",
+    "evidence_type": "live",
+    "release_year": 2023,
+    "source_mode": "network"
+  },
+  "event_id": "5d53400861534bba9bc5774cdf47a408",
+  "fetched_at": "2026-12-19T09:10:21.003004+00:00",
+  "kind": "bulk_geography_metadata",
+  "object_path": "raw/objects/d0/d0e8ca5b28243016f89cb20588675ff6ace83cac503cf0273ec3f2ee7f9fcb62.bin",
+  "previous_sha256": null,
+  "request_id": "22c51ebfb4323353562399f669858ae0bb3fe3d3f78abbdb715ab1ffe308146d",
+  "response_headers": {
+    "content-length": "1075332",
+    "content-type": "text/plain",
+    "date": "Sat, 19 Dec 2026 09:10:20 GMT",
+    "last-modified": "Fri, 09 Aug 2024 23:35:00 GMT"
+  },
+  "revision": 1,
+  "schema_version": 1,
+  "sha256": "d0e8ca5b28243016f89cb20588675ff6ace83cac503cf0273ec3f2ee7f9fcb62",
+  "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/documentation/Geos20231YR.txt",
+  "status": 200
+}
