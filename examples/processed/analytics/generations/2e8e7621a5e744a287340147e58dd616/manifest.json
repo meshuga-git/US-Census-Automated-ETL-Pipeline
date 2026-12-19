@@ -1,0 +1,53 @@
+{
+  "application_version": "0.2.0",
+  "changes": {
+    "deleted": 0,
+    "inserted": 26,
+    "unchanged": 0,
+    "updated": 0
+  },
+  "created_at": "2026-12-19T09:12:19.446744+00:00",
+  "evidence_type": "live",
+  "files": {
+    "csv": "analytics/generations/2e8e7621a5e744a287340147e58dd616/observations.csv",
+    "database": "analytics/generations/2e8e7621a5e744a287340147e58dd616/census.duckdb",
+    "parquet": "analytics/generations/2e8e7621a5e744a287340147e58dd616/observations.parquet",
+    "quality": "analytics/generations/2e8e7621a5e744a287340147e58dd616/quality.json",
+    "schema": "analytics/generations/2e8e7621a5e744a287340147e58dd616/schema.json",
+    "source_manifest": "analytics/generations/2e8e7621a5e744a287340147e58dd616/source-manifest.json"
+  },
+  "fingerprint": "0423e46a0cfd90f0e64bfed4ba11bbf9503a7f3f65e226073cf9e6f61e50d2f4",
+  "generation_id": "2e8e7621a5e744a287340147e58dd616",
+  "hashes": {
+    "csv": {
+      "byte_count": 68351,
+      "sha256": "19380543d971f5bff5e2e273801dfa81e0f4906ae2ad8c58b8040b1f2fb281fa"
+    },
+    "database": {
+      "byte_count": 2371584,
+      "sha256": "70798a29970d65a1187c180d9e8d350e87039775528d6aa9a71af0403caaf613"
+    },
+    "parquet": {
+      "byte_count": 24056,
+      "sha256": "3e8e8bb724298d24e0c1d87b99d58cf3caaf43005cadf5987bb20d2a3c5b8b7a"
+    },
+    "quality": {
+      "byte_count": 794,
+      "sha256": "d73ad70f9844bd285dbd6b877e1b6521bccbbd1419bbb9eb128c8ef679596e81"
+    },
+    "schema": {
+      "byte_count": 3765,
+      "sha256": "57df64fd657cddc6f5347ab223500bb8587375526f78258d1b9ac237b0d618ee"
+    },
+    "source_manifest": {
+      "byte_count": 69886,
+      "sha256": "51e9022a430a05cca2f0725d567bba6a8dd1cc74e0764171baaec66565800a7c"
+    }
+  },
+  "previous_generation_id": null,
+  "row_count": 26,
+  "row_digest": "415348ece42616ea2d043179a10e38f4dda9e3b7481aea6b899414a4b57eae7b",
+  "schema_version": 1,
+  "source_run_id": "9afb7f7074d84e8494fbadb4bd888bc5",
+  "status": "published"
+}

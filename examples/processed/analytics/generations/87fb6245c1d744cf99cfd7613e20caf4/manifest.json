@@ -1,0 +1,53 @@
+{
+  "application_version": "0.2.0",
+  "changes": {
+    "deleted": 0,
+    "inserted": 26,
+    "unchanged": 26,
+    "updated": 0
+  },
+  "created_at": "2026-12-19T09:13:45.627387+00:00",
+  "evidence_type": "live",
+  "files": {
+    "csv": "analytics/generations/87fb6245c1d744cf99cfd7613e20caf4/observations.csv",
+    "database": "analytics/generations/87fb6245c1d744cf99cfd7613e20caf4/census.duckdb",
+    "parquet": "analytics/generations/87fb6245c1d744cf99cfd7613e20caf4/observations.parquet",
+    "quality": "analytics/generations/87fb6245c1d744cf99cfd7613e20caf4/quality.json",
+    "schema": "analytics/generations/87fb6245c1d744cf99cfd7613e20caf4/schema.json",
+    "source_manifest": "analytics/generations/87fb6245c1d744cf99cfd7613e20caf4/source-manifest.json"
+  },
+  "fingerprint": "6a126f50bc0167bfb7eb88df84d40926452ce66206b7e4aa1962936c60787a48",
+  "generation_id": "87fb6245c1d744cf99cfd7613e20caf4",
+  "hashes": {
+    "csv": {
+      "byte_count": 136030,
+      "sha256": "91bffa75dec8791da3e9a7453282b2f5b77be6ece24d8e91991ab84b7e846266"
+    },
+    "database": {
+      "byte_count": 4206592,
+      "sha256": "be02a6d9b61b99c4927342e0096b52410c4128b82f80483a1ed60a842e076816"
+    },
+    "parquet": {
+      "byte_count": 29263,
+      "sha256": "fc65576b8b413879664bb5677128e690219752e0ffbe7caa65c498db87b5bb26"
+    },
+    "quality": {
+      "byte_count": 796,
+      "sha256": "fac5c6c548b1608b0efba4d487cdd97c7ec304cd6c7786b9a39378818e8ea9a5"
+    },
+    "schema": {
+      "byte_count": 3765,
+      "sha256": "57df64fd657cddc6f5347ab223500bb8587375526f78258d1b9ac237b0d618ee"
+    },
+    "source_manifest": {
+      "byte_count": 138395,
+      "sha256": "3005ef00cf62996ea1a8259fcac8b92402cab313c95d23a2aad42a88eb60f83c"
+    }
+  },
+  "previous_generation_id": "2e8e7621a5e744a287340147e58dd616",
+  "row_count": 52,
+  "row_digest": "83eeafb0a529f8f30f2968a62678d9905557e69bf1fb5003c2c6d0fcdb69715d",
+  "schema_version": 1,
+  "source_run_id": "ed7d0d4ce8e24b86ae026c884237063c",
+  "status": "published"
+}

@@ -1,0 +1,200 @@
+{
+  "boundary_harmonization": "none; geography_reference_year is the dataset vintage",
+  "columns": [
+    {
+      "name": "observation_id",
+      "sql_type": "VARCHAR"
+    },
+    {
+      "name": "record_hash",
+      "sql_type": "VARCHAR"
+    },
+    {
+      "name": "dataset",
+      "sql_type": "VARCHAR"
+    },
+    {
+      "name": "release_year",
+      "sql_type": "INTEGER"
+    },
+    {
+      "name": "period_start_year",
+      "sql_type": "INTEGER"
+    },
+    {
+      "name": "period_end_year",
+      "sql_type": "INTEGER"
+    },
+    {
+      "name": "period_kind",
+      "sql_type": "VARCHAR"
+    },
+    {
+      "name": "reference_date",
+      "sql_type": "VARCHAR"
+    },
+    {
+      "name": "geography_level",
+      "sql_type": "VARCHAR"
+    },
+    {
+      "name": "summary_level",
+      "sql_type": "VARCHAR"
+    },
+    {
+      "name": "state_fips",
+      "sql_type": "VARCHAR"
+    },
+    {
+      "name": "county_fips",
+      "sql_type": "VARCHAR"
+    },
+    {
+      "name": "place_fips",
+      "sql_type": "VARCHAR"
+    },
+    {
+      "name": "county_subdivision_fips",
+      "sql_type": "VARCHAR"
+    },
+    {
+      "name": "geoid",
+      "sql_type": "VARCHAR"
+    },
+    {
+      "name": "census_geoid",
+      "sql_type": "VARCHAR"
+    },
+    {
+      "name": "source_geoid",
+      "sql_type": "VARCHAR"
+    },
+    {
+      "name": "geography_name",
+      "sql_type": "VARCHAR"
+    },
+    {
+      "name": "geography_reference_year",
+      "sql_type": "INTEGER"
+    },
+    {
+      "name": "boundary_harmonized",
+      "sql_type": "BOOLEAN"
+    },
+    {
+      "name": "variable_id",
+      "sql_type": "VARCHAR"
+    },
+    {
+      "name": "table_id",
+      "sql_type": "VARCHAR"
+    },
+    {
+      "name": "label",
+      "sql_type": "VARCHAR"
+    },
+    {
+      "name": "concept",
+      "sql_type": "VARCHAR"
+    },
+    {
+      "name": "universe",
+      "sql_type": "VARCHAR"
+    },
+    {
+      "name": "topic",
+      "sql_type": "VARCHAR"
+    },
+    {
+      "name": "unit",
+      "sql_type": "VARCHAR"
+    },
+    {
+      "name": "dollar_basis_year",
+      "sql_type": "INTEGER"
+    },
+    {
+      "name": "estimate",
+      "sql_type": "DECIMAL(38,9)"
+    },
+    {
+      "name": "moe",
+      "sql_type": "DECIMAL(38,9)"
+    },
+    {
+      "name": "moe_confidence_level",
+      "sql_type": "DECIMAL(38,9)"
+    },
+    {
+      "name": "estimate_status",
+      "sql_type": "VARCHAR"
+    },
+    {
+      "name": "moe_status",
+      "sql_type": "VARCHAR"
+    },
+    {
+      "name": "raw_estimate",
+      "sql_type": "VARCHAR"
+    },
+    {
+      "name": "raw_moe",
+      "sql_type": "VARCHAR"
+    },
+    {
+      "name": "estimate_annotation",
+      "sql_type": "VARCHAR"
+    },
+    {
+      "name": "moe_annotation",
+      "sql_type": "VARCHAR"
+    },
+    {
+      "name": "bound_value",
+      "sql_type": "DECIMAL(38,9)"
+    },
+    {
+      "name": "bound_direction",
+      "sql_type": "VARCHAR"
+    },
+    {
+      "name": "quality_flags_json",
+      "sql_type": "VARCHAR"
+    },
+    {
+      "name": "source_refs_json",
+      "sql_type": "VARCHAR"
+    },
+    {
+      "name": "source_methods",
+      "sql_type": "VARCHAR"
+    },
+    {
+      "name": "evidence_type",
+      "sql_type": "VARCHAR"
+    }
+  ],
+  "csv": {
+    "allow_quoted_nulls": false,
+    "delimiter": ",",
+    "encoding": "UTF-8",
+    "header": true,
+    "null_string": "\\N",
+    "quote_all_non_null_values": true
+  },
+  "decimal_precision": 38,
+  "decimal_scale": 9,
+  "geographic_identifiers": "strings; leading zeroes are significant",
+  "nulls": "preserve status and original scalar fields beside numeric nulls",
+  "observation_identity": [
+    "dataset",
+    "release_year",
+    "geography_level",
+    "geoid",
+    "variable_id"
+  ],
+  "primary_key": [
+    "observation_id"
+  ],
+  "schema_version": 1
+}

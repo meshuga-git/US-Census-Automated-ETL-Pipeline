@@ -1,0 +1,31 @@
+{
+  "acquisition_warnings": [],
+  "adapter_counts": {
+    "bulk_source_rows_selected": 48,
+    "filtered_bulk_geographies": 42875,
+    "unsupported_bulk_geographies": 151444
+  },
+  "duplicates_collapsed": 0,
+  "empty_snapshot_allowed": false,
+  "estimate_status_counts": {
+    "valid": 52
+  },
+  "evidence_type": "live",
+  "input_cell_count": 52,
+  "moe_status_counts": {
+    "valid": 52
+  },
+  "numeric_precision": "DECIMAL(38,9), no value rounding",
+  "observation_count": 52,
+  "publication": {
+    "deleted": 0,
+    "inserted": 26,
+    "unchanged": 26,
+    "updated": 0
+  },
+  "quality_flag_counts": {},
+  "source_mode": "network",
+  "source_run_id": "ed7d0d4ce8e24b86ae026c884237063c",
+  "status_count_denominator": "observation_count (unique observations)",
+  "transform_version": "m2.1"
+}
