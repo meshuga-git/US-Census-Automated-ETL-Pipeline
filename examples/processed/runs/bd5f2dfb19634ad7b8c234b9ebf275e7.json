@@ -1,0 +1,1902 @@
+{
+  "application_version": "0.2.0",
+  "artifacts": [
+    {
+      "cached": false,
+      "record": {
+        "attempts": 1,
+        "byte_count": 235564,
+        "context": {
+          "dataset": "acs/acs1",
+          "evidence_type": "live",
+          "group": "B01003",
+          "release_year": 2023,
+          "source_mode": "network"
+        },
+        "event_id": "c3ea78a7c7ca4047bf71b998cbb8c565",
+        "fetched_at": "2026-12-19T09:10:17.778662+00:00",
+        "kind": "variable_metadata",
+        "object_path": "raw/objects/89/894e1034494facbfa3eaf030d90ee67f3a3569a19c78eefa243808491c89366a.bin",
+        "previous_sha256": null,
+        "request_id": "696d1e498d8b442470a53fe1852adb26e9676216370e218a58ff642289e2a974",
+        "response_headers": {
+          "content-type": "application/json;charset=utf-8",
+          "date": "Sat, 19 Dec 2026 09:10:17 GMT"
+        },
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "894e1034494facbfa3eaf030d90ee67f3a3569a19c78eefa243808491c89366a",
+        "source_url": "https://api.census.gov/data/2023/acs/acs1/groups/B01003.json",
+        "status": 200
+      },
+      "selection_context": {
+        "dataset": "acs/acs1",
+        "group": "B01003",
+        "release_year": 2023
+      }
+    },
+    {
+      "cached": false,
+      "record": {
+        "attempts": 1,
+        "byte_count": 1075332,
+        "context": {
+          "dataset": "acs/acs1",
+          "evidence_type": "live",
+          "release_year": 2023,
+          "source_mode": "network"
+        },
+        "event_id": "5d53400861534bba9bc5774cdf47a408",
+        "fetched_at": "2026-12-19T09:10:21.003004+00:00",
+        "kind": "bulk_geography_metadata",
+        "object_path": "raw/objects/d0/d0e8ca5b28243016f89cb20588675ff6ace83cac503cf0273ec3f2ee7f9fcb62.bin",
+        "previous_sha256": null,
+        "request_id": "22c51ebfb4323353562399f669858ae0bb3fe3d3f78abbdb715ab1ffe308146d",
+        "response_headers": {
+          "content-length": "1075332",
+          "content-type": "text/plain",
+          "date": "Sat, 19 Dec 2026 09:10:20 GMT",
+          "last-modified": "Fri, 09 Aug 2024 23:35:00 GMT"
+        },
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "d0e8ca5b28243016f89cb20588675ff6ace83cac503cf0273ec3f2ee7f9fcb62",
+        "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/documentation/Geos20231YR.txt",
+        "status": 200
+      },
+      "selection_context": {
+        "dataset": "acs/acs1",
+        "release_year": 2023
+      }
+    },
+    {
+      "cached": false,
+      "record": {
+        "attempts": 1,
+        "byte_count": 245692,
+        "context": {
+          "dataset": "acs/acs1",
+          "evidence_type": "live",
+          "group": "B11001",
+          "release_year": 2023,
+          "source_mode": "network"
+        },
+        "event_id": "630d4d897232496eaa5c45ea09603566",
+        "fetched_at": "2026-12-19T09:10:24.158350+00:00",
+        "kind": "variable_metadata",
+        "object_path": "raw/objects/0f/0f796d93d549ae635025650904f91515404b1d5b6f2f89a10b0051e426ecef34.bin",
+        "previous_sha256": null,
+        "request_id": "4d45b357efba48cea79cd67ea426f363866ecdbdd366178e86519b4a64893b9f",
+        "response_headers": {
+          "content-type": "application/json;charset=utf-8",
+          "date": "Sat, 19 Dec 2026 09:10:24 GMT"
+        },
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "0f796d93d549ae635025650904f91515404b1d5b6f2f89a10b0051e426ecef34",
+        "source_url": "https://api.census.gov/data/2023/acs/acs1/groups/B11001.json",
+        "status": 200
+      },
+      "selection_context": {
+        "dataset": "acs/acs1",
+        "group": "B11001",
+        "release_year": 2023
+      }
+    },
+    {
+      "cached": true,
+      "record": {
+        "attempts": 1,
+        "byte_count": 1075332,
+        "context": {
+          "dataset": "acs/acs1",
+          "evidence_type": "live",
+          "release_year": 2023,
+          "source_mode": "network"
+        },
+        "event_id": "5d53400861534bba9bc5774cdf47a408",
+        "fetched_at": "2026-12-19T09:10:21.003004+00:00",
+        "kind": "bulk_geography_metadata",
+        "object_path": "raw/objects/d0/d0e8ca5b28243016f89cb20588675ff6ace83cac503cf0273ec3f2ee7f9fcb62.bin",
+        "previous_sha256": null,
+        "request_id": "22c51ebfb4323353562399f669858ae0bb3fe3d3f78abbdb715ab1ffe308146d",
+        "response_headers": {
+          "content-length": "1075332",
+          "content-type": "text/plain",
+          "date": "Sat, 19 Dec 2026 09:10:20 GMT",
+          "last-modified": "Fri, 09 Aug 2024 23:35:00 GMT"
+        },
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "d0e8ca5b28243016f89cb20588675ff6ace83cac503cf0273ec3f2ee7f9fcb62",
+        "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/documentation/Geos20231YR.txt",
+        "status": 200
+      },
+      "selection_context": {
+        "dataset": "acs/acs1",
+        "release_year": 2023
+      }
+    },
+    {
+      "cached": false,
+      "record": {
+        "attempts": 1,
+        "byte_count": 236100,
+        "context": {
+          "dataset": "acs/acs1",
+          "evidence_type": "live",
+          "group": "B19013",
+          "release_year": 2023,
+          "source_mode": "network"
+        },
+        "event_id": "1b802851de4f4f62abbf67522a56bb70",
+        "fetched_at": "2026-12-19T09:10:29.594365+00:00",
+        "kind": "variable_metadata",
+        "object_path": "raw/objects/7e/7ea8c66680707d51a16a3345128ee8e573a64a2f912905c0350345e086fa2c4b.bin",
+        "previous_sha256": null,
+        "request_id": "3862d5d01044ec002a77de0a5de13d937f11224eee6184893eff4fa886939d18",
+        "response_headers": {
+          "content-type": "application/json;charset=utf-8",
+          "date": "Sat, 19 Dec 2026 09:10:29 GMT"
+        },
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "7ea8c66680707d51a16a3345128ee8e573a64a2f912905c0350345e086fa2c4b",
+        "source_url": "https://api.census.gov/data/2023/acs/acs1/groups/B19013.json",
+        "status": 200
+      },
+      "selection_context": {
+        "dataset": "acs/acs1",
+        "group": "B19013",
+        "release_year": 2023
+      }
+    },
+    {
+      "cached": true,
+      "record": {
+        "attempts": 1,
+        "byte_count": 1075332,
+        "context": {
+          "dataset": "acs/acs1",
+          "evidence_type": "live",
+          "release_year": 2023,
+          "source_mode": "network"
+        },
+        "event_id": "5d53400861534bba9bc5774cdf47a408",
+        "fetched_at": "2026-12-19T09:10:21.003004+00:00",
+        "kind": "bulk_geography_metadata",
+        "object_path": "raw/objects/d0/d0e8ca5b28243016f89cb20588675ff6ace83cac503cf0273ec3f2ee7f9fcb62.bin",
+        "previous_sha256": null,
+        "request_id": "22c51ebfb4323353562399f669858ae0bb3fe3d3f78abbdb715ab1ffe308146d",
+        "response_headers": {
+          "content-length": "1075332",
+          "content-type": "text/plain",
+          "date": "Sat, 19 Dec 2026 09:10:20 GMT",
+          "last-modified": "Fri, 09 Aug 2024 23:35:00 GMT"
+        },
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "d0e8ca5b28243016f89cb20588675ff6ace83cac503cf0273ec3f2ee7f9fcb62",
+        "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/documentation/Geos20231YR.txt",
+        "status": 200
+      },
+      "selection_context": {
+        "dataset": "acs/acs1",
+        "release_year": 2023
+      }
+    },
+    {
+      "cached": false,
+      "record": {
+        "attempts": 1,
+        "byte_count": 256548,
+        "context": {
+          "dataset": "acs/acs1",
+          "evidence_type": "live",
+          "group": "B19001",
+          "release_year": 2023,
+          "source_mode": "network"
+        },
+        "event_id": "baa92ac2d95b4cd687ec61e7a304a3f2",
+        "fetched_at": "2026-12-19T09:10:32.538376+00:00",
+        "kind": "variable_metadata",
+        "object_path": "raw/objects/6a/6a4cddd615efaa6cbb3276985b56e429d0a514f74fe8f4dfae76acc56abbde87.bin",
+        "previous_sha256": null,
+        "request_id": "6bf970d5fcf2f15a17232210450565d4151a25e1b32f49b7dab6dbf82353cc82",
+        "response_headers": {
+          "content-type": "application/json;charset=utf-8",
+          "date": "Sat, 19 Dec 2026 09:10:32 GMT"
+        },
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "6a4cddd615efaa6cbb3276985b56e429d0a514f74fe8f4dfae76acc56abbde87",
+        "source_url": "https://api.census.gov/data/2023/acs/acs1/groups/B19001.json",
+        "status": 200
+      },
+      "selection_context": {
+        "dataset": "acs/acs1",
+        "group": "B19001",
+        "release_year": 2023
+      }
+    },
+    {
+      "cached": true,
+      "record": {
+        "attempts": 1,
+        "byte_count": 1075332,
+        "context": {
+          "dataset": "acs/acs1",
+          "evidence_type": "live",
+          "release_year": 2023,
+          "source_mode": "network"
+        },
+        "event_id": "5d53400861534bba9bc5774cdf47a408",
+        "fetched_at": "2026-12-19T09:10:21.003004+00:00",
+        "kind": "bulk_geography_metadata",
+        "object_path": "raw/objects/d0/d0e8ca5b28243016f89cb20588675ff6ace83cac503cf0273ec3f2ee7f9fcb62.bin",
+        "previous_sha256": null,
+        "request_id": "22c51ebfb4323353562399f669858ae0bb3fe3d3f78abbdb715ab1ffe308146d",
+        "response_headers": {
+          "content-length": "1075332",
+          "content-type": "text/plain",
+          "date": "Sat, 19 Dec 2026 09:10:20 GMT",
+          "last-modified": "Fri, 09 Aug 2024 23:35:00 GMT"
+        },
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "d0e8ca5b28243016f89cb20588675ff6ace83cac503cf0273ec3f2ee7f9fcb62",
+        "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/documentation/Geos20231YR.txt",
+        "status": 200
+      },
+      "selection_context": {
+        "dataset": "acs/acs1",
+        "release_year": 2023
+      }
+    },
+    {
+      "cached": false,
+      "record": {
+        "attempts": 1,
+        "byte_count": 287088,
+        "context": {
+          "dataset": "acs/acs1",
+          "evidence_type": "live",
+          "group": "B01001",
+          "release_year": 2023,
+          "source_mode": "network"
+        },
+        "event_id": "4e6e3fae2ec442a8ac64ef37e10e3f1f",
+        "fetched_at": "2026-12-19T09:10:35.422452+00:00",
+        "kind": "variable_metadata",
+        "object_path": "raw/objects/42/42f7fe01830e37c9016de900487668d05cb1bbbbbcce816e7254e913c108df34.bin",
+        "previous_sha256": null,
+        "request_id": "e9800f0e78101981edec330b869b59dd2e0af885a9ad7240746f11fa4a15ce79",
+        "response_headers": {
+          "content-type": "application/json;charset=utf-8",
+          "date": "Sat, 19 Dec 2026 09:10:35 GMT"
+        },
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "42f7fe01830e37c9016de900487668d05cb1bbbbbcce816e7254e913c108df34",
+        "source_url": "https://api.census.gov/data/2023/acs/acs1/groups/B01001.json",
+        "status": 200
+      },
+      "selection_context": {
+        "dataset": "acs/acs1",
+        "group": "B01001",
+        "release_year": 2023
+      }
+    },
+    {
+      "cached": true,
+      "record": {
+        "attempts": 1,
+        "byte_count": 1075332,
+        "context": {
+          "dataset": "acs/acs1",
+          "evidence_type": "live",
+          "release_year": 2023,
+          "source_mode": "network"
+        },
+        "event_id": "5d53400861534bba9bc5774cdf47a408",
+        "fetched_at": "2026-12-19T09:10:21.003004+00:00",
+        "kind": "bulk_geography_metadata",
+        "object_path": "raw/objects/d0/d0e8ca5b28243016f89cb20588675ff6ace83cac503cf0273ec3f2ee7f9fcb62.bin",
+        "previous_sha256": null,
+        "request_id": "22c51ebfb4323353562399f669858ae0bb3fe3d3f78abbdb715ab1ffe308146d",
+        "response_headers": {
+          "content-length": "1075332",
+          "content-type": "text/plain",
+          "date": "Sat, 19 Dec 2026 09:10:20 GMT",
+          "last-modified": "Fri, 09 Aug 2024 23:35:00 GMT"
+        },
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "d0e8ca5b28243016f89cb20588675ff6ace83cac503cf0273ec3f2ee7f9fcb62",
+        "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/documentation/Geos20231YR.txt",
+        "status": 200
+      },
+      "selection_context": {
+        "dataset": "acs/acs1",
+        "release_year": 2023
+      }
+    },
+    {
+      "cached": false,
+      "record": {
+        "attempts": 1,
+        "byte_count": 237776,
+        "context": {
+          "dataset": "acs/acs1",
+          "evidence_type": "live",
+          "group": "B01002",
+          "release_year": 2023,
+          "source_mode": "network"
+        },
+        "event_id": "3e38e410fbe640bd924765a5b8120ecd",
+        "fetched_at": "2026-12-19T09:10:38.202822+00:00",
+        "kind": "variable_metadata",
+        "object_path": "raw/objects/af/af8673c99bb39127329b5f8199cc0392c0a9d1d04f08ba59e47ec40c4a248c63.bin",
+        "previous_sha256": null,
+        "request_id": "7daab4a67ba63dbf7fd490362ec819dad5683edbfd30e24711f945879f390eed",
+        "response_headers": {
+          "content-type": "application/json;charset=utf-8",
+          "date": "Sat, 19 Dec 2026 09:10:38 GMT"
+        },
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "af8673c99bb39127329b5f8199cc0392c0a9d1d04f08ba59e47ec40c4a248c63",
+        "source_url": "https://api.census.gov/data/2023/acs/acs1/groups/B01002.json",
+        "status": 200
+      },
+      "selection_context": {
+        "dataset": "acs/acs1",
+        "group": "B01002",
+        "release_year": 2023
+      }
+    },
+    {
+      "cached": true,
+      "record": {
+        "attempts": 1,
+        "byte_count": 1075332,
+        "context": {
+          "dataset": "acs/acs1",
+          "evidence_type": "live",
+          "release_year": 2023,
+          "source_mode": "network"
+        },
+        "event_id": "5d53400861534bba9bc5774cdf47a408",
+        "fetched_at": "2026-12-19T09:10:21.003004+00:00",
+        "kind": "bulk_geography_metadata",
+        "object_path": "raw/objects/d0/d0e8ca5b28243016f89cb20588675ff6ace83cac503cf0273ec3f2ee7f9fcb62.bin",
+        "previous_sha256": null,
+        "request_id": "22c51ebfb4323353562399f669858ae0bb3fe3d3f78abbdb715ab1ffe308146d",
+        "response_headers": {
+          "content-length": "1075332",
+          "content-type": "text/plain",
+          "date": "Sat, 19 Dec 2026 09:10:20 GMT",
+          "last-modified": "Fri, 09 Aug 2024 23:35:00 GMT"
+        },
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "d0e8ca5b28243016f89cb20588675ff6ace83cac503cf0273ec3f2ee7f9fcb62",
+        "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/documentation/Geos20231YR.txt",
+        "status": 200
+      },
+      "selection_context": {
+        "dataset": "acs/acs1",
+        "release_year": 2023
+      }
+    },
+    {
+      "cached": false,
+      "record": {
+        "attempts": 1,
+        "byte_count": 266984,
+        "context": {
+          "dataset": "acs/acs1",
+          "evidence_type": "live",
+          "group": "B15003",
+          "release_year": 2023,
+          "source_mode": "network"
+        },
+        "event_id": "bb5ce1a0f06f430297e71fe217f5fcb3",
+        "fetched_at": "2026-12-19T09:10:41.788046+00:00",
+        "kind": "variable_metadata",
+        "object_path": "raw/objects/ae/aeb0cb824dfaf5f7117204ff71f3662b1636eade4eaacd26bae913e61c6368a7.bin",
+        "previous_sha256": null,
+        "request_id": "9a364a013df52cea4b6f3e3c044dff9eb1e632c36b6fd18959f476603e6c0a2c",
+        "response_headers": {
+          "content-type": "application/json;charset=utf-8",
+          "date": "Sat, 19 Dec 2026 09:10:41 GMT"
+        },
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "aeb0cb824dfaf5f7117204ff71f3662b1636eade4eaacd26bae913e61c6368a7",
+        "source_url": "https://api.census.gov/data/2023/acs/acs1/groups/B15003.json",
+        "status": 200
+      },
+      "selection_context": {
+        "dataset": "acs/acs1",
+        "group": "B15003",
+        "release_year": 2023
+      }
+    },
+    {
+      "cached": true,
+      "record": {
+        "attempts": 1,
+        "byte_count": 1075332,
+        "context": {
+          "dataset": "acs/acs1",
+          "evidence_type": "live",
+          "release_year": 2023,
+          "source_mode": "network"
+        },
+        "event_id": "5d53400861534bba9bc5774cdf47a408",
+        "fetched_at": "2026-12-19T09:10:21.003004+00:00",
+        "kind": "bulk_geography_metadata",
+        "object_path": "raw/objects/d0/d0e8ca5b28243016f89cb20588675ff6ace83cac503cf0273ec3f2ee7f9fcb62.bin",
+        "previous_sha256": null,
+        "request_id": "22c51ebfb4323353562399f669858ae0bb3fe3d3f78abbdb715ab1ffe308146d",
+        "response_headers": {
+          "content-length": "1075332",
+          "content-type": "text/plain",
+          "date": "Sat, 19 Dec 2026 09:10:20 GMT",
+          "last-modified": "Fri, 09 Aug 2024 23:35:00 GMT"
+        },
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "d0e8ca5b28243016f89cb20588675ff6ace83cac503cf0273ec3f2ee7f9fcb62",
+        "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/documentation/Geos20231YR.txt",
+        "status": 200
+      },
+      "selection_context": {
+        "dataset": "acs/acs1",
+        "release_year": 2023
+      }
+    },
+    {
+      "cached": false,
+      "record": {
+        "attempts": 1,
+        "byte_count": 235534,
+        "context": {
+          "dataset": "acs/acs1",
+          "evidence_type": "live",
+          "group": "B25001",
+          "release_year": 2023,
+          "source_mode": "network"
+        },
+        "event_id": "4656c835644143f28edcff85007e9707",
+        "fetched_at": "2026-12-19T09:10:45.194850+00:00",
+        "kind": "variable_metadata",
+        "object_path": "raw/objects/66/661f9a44a17de943a60eb074ae96bbc0029ca6e2f26e9455200cd702891d2b86.bin",
+        "previous_sha256": null,
+        "request_id": "cb22e098885d84048e62e6b4a6c2aca5d6e60ae878a98e10862250f0720f6260",
+        "response_headers": {
+          "content-type": "application/json;charset=utf-8",
+          "date": "Sat, 19 Dec 2026 09:10:45 GMT"
+        },
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "661f9a44a17de943a60eb074ae96bbc0029ca6e2f26e9455200cd702891d2b86",
+        "source_url": "https://api.census.gov/data/2023/acs/acs1/groups/B25001.json",
+        "status": 200
+      },
+      "selection_context": {
+        "dataset": "acs/acs1",
+        "group": "B25001",
+        "release_year": 2023
+      }
+    },
+    {
+      "cached": true,
+      "record": {
+        "attempts": 1,
+        "byte_count": 1075332,
+        "context": {
+          "dataset": "acs/acs1",
+          "evidence_type": "live",
+          "release_year": 2023,
+          "source_mode": "network"
+        },
+        "event_id": "5d53400861534bba9bc5774cdf47a408",
+        "fetched_at": "2026-12-19T09:10:21.003004+00:00",
+        "kind": "bulk_geography_metadata",
+        "object_path": "raw/objects/d0/d0e8ca5b28243016f89cb20588675ff6ace83cac503cf0273ec3f2ee7f9fcb62.bin",
+        "previous_sha256": null,
+        "request_id": "22c51ebfb4323353562399f669858ae0bb3fe3d3f78abbdb715ab1ffe308146d",
+        "response_headers": {
+          "content-length": "1075332",
+          "content-type": "text/plain",
+          "date": "Sat, 19 Dec 2026 09:10:20 GMT",
+          "last-modified": "Fri, 09 Aug 2024 23:35:00 GMT"
+        },
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "d0e8ca5b28243016f89cb20588675ff6ace83cac503cf0273ec3f2ee7f9fcb62",
+        "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/documentation/Geos20231YR.txt",
+        "status": 200
+      },
+      "selection_context": {
+        "dataset": "acs/acs1",
+        "release_year": 2023
+      }
+    },
+    {
+      "cached": false,
+      "record": {
+        "attempts": 1,
+        "byte_count": 237610,
+        "context": {
+          "dataset": "acs/acs1",
+          "evidence_type": "live",
+          "group": "B25002",
+          "release_year": 2023,
+          "source_mode": "network"
+        },
+        "event_id": "23541dbfefee403ea28adb880e8c13ba",
+        "fetched_at": "2026-12-19T09:10:49.675145+00:00",
+        "kind": "variable_metadata",
+        "object_path": "raw/objects/08/087597ca6a904ee44d5cd7b0de8310f37a23e4939e321fe68c33a23dd1bfc6dd.bin",
+        "previous_sha256": null,
+        "request_id": "21c82cfe6be6e28b0c0fd58830c0e2df097cdc6931a39d0a5e21f56b65a70a27",
+        "response_headers": {
+          "content-type": "application/json;charset=utf-8",
+          "date": "Sat, 19 Dec 2026 09:10:49 GMT"
+        },
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "087597ca6a904ee44d5cd7b0de8310f37a23e4939e321fe68c33a23dd1bfc6dd",
+        "source_url": "https://api.census.gov/data/2023/acs/acs1/groups/B25002.json",
+        "status": 200
+      },
+      "selection_context": {
+        "dataset": "acs/acs1",
+        "group": "B25002",
+        "release_year": 2023
+      }
+    },
+    {
+      "cached": true,
+      "record": {
+        "attempts": 1,
+        "byte_count": 1075332,
+        "context": {
+          "dataset": "acs/acs1",
+          "evidence_type": "live",
+          "release_year": 2023,
+          "source_mode": "network"
+        },
+        "event_id": "5d53400861534bba9bc5774cdf47a408",
+        "fetched_at": "2026-12-19T09:10:21.003004+00:00",
+        "kind": "bulk_geography_metadata",
+        "object_path": "raw/objects/d0/d0e8ca5b28243016f89cb20588675ff6ace83cac503cf0273ec3f2ee7f9fcb62.bin",
+        "previous_sha256": null,
+        "request_id": "22c51ebfb4323353562399f669858ae0bb3fe3d3f78abbdb715ab1ffe308146d",
+        "response_headers": {
+          "content-length": "1075332",
+          "content-type": "text/plain",
+          "date": "Sat, 19 Dec 2026 09:10:20 GMT",
+          "last-modified": "Fri, 09 Aug 2024 23:35:00 GMT"
+        },
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "d0e8ca5b28243016f89cb20588675ff6ace83cac503cf0273ec3f2ee7f9fcb62",
+        "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/documentation/Geos20231YR.txt",
+        "status": 200
+      },
+      "selection_context": {
+        "dataset": "acs/acs1",
+        "release_year": 2023
+      }
+    },
+    {
+      "cached": false,
+      "record": {
+        "attempts": 1,
+        "byte_count": 237676,
+        "context": {
+          "dataset": "acs/acs1",
+          "evidence_type": "live",
+          "group": "B25003",
+          "release_year": 2023,
+          "source_mode": "network"
+        },
+        "event_id": "8a8f4edf0415435da35a0a62cc696317",
+        "fetched_at": "2026-12-19T09:10:52.486952+00:00",
+        "kind": "variable_metadata",
+        "object_path": "raw/objects/50/50085bf70a8f031a6331bface90dd63b98cf6811ec2be8c8de247a0cbcf2955c.bin",
+        "previous_sha256": null,
+        "request_id": "b704e3fb7961f3082f06c7c0818d0f16037eeedb10a6c5caeb9a6579428796e0",
+        "response_headers": {
+          "content-type": "application/json;charset=utf-8",
+          "date": "Sat, 19 Dec 2026 09:10:52 GMT"
+        },
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "50085bf70a8f031a6331bface90dd63b98cf6811ec2be8c8de247a0cbcf2955c",
+        "source_url": "https://api.census.gov/data/2023/acs/acs1/groups/B25003.json",
+        "status": 200
+      },
+      "selection_context": {
+        "dataset": "acs/acs1",
+        "group": "B25003",
+        "release_year": 2023
+      }
+    },
+    {
+      "cached": true,
+      "record": {
+        "attempts": 1,
+        "byte_count": 1075332,
+        "context": {
+          "dataset": "acs/acs1",
+          "evidence_type": "live",
+          "release_year": 2023,
+          "source_mode": "network"
+        },
+        "event_id": "5d53400861534bba9bc5774cdf47a408",
+        "fetched_at": "2026-12-19T09:10:21.003004+00:00",
+        "kind": "bulk_geography_metadata",
+        "object_path": "raw/objects/d0/d0e8ca5b28243016f89cb20588675ff6ace83cac503cf0273ec3f2ee7f9fcb62.bin",
+        "previous_sha256": null,
+        "request_id": "22c51ebfb4323353562399f669858ae0bb3fe3d3f78abbdb715ab1ffe308146d",
+        "response_headers": {
+          "content-length": "1075332",
+          "content-type": "text/plain",
+          "date": "Sat, 19 Dec 2026 09:10:20 GMT",
+          "last-modified": "Fri, 09 Aug 2024 23:35:00 GMT"
+        },
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "d0e8ca5b28243016f89cb20588675ff6ace83cac503cf0273ec3f2ee7f9fcb62",
+        "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/documentation/Geos20231YR.txt",
+        "status": 200
+      },
+      "selection_context": {
+        "dataset": "acs/acs1",
+        "release_year": 2023
+      }
+    },
+    {
+      "cached": false,
+      "record": {
+        "attempts": 1,
+        "byte_count": 235836,
+        "context": {
+          "dataset": "acs/acs1",
+          "evidence_type": "live",
+          "group": "B25064",
+          "release_year": 2023,
+          "source_mode": "network"
+        },
+        "event_id": "8ffd548b4ae245c5a01391c144d926f8",
+        "fetched_at": "2026-12-19T09:10:55.509290+00:00",
+        "kind": "variable_metadata",
+        "object_path": "raw/objects/a0/a040dbedecab3927a913981fa2b4e26800fe4ec53cb1b1258a9510f9d250830f.bin",
+        "previous_sha256": null,
+        "request_id": "f0bb830b4168805c586b1babe18f15345450624ebfb389965426e93defa4278e",
+        "response_headers": {
+          "content-type": "application/json;charset=utf-8",
+          "date": "Sat, 19 Dec 2026 09:10:55 GMT"
+        },
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "a040dbedecab3927a913981fa2b4e26800fe4ec53cb1b1258a9510f9d250830f",
+        "source_url": "https://api.census.gov/data/2023/acs/acs1/groups/B25064.json",
+        "status": 200
+      },
+      "selection_context": {
+        "dataset": "acs/acs1",
+        "group": "B25064",
+        "release_year": 2023
+      }
+    },
+    {
+      "cached": true,
+      "record": {
+        "attempts": 1,
+        "byte_count": 1075332,
+        "context": {
+          "dataset": "acs/acs1",
+          "evidence_type": "live",
+          "release_year": 2023,
+          "source_mode": "network"
+        },
+        "event_id": "5d53400861534bba9bc5774cdf47a408",
+        "fetched_at": "2026-12-19T09:10:21.003004+00:00",
+        "kind": "bulk_geography_metadata",
+        "object_path": "raw/objects/d0/d0e8ca5b28243016f89cb20588675ff6ace83cac503cf0273ec3f2ee7f9fcb62.bin",
+        "previous_sha256": null,
+        "request_id": "22c51ebfb4323353562399f669858ae0bb3fe3d3f78abbdb715ab1ffe308146d",
+        "response_headers": {
+          "content-length": "1075332",
+          "content-type": "text/plain",
+          "date": "Sat, 19 Dec 2026 09:10:20 GMT",
+          "last-modified": "Fri, 09 Aug 2024 23:35:00 GMT"
+        },
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "d0e8ca5b28243016f89cb20588675ff6ace83cac503cf0273ec3f2ee7f9fcb62",
+        "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/documentation/Geos20231YR.txt",
+        "status": 200
+      },
+      "selection_context": {
+        "dataset": "acs/acs1",
+        "release_year": 2023
+      }
+    },
+    {
+      "cached": false,
+      "record": {
+        "attempts": 1,
+        "byte_count": 235728,
+        "context": {
+          "dataset": "acs/acs1",
+          "evidence_type": "live",
+          "group": "B25077",
+          "release_year": 2023,
+          "source_mode": "network"
+        },
+        "event_id": "57ee861c88384d1990b0bee449f91ddb",
+        "fetched_at": "2026-12-19T09:10:58.566425+00:00",
+        "kind": "variable_metadata",
+        "object_path": "raw/objects/8b/8b0a96432e17cc0f6d974cd3d7829332fcd7df28ed294ff8ba2632b5a7d5dc7a.bin",
+        "previous_sha256": null,
+        "request_id": "0252b7e414767a0373d5d9760c1e3234ca2d29e8fbfeee14c84387874a4d817a",
+        "response_headers": {
+          "content-type": "application/json;charset=utf-8",
+          "date": "Sat, 19 Dec 2026 09:10:58 GMT"
+        },
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "8b0a96432e17cc0f6d974cd3d7829332fcd7df28ed294ff8ba2632b5a7d5dc7a",
+        "source_url": "https://api.census.gov/data/2023/acs/acs1/groups/B25077.json",
+        "status": 200
+      },
+      "selection_context": {
+        "dataset": "acs/acs1",
+        "group": "B25077",
+        "release_year": 2023
+      }
+    },
+    {
+      "cached": true,
+      "record": {
+        "attempts": 1,
+        "byte_count": 1075332,
+        "context": {
+          "dataset": "acs/acs1",
+          "evidence_type": "live",
+          "release_year": 2023,
+          "source_mode": "network"
+        },
+        "event_id": "5d53400861534bba9bc5774cdf47a408",
+        "fetched_at": "2026-12-19T09:10:21.003004+00:00",
+        "kind": "bulk_geography_metadata",
+        "object_path": "raw/objects/d0/d0e8ca5b28243016f89cb20588675ff6ace83cac503cf0273ec3f2ee7f9fcb62.bin",
+        "previous_sha256": null,
+        "request_id": "22c51ebfb4323353562399f669858ae0bb3fe3d3f78abbdb715ab1ffe308146d",
+        "response_headers": {
+          "content-length": "1075332",
+          "content-type": "text/plain",
+          "date": "Sat, 19 Dec 2026 09:10:20 GMT",
+          "last-modified": "Fri, 09 Aug 2024 23:35:00 GMT"
+        },
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "d0e8ca5b28243016f89cb20588675ff6ace83cac503cf0273ec3f2ee7f9fcb62",
+        "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/documentation/Geos20231YR.txt",
+        "status": 200
+      },
+      "selection_context": {
+        "dataset": "acs/acs1",
+        "release_year": 2023
+      }
+    },
+    {
+      "cached": false,
+      "record": {
+        "attempts": 1,
+        "byte_count": 239251,
+        "context": {
+          "dataset": "acs/acs1",
+          "evidence_type": "live",
+          "format": "acs_table",
+          "geography_labels_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/documentation/Geos20231YR.txt",
+          "name": "2023 ACS 1-year B01003",
+          "release_year": 2023,
+          "reporting_period": "",
+          "source_mode": "network",
+          "table": "B01003",
+          "variables": [
+            "B01003_001E"
+          ]
+        },
+        "event_id": "0e04b6546e2d4bf4b5a5aacfd2307ae8",
+        "fetched_at": "2026-12-19T09:11:03.398770+00:00",
+        "kind": "bulk",
+        "object_path": "raw/objects/38/38ca3509acb5d1601a7a03a8e9f562d1f6a121f081f3cbcbc4490176ff723fd9.bin",
+        "previous_sha256": null,
+        "request_id": "c707a2fd2b0d43652d768d2cc0b8f81b5ee281ef2c2965ca6215cb5ba46bf2a6",
+        "response_headers": {
+          "content-length": "239251",
+          "date": "Sat, 19 Dec 2026 09:11:03 GMT",
+          "last-modified": "Wed, 28 Aug 2024 20:10:47 GMT"
+        },
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "38ca3509acb5d1601a7a03a8e9f562d1f6a121f081f3cbcbc4490176ff723fd9",
+        "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b01003.dat",
+        "status": 200
+      },
+      "selection_context": {
+        "dataset": "acs/acs1",
+        "format": "acs_table",
+        "geography_labels_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/documentation/Geos20231YR.txt",
+        "name": "2023 ACS 1-year B01003",
+        "release_year": 2023,
+        "reporting_period": "",
+        "table": "B01003",
+        "variables": [
+          "B01003_001E"
+        ]
+      }
+    },
+    {
+      "cached": false,
+      "record": {
+        "attempts": 1,
+        "byte_count": 913559,
+        "context": {
+          "dataset": "acs/acs1",
+          "evidence_type": "live",
+          "format": "acs_table",
+          "geography_labels_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/documentation/Geos20231YR.txt",
+          "name": "2023 ACS 1-year B11001",
+          "release_year": 2023,
+          "reporting_period": "",
+          "source_mode": "network",
+          "table": "B11001",
+          "variables": [
+            "B11001_001E"
+          ]
+        },
+        "event_id": "a0f18a4b4a774415883bfdf03cde55ba",
+        "fetched_at": "2026-12-19T09:11:05.670744+00:00",
+        "kind": "bulk",
+        "object_path": "raw/objects/2b/2b163b7bb1f7d1cb966f021dd6d54183e978d6308b0caca1f984340eefce90a7.bin",
+        "previous_sha256": null,
+        "request_id": "256f89786d0dd6986b517800dbac29be8ff8ceb4b257c4d6646cf45877958c8f",
+        "response_headers": {
+          "content-length": "913559",
+          "date": "Sat, 19 Dec 2026 09:11:05 GMT",
+          "last-modified": "Wed, 28 Aug 2024 20:10:52 GMT"
+        },
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "2b163b7bb1f7d1cb966f021dd6d54183e978d6308b0caca1f984340eefce90a7",
+        "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b11001.dat",
+        "status": 200
+      },
+      "selection_context": {
+        "dataset": "acs/acs1",
+        "format": "acs_table",
+        "geography_labels_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/documentation/Geos20231YR.txt",
+        "name": "2023 ACS 1-year B11001",
+        "release_year": 2023,
+        "reporting_period": "",
+        "table": "B11001",
+        "variables": [
+          "B11001_001E"
+        ]
+      }
+    },
+    {
+      "cached": false,
+      "record": {
+        "attempts": 1,
+        "byte_count": 222333,
+        "context": {
+          "dataset": "acs/acs1",
+          "evidence_type": "live",
+          "format": "acs_table",
+          "geography_labels_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/documentation/Geos20231YR.txt",
+          "name": "2023 ACS 1-year B19013",
+          "release_year": 2023,
+          "reporting_period": "",
+          "source_mode": "network",
+          "table": "B19013",
+          "variables": [
+            "B19013_001E"
+          ]
+        },
+        "event_id": "eda9c31b59604221a09b8df6bff03f0a",
+        "fetched_at": "2026-12-19T09:11:08.666914+00:00",
+        "kind": "bulk",
+        "object_path": "raw/objects/20/20530c33c93443062505a438df45917d61195bb07462a69701b4cce793cd556d.bin",
+        "previous_sha256": null,
+        "request_id": "7ca6b37928bedce009c80367d45fe16cdaff8f177d30ac02a2fa89227ee8a460",
+        "response_headers": {
+          "content-length": "222333",
+          "date": "Sat, 19 Dec 2026 09:11:08 GMT",
+          "last-modified": "Wed, 28 Aug 2024 20:10:56 GMT"
+        },
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "20530c33c93443062505a438df45917d61195bb07462a69701b4cce793cd556d",
+        "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b19013.dat",
+        "status": 200
+      },
+      "selection_context": {
+        "dataset": "acs/acs1",
+        "format": "acs_table",
+        "geography_labels_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/documentation/Geos20231YR.txt",
+        "name": "2023 ACS 1-year B19013",
+        "release_year": 2023,
+        "reporting_period": "",
+        "table": "B19013",
+        "variables": [
+          "B19013_001E"
+        ]
+      }
+    },
+    {
+      "cached": false,
+      "record": {
+        "attempts": 1,
+        "byte_count": 1481028,
+        "context": {
+          "dataset": "acs/acs1",
+          "evidence_type": "live",
+          "format": "acs_table",
+          "geography_labels_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/documentation/Geos20231YR.txt",
+          "name": "2023 ACS 1-year B19001",
+          "release_year": 2023,
+          "reporting_period": "",
+          "source_mode": "network",
+          "table": "B19001",
+          "variables": [
+            "B19001_001E"
+          ]
+        },
+        "event_id": "4b0b6811e3c6497499b22a0ac3aa2db5",
+        "fetched_at": "2026-12-19T09:11:12.655171+00:00",
+        "kind": "bulk",
+        "object_path": "raw/objects/c2/c29b619cc65424fe4af911389c070db47422333491d4f54df0e56002549ca3cf.bin",
+        "previous_sha256": null,
+        "request_id": "bfed7d59453ce2e46e546ec5a3e8cf03388b927c6b53b574dae242145f70f97b",
+        "response_headers": {
+          "content-length": "1481028",
+          "date": "Sat, 19 Dec 2026 09:11:12 GMT",
+          "last-modified": "Wed, 28 Aug 2024 20:10:56 GMT"
+        },
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "c29b619cc65424fe4af911389c070db47422333491d4f54df0e56002549ca3cf",
+        "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b19001.dat",
+        "status": 200
+      },
+      "selection_context": {
+        "dataset": "acs/acs1",
+        "format": "acs_table",
+        "geography_labels_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/documentation/Geos20231YR.txt",
+        "name": "2023 ACS 1-year B19001",
+        "release_year": 2023,
+        "reporting_period": "",
+        "table": "B19001",
+        "variables": [
+          "B19001_001E"
+        ]
+      }
+    },
+    {
+      "cached": false,
+      "record": {
+        "attempts": 1,
+        "byte_count": 3969284,
+        "context": {
+          "dataset": "acs/acs1",
+          "evidence_type": "live",
+          "format": "acs_table",
+          "geography_labels_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/documentation/Geos20231YR.txt",
+          "name": "2023 ACS 1-year B01001",
+          "release_year": 2023,
+          "reporting_period": "",
+          "source_mode": "network",
+          "table": "B01001",
+          "variables": [
+            "B01001_001E"
+          ]
+        },
+        "event_id": "af9e1613aa1240bca50e008e078a7de2",
+        "fetched_at": "2026-12-19T09:11:15.332379+00:00",
+        "kind": "bulk",
+        "object_path": "raw/objects/ef/efb771950eef0eaa221d231b979b9aa8e664679a5fe0718d5eab1cf653ea301b.bin",
+        "previous_sha256": null,
+        "request_id": "5bb3756f9fd6ddc387a0fd7412ce0096be3b850d61bf9f45f77eb48a3ec2549d",
+        "response_headers": {
+          "content-length": "3969284",
+          "date": "Sat, 19 Dec 2026 09:11:15 GMT",
+          "last-modified": "Wed, 28 Aug 2024 20:10:47 GMT"
+        },
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "efb771950eef0eaa221d231b979b9aa8e664679a5fe0718d5eab1cf653ea301b",
+        "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b01001.dat",
+        "status": 200
+      },
+      "selection_context": {
+        "dataset": "acs/acs1",
+        "format": "acs_table",
+        "geography_labels_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/documentation/Geos20231YR.txt",
+        "name": "2023 ACS 1-year B01001",
+        "release_year": 2023,
+        "reporting_period": "",
+        "table": "B01001",
+        "variables": [
+          "B01001_001E"
+        ]
+      }
+    },
+    {
+      "cached": false,
+      "record": {
+        "attempts": 1,
+        "byte_count": 349947,
+        "context": {
+          "dataset": "acs/acs1",
+          "evidence_type": "live",
+          "format": "acs_table",
+          "geography_labels_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/documentation/Geos20231YR.txt",
+          "name": "2023 ACS 1-year B01002",
+          "release_year": 2023,
+          "reporting_period": "",
+          "source_mode": "network",
+          "table": "B01002",
+          "variables": [
+            "B01002_001E"
+          ]
+        },
+        "event_id": "1c0f9aa21cac44018b516bb80522e74e",
+        "fetched_at": "2026-12-19T09:11:18.834493+00:00",
+        "kind": "bulk",
+        "object_path": "raw/objects/b5/b574c75119e57186752b7b7edbe4bd16fd7dc265a5a906de720366f7757c7363.bin",
+        "previous_sha256": null,
+        "request_id": "bdf9d59b8ae2d53eb7240f835675837b1df8ebee6a3f7448fe8a3d0506f26b81",
+        "response_headers": {
+          "content-length": "349947",
+          "date": "Sat, 19 Dec 2026 09:11:18 GMT",
+          "last-modified": "Wed, 28 Aug 2024 20:10:47 GMT"
+        },
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "b574c75119e57186752b7b7edbe4bd16fd7dc265a5a906de720366f7757c7363",
+        "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b01002.dat",
+        "status": 200
+      },
+      "selection_context": {
+        "dataset": "acs/acs1",
+        "format": "acs_table",
+        "geography_labels_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/documentation/Geos20231YR.txt",
+        "name": "2023 ACS 1-year B01002",
+        "release_year": 2023,
+        "reporting_period": "",
+        "table": "B01002",
+        "variables": [
+          "B01002_001E"
+        ]
+      }
+    },
+    {
+      "cached": false,
+      "record": {
+        "attempts": 1,
+        "byte_count": 1854403,
+        "context": {
+          "dataset": "acs/acs1",
+          "evidence_type": "live",
+          "format": "acs_table",
+          "geography_labels_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/documentation/Geos20231YR.txt",
+          "name": "2023 ACS 1-year B15003",
+          "release_year": 2023,
+          "reporting_period": "",
+          "source_mode": "network",
+          "table": "B15003",
+          "variables": [
+            "B15003_001E",
+            "B15003_022E"
+          ]
+        },
+        "event_id": "d6cf6b204f564e1c981bb2aa95650030",
+        "fetched_at": "2026-12-19T09:11:22.647884+00:00",
+        "kind": "bulk",
+        "object_path": "raw/objects/6e/6e3c7262a3ad24b8fab39ec87eff3cc1a3646403db8a49cb4ac3ac2390790078.bin",
+        "previous_sha256": null,
+        "request_id": "e7360297ed97f0c7df5ae5eb473540b220ac71de888e87885f63917f8424d88e",
+        "response_headers": {
+          "content-length": "1854403",
+          "date": "Sat, 19 Dec 2026 09:11:22 GMT",
+          "last-modified": "Wed, 28 Aug 2024 20:10:54 GMT"
+        },
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "6e3c7262a3ad24b8fab39ec87eff3cc1a3646403db8a49cb4ac3ac2390790078",
+        "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b15003.dat",
+        "status": 200
+      },
+      "selection_context": {
+        "dataset": "acs/acs1",
+        "format": "acs_table",
+        "geography_labels_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/documentation/Geos20231YR.txt",
+        "name": "2023 ACS 1-year B15003",
+        "release_year": 2023,
+        "reporting_period": "",
+        "table": "B15003",
+        "variables": [
+          "B15003_001E",
+          "B15003_022E"
+        ]
+      }
+    },
+    {
+      "cached": false,
+      "record": {
+        "attempts": 1,
+        "byte_count": 219694,
+        "context": {
+          "dataset": "acs/acs1",
+          "evidence_type": "live",
+          "format": "acs_table",
+          "geography_labels_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/documentation/Geos20231YR.txt",
+          "name": "2023 ACS 1-year B25001",
+          "release_year": 2023,
+          "reporting_period": "",
+          "source_mode": "network",
+          "table": "B25001",
+          "variables": [
+            "B25001_001E"
+          ]
+        },
+        "event_id": "c7a17f527df542c99f9467ebb78f8d01",
+        "fetched_at": "2026-12-19T09:11:26.290418+00:00",
+        "kind": "bulk",
+        "object_path": "raw/objects/f7/f723ca4947844d103487f18c48dc9929842a4a2e8039eebe0e52dd68c4fb36ec.bin",
+        "previous_sha256": null,
+        "request_id": "6ee97cf172614b0e70709a5fe045a40923506ea390b634c8dd8b9c49867603f6",
+        "response_headers": {
+          "content-length": "219694",
+          "date": "Sat, 19 Dec 2026 09:11:26 GMT",
+          "last-modified": "Wed, 28 Aug 2024 20:11:00 GMT"
+        },
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "f723ca4947844d103487f18c48dc9929842a4a2e8039eebe0e52dd68c4fb36ec",
+        "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b25001.dat",
+        "status": 200
+      },
+      "selection_context": {
+        "dataset": "acs/acs1",
+        "format": "acs_table",
+        "geography_labels_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/documentation/Geos20231YR.txt",
+        "name": "2023 ACS 1-year B25001",
+        "release_year": 2023,
+        "reporting_period": "",
+        "table": "B25001",
+        "variables": [
+          "B25001_001E"
+        ]
+      }
+    },
+    {
+      "cached": false,
+      "record": {
+        "attempts": 1,
+        "byte_count": 394063,
+        "context": {
+          "dataset": "acs/acs1",
+          "evidence_type": "live",
+          "format": "acs_table",
+          "geography_labels_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/documentation/Geos20231YR.txt",
+          "name": "2023 ACS 1-year B25002",
+          "release_year": 2023,
+          "reporting_period": "",
+          "source_mode": "network",
+          "table": "B25002",
+          "variables": [
+            "B25002_002E"
+          ]
+        },
+        "event_id": "38c37cc87ccf49f2b9cd281ab3aa3189",
+        "fetched_at": "2026-12-19T09:11:28.886429+00:00",
+        "kind": "bulk",
+        "object_path": "raw/objects/f3/f3304809e2cde465944db94928f70a13e2c12f4d05b7b08b550c31b4f95af9ee.bin",
+        "previous_sha256": null,
+        "request_id": "fe4c6a29bc7783a5119e10f680c6c8f93754304fdafe4c60a339f1f26e8835d1",
+        "response_headers": {
+          "content-length": "394063",
+          "date": "Sat, 19 Dec 2026 09:11:28 GMT",
+          "last-modified": "Wed, 28 Aug 2024 20:11:00 GMT"
+        },
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "f3304809e2cde465944db94928f70a13e2c12f4d05b7b08b550c31b4f95af9ee",
+        "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b25002.dat",
+        "status": 200
+      },
+      "selection_context": {
+        "dataset": "acs/acs1",
+        "format": "acs_table",
+        "geography_labels_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/documentation/Geos20231YR.txt",
+        "name": "2023 ACS 1-year B25002",
+        "release_year": 2023,
+        "reporting_period": "",
+        "table": "B25002",
+        "variables": [
+          "B25002_002E"
+        ]
+      }
+    },
+    {
+      "cached": false,
+      "record": {
+        "attempts": 1,
+        "byte_count": 404176,
+        "context": {
+          "dataset": "acs/acs1",
+          "evidence_type": "live",
+          "format": "acs_table",
+          "geography_labels_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/documentation/Geos20231YR.txt",
+          "name": "2023 ACS 1-year B25003",
+          "release_year": 2023,
+          "reporting_period": "",
+          "source_mode": "network",
+          "table": "B25003",
+          "variables": [
+            "B25003_002E"
+          ]
+        },
+        "event_id": "c3f85e17d94945a39c08f1bc53a27431",
+        "fetched_at": "2026-12-19T09:11:31.559422+00:00",
+        "kind": "bulk",
+        "object_path": "raw/objects/92/92fcc05c45c28592796fcbb17a935dac383ab1cd62e0bbd6a7595a48afe209ed.bin",
+        "previous_sha256": null,
+        "request_id": "1af71ac17a13bb44e7d5f724f8a1066a3860abf7eb0a649a48a4790f4be92def",
+        "response_headers": {
+          "content-length": "404176",
+          "date": "Sat, 19 Dec 2026 09:11:31 GMT",
+          "last-modified": "Wed, 28 Aug 2024 20:11:00 GMT"
+        },
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "92fcc05c45c28592796fcbb17a935dac383ab1cd62e0bbd6a7595a48afe209ed",
+        "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b25003.dat",
+        "status": 200
+      },
+      "selection_context": {
+        "dataset": "acs/acs1",
+        "format": "acs_table",
+        "geography_labels_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/documentation/Geos20231YR.txt",
+        "name": "2023 ACS 1-year B25003",
+        "release_year": 2023,
+        "reporting_period": "",
+        "table": "B25003",
+        "variables": [
+          "B25003_002E"
+        ]
+      }
+    },
+    {
+      "cached": false,
+      "record": {
+        "attempts": 1,
+        "byte_count": 196335,
+        "context": {
+          "dataset": "acs/acs1",
+          "evidence_type": "live",
+          "format": "acs_table",
+          "geography_labels_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/documentation/Geos20231YR.txt",
+          "name": "2023 ACS 1-year B25064",
+          "release_year": 2023,
+          "reporting_period": "",
+          "source_mode": "network",
+          "table": "B25064",
+          "variables": [
+            "B25064_001E"
+          ]
+        },
+        "event_id": "35274e044c884f1bbac2abd4db2ac1ce",
+        "fetched_at": "2026-12-19T09:11:35.350429+00:00",
+        "kind": "bulk",
+        "object_path": "raw/objects/f4/f45d5674900b087021e00a4c728ae52ff16d5fbeb856ef9198240d45887d376f.bin",
+        "previous_sha256": null,
+        "request_id": "c7d8ce99c2e84454bd3620e45d19ca2c5b8aa26def694e9b1c77228f414533df",
+        "response_headers": {
+          "content-length": "196335",
+          "date": "Sat, 19 Dec 2026 09:11:35 GMT",
+          "last-modified": "Wed, 28 Aug 2024 20:11:02 GMT"
+        },
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "f45d5674900b087021e00a4c728ae52ff16d5fbeb856ef9198240d45887d376f",
+        "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b25064.dat",
+        "status": 200
+      },
+      "selection_context": {
+        "dataset": "acs/acs1",
+        "format": "acs_table",
+        "geography_labels_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/documentation/Geos20231YR.txt",
+        "name": "2023 ACS 1-year B25064",
+        "release_year": 2023,
+        "reporting_period": "",
+        "table": "B25064",
+        "variables": [
+          "B25064_001E"
+        ]
+      }
+    },
+    {
+      "cached": false,
+      "record": {
+        "attempts": 1,
+        "byte_count": 234323,
+        "context": {
+          "dataset": "acs/acs1",
+          "evidence_type": "live",
+          "format": "acs_table",
+          "geography_labels_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/documentation/Geos20231YR.txt",
+          "name": "2023 ACS 1-year B25077",
+          "release_year": 2023,
+          "reporting_period": "",
+          "source_mode": "network",
+          "table": "B25077",
+          "variables": [
+            "B25077_001E"
+          ]
+        },
+        "event_id": "4c1f659b891f43348dd32c37acd34175",
+        "fetched_at": "2026-12-19T09:11:39.269114+00:00",
+        "kind": "bulk",
+        "object_path": "raw/objects/c3/c39987ce683bc4ac8d5831ac9fb67cbcdfaa9bbb81193bc3af4582ad97353723.bin",
+        "previous_sha256": null,
+        "request_id": "684a5253746d57edb1f02e7ffadf3639551f1d12717d554837e7785a3857a418",
+        "response_headers": {
+          "content-length": "234323",
+          "date": "Sat, 19 Dec 2026 09:11:39 GMT",
+          "last-modified": "Wed, 28 Aug 2024 20:11:02 GMT"
+        },
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "c39987ce683bc4ac8d5831ac9fb67cbcdfaa9bbb81193bc3af4582ad97353723",
+        "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b25077.dat",
+        "status": 200
+      },
+      "selection_context": {
+        "dataset": "acs/acs1",
+        "format": "acs_table",
+        "geography_labels_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/documentation/Geos20231YR.txt",
+        "name": "2023 ACS 1-year B25077",
+        "release_year": 2023,
+        "reporting_period": "",
+        "table": "B25077",
+        "variables": [
+          "B25077_001E"
+        ]
+      }
+    }
+  ],
+  "configuration": {
+    "allow_empty": false,
+    "allow_empty_snapshot": false,
+    "backoff_seconds": 1.0,
+    "bulk_files": [
+      {
+        "format": "acs_table",
+        "geography_labels_url": null,
+        "name": "2023 ACS 1-year B01003",
+        "reporting_period": "",
+        "sha256": null,
+        "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b01003.dat",
+        "variables": [
+          "B01003_001E"
+        ]
+      },
+      {
+        "format": "acs_table",
+        "geography_labels_url": null,
+        "name": "2023 ACS 1-year B11001",
+        "reporting_period": "",
+        "sha256": null,
+        "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b11001.dat",
+        "variables": [
+          "B11001_001E"
+        ]
+      },
+      {
+        "format": "acs_table",
+        "geography_labels_url": null,
+        "name": "2023 ACS 1-year B19013",
+        "reporting_period": "",
+        "sha256": null,
+        "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b19013.dat",
+        "variables": [
+          "B19013_001E"
+        ]
+      },
+      {
+        "format": "acs_table",
+        "geography_labels_url": null,
+        "name": "2023 ACS 1-year B19001",
+        "reporting_period": "",
+        "sha256": null,
+        "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b19001.dat",
+        "variables": [
+          "B19001_001E"
+        ]
+      },
+      {
+        "format": "acs_table",
+        "geography_labels_url": null,
+        "name": "2023 ACS 1-year B01001",
+        "reporting_period": "",
+        "sha256": null,
+        "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b01001.dat",
+        "variables": [
+          "B01001_001E"
+        ]
+      },
+      {
+        "format": "acs_table",
+        "geography_labels_url": null,
+        "name": "2023 ACS 1-year B01002",
+        "reporting_period": "",
+        "sha256": null,
+        "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b01002.dat",
+        "variables": [
+          "B01002_001E"
+        ]
+      },
+      {
+        "format": "acs_table",
+        "geography_labels_url": null,
+        "name": "2023 ACS 1-year B15003",
+        "reporting_period": "",
+        "sha256": null,
+        "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b15003.dat",
+        "variables": [
+          "B15003_001E",
+          "B15003_022E"
+        ]
+      },
+      {
+        "format": "acs_table",
+        "geography_labels_url": null,
+        "name": "2023 ACS 1-year B25001",
+        "reporting_period": "",
+        "sha256": null,
+        "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b25001.dat",
+        "variables": [
+          "B25001_001E"
+        ]
+      },
+      {
+        "format": "acs_table",
+        "geography_labels_url": null,
+        "name": "2023 ACS 1-year B25002",
+        "reporting_period": "",
+        "sha256": null,
+        "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b25002.dat",
+        "variables": [
+          "B25002_002E"
+        ]
+      },
+      {
+        "format": "acs_table",
+        "geography_labels_url": null,
+        "name": "2023 ACS 1-year B25003",
+        "reporting_period": "",
+        "sha256": null,
+        "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b25003.dat",
+        "variables": [
+          "B25003_002E"
+        ]
+      },
+      {
+        "format": "acs_table",
+        "geography_labels_url": null,
+        "name": "2023 ACS 1-year B25064",
+        "reporting_period": "",
+        "sha256": null,
+        "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b25064.dat",
+        "variables": [
+          "B25064_001E"
+        ]
+      },
+      {
+        "format": "acs_table",
+        "geography_labels_url": null,
+        "name": "2023 ACS 1-year B25077",
+        "reporting_period": "",
+        "sha256": null,
+        "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b25077.dat",
+        "variables": [
+          "B25077_001E"
+        ]
+      }
+    ],
+    "config_path": "/workspace/scratch/316faacc80ea/census-etl-m2/examples/bulk-six-topics.toml",
+    "datasets": [],
+    "geographies": [
+      {
+        "code": "00562",
+        "county": null,
+        "level": "place",
+        "name": "Alameda city, California",
+        "state": "06"
+      },
+      {
+        "code": "44000",
+        "county": null,
+        "level": "place",
+        "name": "Los Angeles city, California",
+        "state": "06"
+      },
+      {
+        "code": "35000",
+        "county": null,
+        "level": "place",
+        "name": "Houston city, Texas",
+        "state": "48"
+      }
+    ],
+    "key_env": "CENSUS_API_KEY",
+    "max_attempts": 3,
+    "max_data_requests": 1000,
+    "max_observations": 10000,
+    "max_response_bytes": 67108864,
+    "output_dir": "/workspace/scratch/316faacc80ea/verification-m2/live-six-topics",
+    "project_name": "six-topic-two-year-bulk-example",
+    "timeout_seconds": 30.0
+  },
+  "errors": [],
+  "evidence_type": "live",
+  "finished_at": "2026-12-19T09:11:39.283693+00:00",
+  "mode": "fetch",
+  "plan": [
+    {
+      "context": {
+        "dataset": "acs/acs1",
+        "format": "acs_table",
+        "geography_labels_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/documentation/Geos20231YR.txt",
+        "name": "2023 ACS 1-year B01003",
+        "release_year": 2023,
+        "reporting_period": "",
+        "table": "B01003",
+        "variables": [
+          "B01003_001E"
+        ]
+      },
+      "expected_sha256": null,
+      "kind": "bulk",
+      "params": {},
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b01003.dat"
+    },
+    {
+      "context": {
+        "dataset": "acs/acs1",
+        "format": "acs_table",
+        "geography_labels_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/documentation/Geos20231YR.txt",
+        "name": "2023 ACS 1-year B11001",
+        "release_year": 2023,
+        "reporting_period": "",
+        "table": "B11001",
+        "variables": [
+          "B11001_001E"
+        ]
+      },
+      "expected_sha256": null,
+      "kind": "bulk",
+      "params": {},
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b11001.dat"
+    },
+    {
+      "context": {
+        "dataset": "acs/acs1",
+        "format": "acs_table",
+        "geography_labels_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/documentation/Geos20231YR.txt",
+        "name": "2023 ACS 1-year B19013",
+        "release_year": 2023,
+        "reporting_period": "",
+        "table": "B19013",
+        "variables": [
+          "B19013_001E"
+        ]
+      },
+      "expected_sha256": null,
+      "kind": "bulk",
+      "params": {},
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b19013.dat"
+    },
+    {
+      "context": {
+        "dataset": "acs/acs1",
+        "format": "acs_table",
+        "geography_labels_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/documentation/Geos20231YR.txt",
+        "name": "2023 ACS 1-year B19001",
+        "release_year": 2023,
+        "reporting_period": "",
+        "table": "B19001",
+        "variables": [
+          "B19001_001E"
+        ]
+      },
+      "expected_sha256": null,
+      "kind": "bulk",
+      "params": {},
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b19001.dat"
+    },
+    {
+      "context": {
+        "dataset": "acs/acs1",
+        "format": "acs_table",
+        "geography_labels_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/documentation/Geos20231YR.txt",
+        "name": "2023 ACS 1-year B01001",
+        "release_year": 2023,
+        "reporting_period": "",
+        "table": "B01001",
+        "variables": [
+          "B01001_001E"
+        ]
+      },
+      "expected_sha256": null,
+      "kind": "bulk",
+      "params": {},
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b01001.dat"
+    },
+    {
+      "context": {
+        "dataset": "acs/acs1",
+        "format": "acs_table",
+        "geography_labels_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/documentation/Geos20231YR.txt",
+        "name": "2023 ACS 1-year B01002",
+        "release_year": 2023,
+        "reporting_period": "",
+        "table": "B01002",
+        "variables": [
+          "B01002_001E"
+        ]
+      },
+      "expected_sha256": null,
+      "kind": "bulk",
+      "params": {},
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b01002.dat"
+    },
+    {
+      "context": {
+        "dataset": "acs/acs1",
+        "format": "acs_table",
+        "geography_labels_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/documentation/Geos20231YR.txt",
+        "name": "2023 ACS 1-year B15003",
+        "release_year": 2023,
+        "reporting_period": "",
+        "table": "B15003",
+        "variables": [
+          "B15003_001E",
+          "B15003_022E"
+        ]
+      },
+      "expected_sha256": null,
+      "kind": "bulk",
+      "params": {},
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b15003.dat"
+    },
+    {
+      "context": {
+        "dataset": "acs/acs1",
+        "format": "acs_table",
+        "geography_labels_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/documentation/Geos20231YR.txt",
+        "name": "2023 ACS 1-year B25001",
+        "release_year": 2023,
+        "reporting_period": "",
+        "table": "B25001",
+        "variables": [
+          "B25001_001E"
+        ]
+      },
+      "expected_sha256": null,
+      "kind": "bulk",
+      "params": {},
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b25001.dat"
+    },
+    {
+      "context": {
+        "dataset": "acs/acs1",
+        "format": "acs_table",
+        "geography_labels_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/documentation/Geos20231YR.txt",
+        "name": "2023 ACS 1-year B25002",
+        "release_year": 2023,
+        "reporting_period": "",
+        "table": "B25002",
+        "variables": [
+          "B25002_002E"
+        ]
+      },
+      "expected_sha256": null,
+      "kind": "bulk",
+      "params": {},
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b25002.dat"
+    },
+    {
+      "context": {
+        "dataset": "acs/acs1",
+        "format": "acs_table",
+        "geography_labels_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/documentation/Geos20231YR.txt",
+        "name": "2023 ACS 1-year B25003",
+        "release_year": 2023,
+        "reporting_period": "",
+        "table": "B25003",
+        "variables": [
+          "B25003_002E"
+        ]
+      },
+      "expected_sha256": null,
+      "kind": "bulk",
+      "params": {},
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b25003.dat"
+    },
+    {
+      "context": {
+        "dataset": "acs/acs1",
+        "format": "acs_table",
+        "geography_labels_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/documentation/Geos20231YR.txt",
+        "name": "2023 ACS 1-year B25064",
+        "release_year": 2023,
+        "reporting_period": "",
+        "table": "B25064",
+        "variables": [
+          "B25064_001E"
+        ]
+      },
+      "expected_sha256": null,
+      "kind": "bulk",
+      "params": {},
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b25064.dat"
+    },
+    {
+      "context": {
+        "dataset": "acs/acs1",
+        "format": "acs_table",
+        "geography_labels_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/documentation/Geos20231YR.txt",
+        "name": "2023 ACS 1-year B25077",
+        "release_year": 2023,
+        "reporting_period": "",
+        "table": "B25077",
+        "variables": [
+          "B25077_001E"
+        ]
+      },
+      "expected_sha256": null,
+      "kind": "bulk",
+      "params": {},
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b25077.dat"
+    }
+  ],
+  "planned_bulk_files": 12,
+  "planned_data_requests": 0,
+  "refresh": false,
+  "results": [
+    {
+      "kind": "bulk",
+      "request_id": "c707a2fd2b0d43652d768d2cc0b8f81b5ee281ef2c2965ca6215cb5ba46bf2a6",
+      "sha256": "38ca3509acb5d1601a7a03a8e9f562d1f6a121f081f3cbcbc4490176ff723fd9",
+      "status": "acquired",
+      "validation": null
+    },
+    {
+      "kind": "bulk",
+      "request_id": "256f89786d0dd6986b517800dbac29be8ff8ceb4b257c4d6646cf45877958c8f",
+      "sha256": "2b163b7bb1f7d1cb966f021dd6d54183e978d6308b0caca1f984340eefce90a7",
+      "status": "acquired",
+      "validation": null
+    },
+    {
+      "kind": "bulk",
+      "request_id": "7ca6b37928bedce009c80367d45fe16cdaff8f177d30ac02a2fa89227ee8a460",
+      "sha256": "20530c33c93443062505a438df45917d61195bb07462a69701b4cce793cd556d",
+      "status": "acquired",
+      "validation": null
+    },
+    {
+      "kind": "bulk",
+      "request_id": "bfed7d59453ce2e46e546ec5a3e8cf03388b927c6b53b574dae242145f70f97b",
+      "sha256": "c29b619cc65424fe4af911389c070db47422333491d4f54df0e56002549ca3cf",
+      "status": "acquired",
+      "validation": null
+    },
+    {
+      "kind": "bulk",
+      "request_id": "5bb3756f9fd6ddc387a0fd7412ce0096be3b850d61bf9f45f77eb48a3ec2549d",
+      "sha256": "efb771950eef0eaa221d231b979b9aa8e664679a5fe0718d5eab1cf653ea301b",
+      "status": "acquired",
+      "validation": null
+    },
+    {
+      "kind": "bulk",
+      "request_id": "bdf9d59b8ae2d53eb7240f835675837b1df8ebee6a3f7448fe8a3d0506f26b81",
+      "sha256": "b574c75119e57186752b7b7edbe4bd16fd7dc265a5a906de720366f7757c7363",
+      "status": "acquired",
+      "validation": null
+    },
+    {
+      "kind": "bulk",
+      "request_id": "e7360297ed97f0c7df5ae5eb473540b220ac71de888e87885f63917f8424d88e",
+      "sha256": "6e3c7262a3ad24b8fab39ec87eff3cc1a3646403db8a49cb4ac3ac2390790078",
+      "status": "acquired",
+      "validation": null
+    },
+    {
+      "kind": "bulk",
+      "request_id": "6ee97cf172614b0e70709a5fe045a40923506ea390b634c8dd8b9c49867603f6",
+      "sha256": "f723ca4947844d103487f18c48dc9929842a4a2e8039eebe0e52dd68c4fb36ec",
+      "status": "acquired",
+      "validation": null
+    },
+    {
+      "kind": "bulk",
+      "request_id": "fe4c6a29bc7783a5119e10f680c6c8f93754304fdafe4c60a339f1f26e8835d1",
+      "sha256": "f3304809e2cde465944db94928f70a13e2c12f4d05b7b08b550c31b4f95af9ee",
+      "status": "acquired",
+      "validation": null
+    },
+    {
+      "kind": "bulk",
+      "request_id": "1af71ac17a13bb44e7d5f724f8a1066a3860abf7eb0a649a48a4790f4be92def",
+      "sha256": "92fcc05c45c28592796fcbb17a935dac383ab1cd62e0bbd6a7595a48afe209ed",
+      "status": "acquired",
+      "validation": null
+    },
+    {
+      "kind": "bulk",
+      "request_id": "c7d8ce99c2e84454bd3620e45d19ca2c5b8aa26def694e9b1c77228f414533df",
+      "sha256": "f45d5674900b087021e00a4c728ae52ff16d5fbeb856ef9198240d45887d376f",
+      "status": "acquired",
+      "validation": null
+    },
+    {
+      "kind": "bulk",
+      "request_id": "684a5253746d57edb1f02e7ffadf3639551f1d12717d554837e7785a3857a418",
+      "sha256": "c39987ce683bc4ac8d5831ac9fb67cbcdfaa9bbb81193bc3af4582ad97353723",
+      "status": "acquired",
+      "validation": null
+    }
+  ],
+  "run_id": "bd5f2dfb19634ad7b8c234b9ebf275e7",
+  "schema_version": 1,
+  "source_mode": "network",
+  "started_at": "2026-12-19T09:10:13.252184+00:00",
+  "status": "complete",
+  "warnings": []
+}

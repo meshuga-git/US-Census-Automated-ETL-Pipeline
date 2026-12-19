@@ -1,0 +1,13 @@
+{
+  "application_version": "0.2.0",
+  "attempt_id": "a07ed92ce78e4a7db16d1ca329d7fa4d",
+  "error": "A configured geographic selection is absent from the bulk table.",
+  "evidence_type": "live",
+  "finished_at": "2026-12-19T09:11:39.588007+00:00",
+  "schema_version": 1,
+  "source_mode": "network",
+  "source_run_id": "bd5f2dfb19634ad7b8c234b9ebf275e7",
+  "started_at": "2026-12-19T09:11:39.289058+00:00",
+  "status": "failed",
+  "transform_version": "m2.1"
+}

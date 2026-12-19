@@ -1,0 +1,21 @@
+{
+  "application_version": "0.2.0",
+  "attempt_id": "881143f1cef94f009a944c923fc4c92a",
+  "changes": {
+    "deleted": 0,
+    "inserted": 26,
+    "unchanged": 26,
+    "updated": 0
+  },
+  "evidence_type": "live",
+  "fingerprint": "6a126f50bc0167bfb7eb88df84d40926452ce66206b7e4aa1962936c60787a48",
+  "finished_at": "2026-12-19T09:13:45.631816+00:00",
+  "generation_id": "87fb6245c1d744cf99cfd7613e20caf4",
+  "row_count": 52,
+  "schema_version": 1,
+  "source_mode": "network",
+  "source_run_id": "ed7d0d4ce8e24b86ae026c884237063c",
+  "started_at": "2026-12-19T09:13:44.274029+00:00",
+  "status": "published",
+  "transform_version": "m2.1"
+}
