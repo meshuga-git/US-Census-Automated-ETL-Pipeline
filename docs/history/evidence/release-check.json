@@ -1,0 +1,41 @@
+{
+  "status": "passed",
+  "python": "3.11.18",
+  "platform": "linux",
+  "fresh_extraction": true,
+  "offline_setup": true,
+  "offline_check": true,
+  "interactive_menu_exit": true,
+  "path_with_spaces_and_unicode": true,
+  "official_sample_hashes_verified": 3,
+  "demo": {
+    "data_requests_per_run": 4,
+    "evidence_type": "synthetic",
+    "first_run_id": "c07eef672b994882b2286767c45c0650",
+    "integrity": {
+      "history_records": 20,
+      "latest_requests": 19,
+      "run_manifests": 2,
+      "status": "verified",
+      "unique_objects": 12
+    },
+    "message": "Synthetic interface fixtures only; no official statistical observations.",
+    "second_run_data_network_calls": 0,
+    "second_run_id": "650e2c4f4a4f4b7c85546afce942bc59",
+    "status": "passed"
+  },
+  "runtime_files_sha256": {
+    "scripts/setup.py": "3e6b8ed3679b45feb21ca0867a3d68c527b6d5eea9165fc7969eb60269f6dda7",
+    "src/census_etl/__init__.py": "0ce9c544723a5cb238faaba3f60bb50945242d36e5c84d9180469961c3a2f50c",
+    "src/census_etl/__main__.py": "dfcdd02f704ea35d89ab9cd3dbf8083222cfd43fbbb87c1fb145ac6eb890f4a9",
+    "src/census_etl/archive.py": "c6a142e502ab665b3c13ac9fd8ece82ce192525b2ecf53d820a9840124fdc988",
+    "src/census_etl/catalog.py": "95e203d5e80d18e0b16a6304b4f212f26de3833c31df597aad593b6c6bc321ab",
+    "src/census_etl/cli.py": "3d66cebc7749b1dfe93fc92675b12945dbb94eedbf3efa457b349db0a34bfc2b",
+    "src/census_etl/config.py": "c868c47453803cf17c40a86e74836fcb773d3a7215a2ed9366170f4a6251862b",
+    "src/census_etl/demo.py": "c95a5264443cb7109eb77db69306602c1df9ea80050ee3e8d5576901e960c601",
+    "src/census_etl/errors.py": "0707cbf6c8732812098ccd90a91a6f841946795b5b89a94eb7f2a5e348672ec6",
+    "src/census_etl/files.py": "9d9fe03fd7f1a05664b16b8c8934b66ca6d3dc8fa7a0556243955266b3e33b54",
+    "src/census_etl/http.py": "dbc1586a98aa7c58ae93d2b4494e47576cdce19118239c3443dbd8caaaff1715",
+    "src/census_etl/pipeline.py": "afcfb39f92798b3d306a84b1b80eece13ae866a065e65a117ccc6b70d5cc8c80"
+  }
+}

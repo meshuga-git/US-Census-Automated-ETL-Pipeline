@@ -1,0 +1,395 @@
+{
+  "evidence_type": "live",
+  "statistical_api_authenticated": false,
+  "runs": [
+    {
+      "case": "default_plan",
+      "run_id": "4d7f097c63e14b968ce54495cc1049ae",
+      "status": "planned",
+      "started_at": "2026-12-19T08:32:11.667883+00:00",
+      "finished_at": "2026-12-19T08:32:50.628774+00:00",
+      "planned_data_requests": 4,
+      "planned_bulk_files": 0,
+      "warnings": [],
+      "errors": [],
+      "sources": [
+        {
+          "source_url": "https://api.census.gov/data.json",
+          "sha256": "f19f30fdafbde8e15cd55569fbac2696bd82c2d3ee2c5a6ac33ce55489bfa288",
+          "byte_count": 5272716,
+          "fetched_at": "2026-12-19T08:32:17.092359+00:00",
+          "cached": false
+        },
+        {
+          "source_url": "https://api.census.gov/data/2023/acs/acs5/geography.json",
+          "sha256": "81307f4046fea7c17bd17de223a997806102aac895707d57928702a3d9a8d51a",
+          "byte_count": 14160,
+          "fetched_at": "2026-12-19T08:32:19.853347+00:00",
+          "cached": false
+        },
+        {
+          "source_url": "https://api.census.gov/data/2023/acs/acs5/groups/B01001.json",
+          "sha256": "361dab49e9df46d0bf6a80f46cdb4e7c1185b8ff475cef1968616ec630c027a9",
+          "byte_count": 250938,
+          "fetched_at": "2026-12-19T08:32:22.510659+00:00",
+          "cached": false
+        },
+        {
+          "source_url": "https://api.census.gov/data/2023/acs/acs5/groups/B01002.json",
+          "sha256": "43748d88b899e273bc2d98cf22a507cd43b196ea776cd69921ef10c521f66cf7",
+          "byte_count": 201626,
+          "fetched_at": "2026-12-19T08:32:24.902478+00:00",
+          "cached": false
+        },
+        {
+          "source_url": "https://api.census.gov/data/2023/acs/acs5/groups/B01003.json",
+          "sha256": "663e1dbe57ab2f71f0ac430fd5524b0d66f17dfbec13463a31eae75085152259",
+          "byte_count": 199414,
+          "fetched_at": "2026-12-19T08:32:27.174681+00:00",
+          "cached": false
+        },
+        {
+          "source_url": "https://api.census.gov/data/2023/acs/acs5/groups/B11001.json",
+          "sha256": "f2891ce79c1867d02b28d16bcda39922ed00b1218cb9b70580819f543e46a297",
+          "byte_count": 209542,
+          "fetched_at": "2026-12-19T08:32:29.246584+00:00",
+          "cached": false
+        },
+        {
+          "source_url": "https://api.census.gov/data/2023/acs/acs5/groups/B15003.json",
+          "sha256": "9c008c3c965be93504d9e26288ae7026095e8a72ca1830c99abac9d17471ecdb",
+          "byte_count": 230834,
+          "fetched_at": "2026-12-19T08:32:31.538477+00:00",
+          "cached": false
+        },
+        {
+          "source_url": "https://api.census.gov/data/2023/acs/acs5/groups/B19001.json",
+          "sha256": "1cbb188681fcf625ba097dfd493250ce0f213672a097d9d355c3cd6c6dfd91ff",
+          "byte_count": 220398,
+          "fetched_at": "2026-12-19T08:32:34.186380+00:00",
+          "cached": false
+        },
+        {
+          "source_url": "https://api.census.gov/data/2023/acs/acs5/groups/B19013.json",
+          "sha256": "44dd3590b59a19c32cb09ae70a24a1cfbb2c65af5d164ed81065e1ff7689e648",
+          "byte_count": 199950,
+          "fetched_at": "2026-12-19T08:32:36.718632+00:00",
+          "cached": false
+        },
+        {
+          "source_url": "https://api.census.gov/data/2023/acs/acs5/groups/B25001.json",
+          "sha256": "37db69f6b0d44c7eabe85015e6cd42e66e8da79796ab0f13ece83a92848af50e",
+          "byte_count": 199384,
+          "fetched_at": "2026-12-19T08:32:40.835003+00:00",
+          "cached": false
+        },
+        {
+          "source_url": "https://api.census.gov/data/2023/acs/acs5/groups/B25002.json",
+          "sha256": "99e5e78cfb63740335128d3440f21880df968f6b303f5e8f239e9faf2549009f",
+          "byte_count": 201460,
+          "fetched_at": "2026-12-19T08:32:43.759984+00:00",
+          "cached": false
+        },
+        {
+          "source_url": "https://api.census.gov/data/2023/acs/acs5/groups/B25003.json",
+          "sha256": "d6b275be343197653edbb28c31bb77357fc212392be4e61291f5d3a62f05a003",
+          "byte_count": 201526,
+          "fetched_at": "2026-12-19T08:32:45.978886+00:00",
+          "cached": false
+        },
+        {
+          "source_url": "https://api.census.gov/data/2023/acs/acs5/groups/B25064.json",
+          "sha256": "9aa3fffef67d91ca2bcb21cea674cd117b4f0d25b4d84a9e0f227fbc1b5c04d0",
+          "byte_count": 199686,
+          "fetched_at": "2026-12-19T08:32:48.238487+00:00",
+          "cached": false
+        },
+        {
+          "source_url": "https://api.census.gov/data/2023/acs/acs5/groups/B25077.json",
+          "sha256": "bcf270f93102df113f98ccccf140bfdbcae42bfbac987a3437d7f71dd726664a",
+          "byte_count": 199578,
+          "fetched_at": "2026-12-19T08:32:50.618491+00:00",
+          "cached": false
+        }
+      ]
+    },
+    {
+      "case": "historical_plan",
+      "run_id": "2e76ae22eee4466c91d1211d2f9c02c1",
+      "status": "planned",
+      "started_at": "2026-12-19T08:34:54.956171+00:00",
+      "finished_at": "2026-12-19T08:36:17.653540+00:00",
+      "planned_data_requests": 14,
+      "planned_bulk_files": 0,
+      "warnings": [],
+      "errors": [],
+      "sources": [
+        {
+          "source_url": "https://api.census.gov/data.json",
+          "sha256": "f19f30fdafbde8e15cd55569fbac2696bd82c2d3ee2c5a6ac33ce55489bfa288",
+          "byte_count": 5272716,
+          "fetched_at": "2026-12-19T08:34:59.803409+00:00",
+          "cached": false
+        },
+        {
+          "source_url": "https://api.census.gov/data/2009/acs/acs5/geography.json",
+          "sha256": "172f36890851c3c235e7541531958f7ee7e9510be7d141afe1735300735f5776",
+          "byte_count": 16876,
+          "fetched_at": "2026-12-19T08:32:28.536641+00:00",
+          "cached": true
+        },
+        {
+          "source_url": "https://api.census.gov/data/2009/acs/acs5/groups/B01002.json",
+          "sha256": "a557e3f9d62d0ae38954341b63cf57ef6c4ab33fe2613f05a04937bb8f9c1e71",
+          "byte_count": 54916,
+          "fetched_at": "2026-12-19T08:32:31.394661+00:00",
+          "cached": true
+        },
+        {
+          "source_url": "https://api.census.gov/data/2009/acs/acs5/groups/B01003.json",
+          "sha256": "6f8487170fee4a133a8d13d64a244695dabc6e781c26539e43a2da75897facd7",
+          "byte_count": 53202,
+          "fetched_at": "2026-12-19T08:32:34.322677+00:00",
+          "cached": true
+        },
+        {
+          "source_url": "https://api.census.gov/data/2009/acs/acs5/groups/B11001.json",
+          "sha256": "84633f23ce85d8858e259293720412f01569e4aec3c7689815d8c9b5f19f90d6",
+          "byte_count": 61252,
+          "fetched_at": "2026-12-19T08:32:36.844141+00:00",
+          "cached": true
+        },
+        {
+          "source_url": "https://api.census.gov/data/2009/acs/acs5/groups/B15002.json",
+          "sha256": "4e1b09953a54e8638239ced17bafd394a67355b81916face85c6102780110761",
+          "byte_count": 86934,
+          "fetched_at": "2026-12-19T08:35:02.118375+00:00",
+          "cached": false
+        },
+        {
+          "source_url": "https://api.census.gov/data/2009/acs/acs5/groups/B19013.json",
+          "sha256": "c535b6e4a8e16b258fc1271534aa4f016d11e28609358c65bd5bc1a8881a6461",
+          "byte_count": 53642,
+          "fetched_at": "2026-12-19T08:35:04.739659+00:00",
+          "cached": false
+        },
+        {
+          "source_url": "https://api.census.gov/data/2009/acs/acs5/groups/B25001.json",
+          "sha256": "12d3ef27f5f9dd131eb065beed8ba0cd568cc2b50b18e8fce62fe469a1c5e4db",
+          "byte_count": 53196,
+          "fetched_at": "2026-12-19T08:35:07.062764+00:00",
+          "cached": false
+        },
+        {
+          "source_url": "https://api.census.gov/data/2014/acs/acs5/geography.json",
+          "sha256": "8f1b5dd87f78fd2690cf459850aee29f6bff91bfdcf8f78ea9ddd35973d8ff19",
+          "byte_count": 19887,
+          "fetched_at": "2026-12-19T08:35:09.414716+00:00",
+          "cached": false
+        },
+        {
+          "source_url": "https://api.census.gov/data/2014/acs/acs5/groups/B01002.json",
+          "sha256": "3f99ec187e84ce97d4b1ddc550e1ca5ac0ee3957367acd94c9af9d6f4bac8250",
+          "byte_count": 179878,
+          "fetched_at": "2026-12-19T08:35:11.614268+00:00",
+          "cached": false
+        },
+        {
+          "source_url": "https://api.census.gov/data/2014/acs/acs5/groups/B01003.json",
+          "sha256": "1210470776793e2a9968acdb83c7e4e33b7e2bed53659af7a26789b9f49fa37c",
+          "byte_count": 178010,
+          "fetched_at": "2026-12-19T08:35:14.206335+00:00",
+          "cached": false
+        },
+        {
+          "source_url": "https://api.census.gov/data/2014/acs/acs5/groups/B11001.json",
+          "sha256": "04f0d91e4a78bf31b31bfef7c0741de0f0f57bf09483a28086af755347d84916",
+          "byte_count": 187066,
+          "fetched_at": "2026-12-19T08:35:16.882474+00:00",
+          "cached": false
+        },
+        {
+          "source_url": "https://api.census.gov/data/2014/acs/acs5/groups/B15002.json",
+          "sha256": "bff86fd82b9533ec005b1e1cc1d592cef787df880b708296b7c4605b06e29c3b",
+          "byte_count": 217774,
+          "fetched_at": "2026-12-19T08:35:19.334763+00:00",
+          "cached": false
+        },
+        {
+          "source_url": "https://api.census.gov/data/2014/acs/acs5/groups/B19013.json",
+          "sha256": "459c5086cbd11265ddd70e237a1af091dd1ed09a83c6aa01f8c09a6fe75cc3de",
+          "byte_count": 178582,
+          "fetched_at": "2026-12-19T08:35:21.894817+00:00",
+          "cached": false
+        },
+        {
+          "source_url": "https://api.census.gov/data/2014/acs/acs5/groups/B25001.json",
+          "sha256": "e6203b2c944448f5b72b49ff8b6d56eba5a399fbe69453ac6b91c62ea0c3c1a3",
+          "byte_count": 177998,
+          "fetched_at": "2026-12-19T08:35:24.218563+00:00",
+          "cached": false
+        },
+        {
+          "source_url": "https://api.census.gov/data/2019/acs/acs5/geography.json",
+          "sha256": "c9ccb93f931a10a5d69fca7a8ab8330f8c5b44b413184860cf046aff6bbbc1ea",
+          "byte_count": 19312,
+          "fetched_at": "2026-12-19T08:35:27.734825+00:00",
+          "cached": false
+        },
+        {
+          "source_url": "https://api.census.gov/data/2019/acs/acs5/groups/B01002.json",
+          "sha256": "1380c74f5051c4f7c45435940c741d966d817e80a4f2cbea726d6e38d8ad99de",
+          "byte_count": 191956,
+          "fetched_at": "2026-12-19T08:35:32.166631+00:00",
+          "cached": false
+        },
+        {
+          "source_url": "https://api.census.gov/data/2019/acs/acs5/groups/B01003.json",
+          "sha256": "2ec090f7f3c0579eedf830123006a1cc083cac2433b826a95e3c6eb4cf2b28bc",
+          "byte_count": 190048,
+          "fetched_at": "2026-12-19T08:35:34.794672+00:00",
+          "cached": false
+        },
+        {
+          "source_url": "https://api.census.gov/data/2019/acs/acs5/groups/B11001.json",
+          "sha256": "f2cf8fc4baab788adbc0e9b2010419fdccd0111cca7fc70e0c0d4709afb03afd",
+          "byte_count": 199188,
+          "fetched_at": "2026-12-19T08:35:37.319002+00:00",
+          "cached": false
+        },
+        {
+          "source_url": "https://api.census.gov/data/2019/acs/acs5/groups/B15002.json",
+          "sha256": "5360c0af0a7a6cfe6272a0d0b82a1eba26cf32b71875b096d50eae067310c54a",
+          "byte_count": 230088,
+          "fetched_at": "2026-12-19T08:35:39.722541+00:00",
+          "cached": false
+        },
+        {
+          "source_url": "https://api.census.gov/data/2019/acs/acs5/groups/B19013.json",
+          "sha256": "d907fe3671d402bae99b4a8ca2dd6cf35fb7737f5aa664b23afb983de15eeb88",
+          "byte_count": 190620,
+          "fetched_at": "2026-12-19T08:35:41.914542+00:00",
+          "cached": false
+        },
+        {
+          "source_url": "https://api.census.gov/data/2019/acs/acs5/groups/B25001.json",
+          "sha256": "8b04b1456613e4f65fc6192252be350e4247da059a85fafd60bc051a5e8e58b4",
+          "byte_count": 190036,
+          "fetched_at": "2026-12-19T08:35:45.102472+00:00",
+          "cached": false
+        },
+        {
+          "source_url": "https://api.census.gov/data/2023/acs/acs5/geography.json",
+          "sha256": "81307f4046fea7c17bd17de223a997806102aac895707d57928702a3d9a8d51a",
+          "byte_count": 14160,
+          "fetched_at": "2026-12-19T08:35:47.682644+00:00",
+          "cached": false
+        },
+        {
+          "source_url": "https://api.census.gov/data/2023/acs/acs5/groups/B01002.json",
+          "sha256": "43748d88b899e273bc2d98cf22a507cd43b196ea776cd69921ef10c521f66cf7",
+          "byte_count": 201626,
+          "fetched_at": "2026-12-19T08:35:50.046567+00:00",
+          "cached": false
+        },
+        {
+          "source_url": "https://api.census.gov/data/2023/acs/acs5/groups/B01003.json",
+          "sha256": "663e1dbe57ab2f71f0ac430fd5524b0d66f17dfbec13463a31eae75085152259",
+          "byte_count": 199414,
+          "fetched_at": "2026-12-19T08:35:52.782444+00:00",
+          "cached": false
+        },
+        {
+          "source_url": "https://api.census.gov/data/2023/acs/acs5/groups/B11001.json",
+          "sha256": "f2891ce79c1867d02b28d16bcda39922ed00b1218cb9b70580819f543e46a297",
+          "byte_count": 209542,
+          "fetched_at": "2026-12-19T08:35:55.142611+00:00",
+          "cached": false
+        },
+        {
+          "source_url": "https://api.census.gov/data/2023/acs/acs5/groups/B15002.json",
+          "sha256": "4a018ce939bf600e3219068fd7142bccd2368bd5413ce43658a97d466930dd49",
+          "byte_count": 246326,
+          "fetched_at": "2026-12-19T08:35:58.354497+00:00",
+          "cached": false
+        },
+        {
+          "source_url": "https://api.census.gov/data/2023/acs/acs5/groups/B19013.json",
+          "sha256": "44dd3590b59a19c32cb09ae70a24a1cfbb2c65af5d164ed81065e1ff7689e648",
+          "byte_count": 199950,
+          "fetched_at": "2026-12-19T08:36:00.910814+00:00",
+          "cached": false
+        },
+        {
+          "source_url": "https://api.census.gov/data/2023/acs/acs5/groups/B25001.json",
+          "sha256": "37db69f6b0d44c7eabe85015e6cd42e66e8da79796ab0f13ece83a92848af50e",
+          "byte_count": 199384,
+          "fetched_at": "2026-12-19T08:36:03.178329+00:00",
+          "cached": false
+        },
+        {
+          "source_url": "https://api.census.gov/data/2000/dec/sf1/geography.json",
+          "sha256": "ad070ce43050b383d37e795939a8fd7887e328e0fe3767328eb0973405338279",
+          "byte_count": 27673,
+          "fetched_at": "2026-12-19T08:36:05.507043+00:00",
+          "cached": false
+        },
+        {
+          "source_url": "https://api.census.gov/data/2000/dec/sf1/variables.json",
+          "sha256": "e3a6638699c313ec1c19860517ee9560786ab96f52f6806ca99b37ce80ee1e6c",
+          "byte_count": 2039748,
+          "fetched_at": "2026-12-19T08:36:07.842834+00:00",
+          "cached": false
+        },
+        {
+          "source_url": "https://api.census.gov/data/2010/dec/sf1/geography.json",
+          "sha256": "362992dbb32d73ea2405106fac33416311a5884b552992ce56b59b1bc8bc1821",
+          "byte_count": 41952,
+          "fetched_at": "2026-12-19T08:36:10.438903+00:00",
+          "cached": false
+        },
+        {
+          "source_url": "https://api.census.gov/data/2010/dec/sf1/variables.json",
+          "sha256": "cdcee6407690e6035e1c6f64319fe5bed6f48b535dfc3cc933543d2723fc4c7f",
+          "byte_count": 2291912,
+          "fetched_at": "2026-12-19T08:36:12.650748+00:00",
+          "cached": false
+        },
+        {
+          "source_url": "https://api.census.gov/data/2020/dec/dhc/geography.json",
+          "sha256": "e6311e0a14a2263dee1bfaf2e5da0a7372dce86fb4b4815071b1c920208b06bc",
+          "byte_count": 38830,
+          "fetched_at": "2026-12-19T08:36:15.043207+00:00",
+          "cached": false
+        },
+        {
+          "source_url": "https://api.census.gov/data/2020/dec/dhc/variables.json",
+          "sha256": "8e14e443ea2b9049d46964db2f20630d05ffac229ffb09193bf0ad646da617c6",
+          "byte_count": 2689500,
+          "fetched_at": "2026-12-19T08:36:17.610842+00:00",
+          "cached": false
+        }
+      ]
+    },
+    {
+      "case": "bulk_download",
+      "run_id": "850dfc281de74aab9e2c1dc55cd98588",
+      "status": "complete",
+      "started_at": "2026-12-19T08:32:18.762118+00:00",
+      "finished_at": "2026-12-19T08:32:22.823078+00:00",
+      "planned_data_requests": 0,
+      "planned_bulk_files": 1,
+      "warnings": [],
+      "errors": [],
+      "sources": [
+        {
+          "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b01003.dat",
+          "sha256": "3f04d8c2ad77dab54085f014b795c33c19463eede4539e110247bb329d1025fd",
+          "byte_count": 240811,
+          "fetched_at": "2026-12-19T08:32:22.814465+00:00",
+          "cached": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,519 @@
+{
+  "application_version": "1.0.0",
+  "attempt_id": "3fe6694881564feb82da0b0c2031738c",
+  "checks": {
+    "configuration": {
+      "reason": "No client configuration was supplied; the bundled examples define this offline scope.",
+      "status": "not_requested"
+    },
+    "live_selection": {
+      "reason": "Live acquisition was not requested or no valid client configuration is available.",
+      "status": "not_run"
+    },
+    "official_audit": {
+      "finished_at_utc": "2026-12-19T09:57:55.270831+00:00",
+      "result": {
+        "analytical_integrity": {
+          "formats_equal": true,
+          "generation_id": "138ed3f6b73d4ea796374327bdc328b9",
+          "row_count": 3,
+          "status": "verified",
+          "verified_files": 6
+        },
+        "application_version": "1.0.0",
+        "audit_version": 1,
+        "audited_at_utc": "2026-12-19T09:57:55.270721+00:00",
+        "columns_compared_per_observation": 43,
+        "evidence_type": "live",
+        "generation_id": "138ed3f6b73d4ea796374327bdc328b9",
+        "input_fingerprint_equal": true,
+        "network_requests": 0,
+        "observation_source_references": 12,
+        "observations_compared": 3,
+        "output_dir": "/workspace/scratch/316faacc80ea/m3-wheel-acceptance/attempts/3fe6694881564feb82da0b0c2031738c/official",
+        "publication_metadata_equal": true,
+        "quality_counts_equal": true,
+        "raw_integrity": {
+          "history_records": 3,
+          "latest_requests": 3,
+          "run_manifests": 1,
+          "status": "verified",
+          "unique_objects": 3
+        },
+        "referenced_source_objects": 3,
+        "scalar_comparisons": 129,
+        "schema_version": 1,
+        "scope": "Current snapshot reconstructed with this application from the generation's archived sources; not an independent statistical estimate or a new source retrieval.",
+        "source_cells": 3,
+        "source_mode": "bundled_official",
+        "source_reconstruction_equal": true,
+        "source_run_id": "1dae234c53ac424c8b8e79e26d92c548",
+        "status": "verified"
+      },
+      "started_at_utc": "2026-12-19T09:57:55.023247+00:00",
+      "status": "passed",
+      "summary": "All current official sample fields reconstructed from original archived bytes."
+    },
+    "official_sample": {
+      "finished_at_utc": "2026-12-19T09:57:55.011955+00:00",
+      "result": {
+        "generation_id": "138ed3f6b73d4ea796374327bdc328b9",
+        "known_source_scalars_compared": 6,
+        "network_requests": 0,
+        "output_dir": "/workspace/scratch/316faacc80ea/m3-wheel-acceptance/attempts/3fe6694881564feb82da0b0c2031738c/official",
+        "row_count": 3,
+        "source_mode": "bundled_official",
+        "status": "passed"
+      },
+      "started_at_utc": "2026-12-19T09:57:54.362010+00:00",
+      "status": "passed",
+      "summary": "Three authentic bundled population observations and six known source scalars."
+    },
+    "recovery": {
+      "finished_at_utc": "2026-12-19T09:57:55.964065+00:00",
+      "result": {
+        "audit": {
+          "analytical_integrity": {
+            "formats_equal": true,
+            "generation_id": "138ed3f6b73d4ea796374327bdc328b9",
+            "row_count": 3,
+            "status": "verified",
+            "verified_files": 6
+          },
+          "application_version": "1.0.0",
+          "audit_version": 1,
+          "audited_at_utc": "2026-12-19T09:57:55.963977+00:00",
+          "columns_compared_per_observation": 43,
+          "evidence_type": "live",
+          "generation_id": "138ed3f6b73d4ea796374327bdc328b9",
+          "input_fingerprint_equal": true,
+          "network_requests": 0,
+          "observation_source_references": 12,
+          "observations_compared": 3,
+          "output_dir": "/workspace/scratch/316faacc80ea/m3-wheel-acceptance/attempts/3fe6694881564feb82da0b0c2031738c/restored-official",
+          "publication_metadata_equal": true,
+          "quality_counts_equal": true,
+          "raw_integrity": {
+            "history_records": 3,
+            "latest_requests": 3,
+            "run_manifests": 1,
+            "status": "verified",
+            "unique_objects": 3
+          },
+          "referenced_source_objects": 3,
+          "scalar_comparisons": 129,
+          "schema_version": 1,
+          "scope": "Current snapshot reconstructed with this application from the generation's archived sources; not an independent statistical estimate or a new source retrieval.",
+          "source_cells": 3,
+          "source_mode": "bundled_official",
+          "source_reconstruction_equal": true,
+          "source_run_id": "1dae234c53ac424c8b8e79e26d92c548",
+          "status": "verified"
+        },
+        "backup": {
+          "analytical_integrity": {
+            "formats_equal": true,
+            "generation_id": "138ed3f6b73d4ea796374327bdc328b9",
+            "row_count": 3,
+            "status": "verified",
+            "verified_files": 6
+          },
+          "backup_bytes": 294087,
+          "backup_id": "50cb9a683a154272907646559af8a656",
+          "backup_path": "/workspace/scratch/316faacc80ea/m3-wheel-acceptance/attempts/3fe6694881564feb82da0b0c2031738c/official-backup.zip",
+          "backup_sha256": "e92e35de3370eece99c15b673975fbf02bff0d42ab4caddccc15cb16137daa74",
+          "current_generation_id": "138ed3f6b73d4ea796374327bdc328b9",
+          "evidence_type": "live",
+          "file_count": 23,
+          "raw_integrity": {
+            "history_records": 3,
+            "latest_requests": 3,
+            "run_manifests": 1,
+            "status": "verified",
+            "unique_objects": 3
+          },
+          "status": "created",
+          "total_bytes": 3974682
+        },
+        "inspection": {
+          "backup_id": "50cb9a683a154272907646559af8a656",
+          "backup_path": "/workspace/scratch/316faacc80ea/m3-wheel-acceptance/attempts/3fe6694881564feb82da0b0c2031738c/official-backup.zip",
+          "current_generation_id": "138ed3f6b73d4ea796374327bdc328b9",
+          "evidence_type": "live",
+          "file_count": 23,
+          "manifest": {
+            "analytical_integrity": {
+              "formats_equal": true,
+              "generation_id": "138ed3f6b73d4ea796374327bdc328b9",
+              "row_count": 3,
+              "status": "verified",
+              "verified_files": 6
+            },
+            "application_version": "1.0.0",
+            "backup_id": "50cb9a683a154272907646559af8a656",
+            "backup_schema_version": 1,
+            "created_at_utc": "2026-12-19T09:57:55.477090+00:00",
+            "current_generation_id": "138ed3f6b73d4ea796374327bdc328b9",
+            "evidence_type": "live",
+            "file_count": 23,
+            "files": [
+              {
+                "byte_count": 53,
+                "path": ".census-etl-archive.json",
+                "sha256": "6d7ab36a06d600edb90d0a9655525f6a2a26552d7b188fd00c17fa33ddde3922"
+              },
+              {
+                "byte_count": 261,
+                "path": "analytics/current.json",
+                "sha256": "4fed6fd33a47af4df0d894e52f054fe640777396ca5543e6cebc0ca35189b9c2"
+              },
+              {
+                "byte_count": 2371584,
+                "path": "analytics/generations/138ed3f6b73d4ea796374327bdc328b9/census.duckdb",
+                "sha256": "e846c50243e7abf41441e1438518213f5fafec5bcfe6604f91b7fb602bd0f789"
+              },
+              {
+                "byte_count": 1969,
+                "path": "analytics/generations/138ed3f6b73d4ea796374327bdc328b9/manifest.json",
+                "sha256": "b82ba3f79c6bfce708d9f6596443446db9aede7637d3cd21be4570f821ecb6b0"
+              },
+              {
+                "byte_count": 8361,
+                "path": "analytics/generations/138ed3f6b73d4ea796374327bdc328b9/observations.csv",
+                "sha256": "84423b71c18a40bbcb8cc0d7e486355a6bf8c28cf2bcf5fca161aefb6207b10b"
+              },
+              {
+                "byte_count": 18348,
+                "path": "analytics/generations/138ed3f6b73d4ea796374327bdc328b9/observations.parquet",
+                "sha256": "0567c9bc9fcac079e613d393c8e21732ad5b7a610a34dc140da084619058c72c"
+              },
+              {
+                "byte_count": 795,
+                "path": "analytics/generations/138ed3f6b73d4ea796374327bdc328b9/quality.json",
+                "sha256": "6d45521df4d3f43d90da6d809e5e5d9903d2a1a9fbf4bd7a26bd72e865bb69df"
+              },
+              {
+                "byte_count": 3765,
+                "path": "analytics/generations/138ed3f6b73d4ea796374327bdc328b9/schema.json",
+                "sha256": "57df64fd657cddc6f5347ab223500bb8587375526f78258d1b9ac237b0d618ee"
+              },
+              {
+                "byte_count": 7241,
+                "path": "analytics/generations/138ed3f6b73d4ea796374327bdc328b9/source-manifest.json",
+                "sha256": "d81251e79dbc6b6e004e23e6508a8e8b40be0ff909bbfb44227c72f171610308"
+              },
+              {
+                "byte_count": 1091,
+                "path": "logs/1dae234c53ac424c8b8e79e26d92c548.jsonl",
+                "sha256": "fbba111d578d8173b40c06576c33bb3bb12c0d84a673740b306e78ce7b87b4d6"
+              },
+              {
+                "byte_count": 899,
+                "path": "raw/history/0f3486fe078a789604c24358a7ca0af60311a9d73ab6142ef4983e6f4481dc7d/b6e44ac5c9784356b540c650781a2b05.json",
+                "sha256": "0de81121e501f3f199de0dd3ed0d68d132f46b42e0c1fa3af1a91fac31a6da49"
+              },
+              {
+                "byte_count": 1176,
+                "path": "raw/history/339d5aa363ab313a9fc832df0a5a4ba6e2edad85c31c9675a286542abfafde27/a2d4638fc1e24bf69086bbe726b47828.json",
+                "sha256": "437520c31f655eb21178d084c361c709406f0f84fe57ecd3fa66c0f7a703bffe"
+              },
+              {
+                "byte_count": 997,
+                "path": "raw/history/9a35bb1c542deb6d2a6837509cf0019d0e0693008f48572bd1a9163ab29303b1/f17a3ad8e59c4280a0774ef8d764d174.json",
+                "sha256": "b7311a45cf0944ca386302087f2363f4702da9e1df391520e60166fb30427be9"
+              },
+              {
+                "byte_count": 1065169,
+                "path": "raw/objects/21/2155acb3c81672eee9b0bd971cca60cd77d8b66222b34973928f57c087ea4afe.bin",
+                "sha256": "2155acb3c81672eee9b0bd971cca60cd77d8b66222b34973928f57c087ea4afe"
+              },
+              {
+                "byte_count": 240811,
+                "path": "raw/objects/3f/3f04d8c2ad77dab54085f014b795c33c19463eede4539e110247bb329d1025fd.bin",
+                "sha256": "3f04d8c2ad77dab54085f014b795c33c19463eede4539e110247bb329d1025fd"
+              },
+              {
+                "byte_count": 236432,
+                "path": "raw/objects/44/449a974513cccc0141454d9e57ff56f7acc25c8b7168ce6fe6cb7cc08154e1eb.bin",
+                "sha256": "449a974513cccc0141454d9e57ff56f7acc25c8b7168ce6fe6cb7cc08154e1eb"
+              },
+              {
+                "byte_count": 899,
+                "path": "raw/requests/0f3486fe078a789604c24358a7ca0af60311a9d73ab6142ef4983e6f4481dc7d.json",
+                "sha256": "0de81121e501f3f199de0dd3ed0d68d132f46b42e0c1fa3af1a91fac31a6da49"
+              },
+              {
+                "byte_count": 1176,
+                "path": "raw/requests/339d5aa363ab313a9fc832df0a5a4ba6e2edad85c31c9675a286542abfafde27.json",
+                "sha256": "437520c31f655eb21178d084c361c709406f0f84fe57ecd3fa66c0f7a703bffe"
+              },
+              {
+                "byte_count": 997,
+                "path": "raw/requests/9a35bb1c542deb6d2a6837509cf0019d0e0693008f48572bd1a9163ab29303b1.json",
+                "sha256": "b7311a45cf0944ca386302087f2363f4702da9e1df391520e60166fb30427be9"
+              },
+              {
+                "byte_count": 7241,
+                "path": "runs/1dae234c53ac424c8b8e79e26d92c548.json",
+                "sha256": "d81251e79dbc6b6e004e23e6508a8e8b40be0ff909bbfb44227c72f171610308"
+              },
+              {
+                "byte_count": 661,
+                "path": "sample-config.toml",
+                "sha256": "4a06556561866710f2921b07f32163d775374ce7caea756a88c9d00a57522147"
+              },
+              {
+                "byte_count": 4112,
+                "path": "sample-result.json",
+                "sha256": "97a43b084821d3f6da500d469cc6bad98de775f3397fc53a2a3ec388dd7239bf"
+              },
+              {
+                "byte_count": 644,
+                "path": "transformations/e4562d2db248477d90d9dd9907547ead.json",
+                "sha256": "99411a2b754649df73f16f780302c2fcfd0fdee1e6317550df96eb0599763b51"
+              }
+            ],
+            "kind": "census-etl-backup",
+            "raw_integrity": {
+              "history_records": 3,
+              "latest_requests": 3,
+              "run_manifests": 1,
+              "status": "verified",
+              "unique_objects": 3
+            },
+            "source_basename": "official",
+            "total_bytes": 3974682
+          },
+          "status": "verified",
+          "total_bytes": 3974682
+        },
+        "restoration": {
+          "analytical_integrity": {
+            "formats_equal": true,
+            "generation_id": "138ed3f6b73d4ea796374327bdc328b9",
+            "row_count": 3,
+            "status": "verified",
+            "verified_files": 6
+          },
+          "backup_id": "50cb9a683a154272907646559af8a656",
+          "backup_path": "/workspace/scratch/316faacc80ea/m3-wheel-acceptance/attempts/3fe6694881564feb82da0b0c2031738c/official-backup.zip",
+          "current_generation_id": "138ed3f6b73d4ea796374327bdc328b9",
+          "evidence_type": "live",
+          "file_count": 23,
+          "output_dir": "/workspace/scratch/316faacc80ea/m3-wheel-acceptance/attempts/3fe6694881564feb82da0b0c2031738c/restored-official",
+          "raw_integrity": {
+            "history_records": 3,
+            "latest_requests": 3,
+            "run_manifests": 1,
+            "status": "verified",
+            "unique_objects": 3
+          },
+          "status": "restored",
+          "total_bytes": 3974682
+        },
+        "status": "passed"
+      },
+      "started_at_utc": "2026-12-19T09:57:55.288437+00:00",
+      "status": "passed",
+      "summary": "Verified backup, restore to a new directory, and complete source reconstruction."
+    },
+    "runtime": {
+      "finished_at_utc": "2026-12-19T09:57:52.392317+00:00",
+      "result": {
+        "application_version": "1.0.0",
+        "executable": "/workspace/scratch/316faacc80ea/m3-wheel-environment/bin/python",
+        "platform": "Linux",
+        "primary_test_target": "Python 3.11",
+        "python": "3.11.18",
+        "runtime_dependencies": {
+          "duckdb": "2.0.1",
+          "polars": "2.2.0"
+        },
+        "status": "ready",
+        "tls": "OpenSSL 3.5.10 1 Dec 2026"
+      },
+      "started_at_utc": "2026-12-19T09:57:52.390295+00:00",
+      "status": "passed",
+      "summary": "Installed Python, DuckDB, and Polars checks completed."
+    },
+    "synthetic_audit": {
+      "finished_at_utc": "2026-12-19T09:57:54.348129+00:00",
+      "result": {
+        "analytical_integrity": {
+          "formats_equal": true,
+          "generation_id": "9d89f369c52d40e59bfda555b74e387d",
+          "row_count": 24,
+          "status": "verified",
+          "verified_files": 6
+        },
+        "application_version": "1.0.0",
+        "audit_version": 1,
+        "audited_at_utc": "2026-12-19T09:57:54.347968+00:00",
+        "columns_compared_per_observation": 43,
+        "evidence_type": "synthetic",
+        "generation_id": "9d89f369c52d40e59bfda555b74e387d",
+        "input_fingerprint_equal": true,
+        "network_requests": 0,
+        "observation_source_references": 120,
+        "observations_compared": 24,
+        "output_dir": "/workspace/scratch/316faacc80ea/m3-wheel-acceptance/attempts/3fe6694881564feb82da0b0c2031738c/synthetic",
+        "publication_metadata_equal": true,
+        "quality_counts_equal": true,
+        "raw_integrity": {
+          "history_records": 54,
+          "latest_requests": 19,
+          "run_manifests": 4,
+          "status": "verified",
+          "unique_objects": 14
+        },
+        "referenced_source_objects": 16,
+        "scalar_comparisons": 1032,
+        "schema_version": 1,
+        "scope": "Current snapshot reconstructed with this application from the generation's archived sources; not an independent statistical estimate or a new source retrieval.",
+        "source_cells": 24,
+        "source_mode": "synthetic",
+        "source_reconstruction_equal": true,
+        "source_run_id": "48889a067c6c45e48c36147146f4760a",
+        "status": "verified"
+      },
+      "started_at_utc": "2026-12-19T09:57:54.050777+00:00",
+      "status": "passed",
+      "summary": "All current synthetic fields reconstructed from archived inputs."
+    },
+    "synthetic_etl": {
+      "finished_at_utc": "2026-12-19T09:57:54.036460+00:00",
+      "result": {
+        "analytical_integrity": {
+          "formats_equal": true,
+          "generation_id": "9d89f369c52d40e59bfda555b74e387d",
+          "row_count": 24,
+          "status": "verified",
+          "verified_files": 6
+        },
+        "archive_integrity": {
+          "history_records": 54,
+          "latest_requests": 19,
+          "run_manifests": 4,
+          "status": "verified",
+          "unique_objects": 14
+        },
+        "checks": {
+          "failed_acquisition_kept_previous_generation": true,
+          "initial_publication": true,
+          "repeat_data_requests": 0,
+          "revised_observations": 24,
+          "unchanged_snapshot_reused": true
+        },
+        "evidence_type": "synthetic",
+        "message": "Synthetic fixtures only; no official statistical observations or network requests.",
+        "publication": {
+          "application_version": "1.0.0",
+          "changes": {
+            "deleted": 0,
+            "inserted": 0,
+            "unchanged": 0,
+            "updated": 24
+          },
+          "created_at": "2026-12-19T09:57:53.667361+00:00",
+          "evidence_type": "synthetic",
+          "files": {
+            "csv": "/workspace/scratch/316faacc80ea/m3-wheel-acceptance/attempts/3fe6694881564feb82da0b0c2031738c/synthetic/analytics/generations/9d89f369c52d40e59bfda555b74e387d/observations.csv",
+            "database": "/workspace/scratch/316faacc80ea/m3-wheel-acceptance/attempts/3fe6694881564feb82da0b0c2031738c/synthetic/analytics/generations/9d89f369c52d40e59bfda555b74e387d/census.duckdb",
+            "parquet": "/workspace/scratch/316faacc80ea/m3-wheel-acceptance/attempts/3fe6694881564feb82da0b0c2031738c/synthetic/analytics/generations/9d89f369c52d40e59bfda555b74e387d/observations.parquet",
+            "quality": "/workspace/scratch/316faacc80ea/m3-wheel-acceptance/attempts/3fe6694881564feb82da0b0c2031738c/synthetic/analytics/generations/9d89f369c52d40e59bfda555b74e387d/quality.json",
+            "schema": "/workspace/scratch/316faacc80ea/m3-wheel-acceptance/attempts/3fe6694881564feb82da0b0c2031738c/synthetic/analytics/generations/9d89f369c52d40e59bfda555b74e387d/schema.json",
+            "source_manifest": "/workspace/scratch/316faacc80ea/m3-wheel-acceptance/attempts/3fe6694881564feb82da0b0c2031738c/synthetic/analytics/generations/9d89f369c52d40e59bfda555b74e387d/source-manifest.json"
+          },
+          "fingerprint": "5f9f568d1673f1c31c45649f49d8dc0ba4356aa5e3f46443ca9b7cd9e9a6b978",
+          "generation_dir": "/workspace/scratch/316faacc80ea/m3-wheel-acceptance/attempts/3fe6694881564feb82da0b0c2031738c/synthetic/analytics/generations/9d89f369c52d40e59bfda555b74e387d",
+          "generation_id": "9d89f369c52d40e59bfda555b74e387d",
+          "hashes": {
+            "csv": {
+              "byte_count": 105026,
+              "sha256": "6a6424050e8036927ebae6d91a3ff4d681f8805b794ad9fb34143f4cf8016675"
+            },
+            "database": {
+              "byte_count": 4206592,
+              "sha256": "884796ffd7206b771dc9a8608bf38e705d33bbd430866c5414b68c359a55c452"
+            },
+            "parquet": {
+              "byte_count": 21091,
+              "sha256": "9da60ae6363752420d6df1bbcf65c3e12c1bac9d0ce12a833a28eb4724ad5ed8"
+            },
+            "quality": {
+              "byte_count": 707,
+              "sha256": "4eb54f27f51ce6ce61f1e102ec849373c68770e8c08b2445fec1c5eff82eb755"
+            },
+            "schema": {
+              "byte_count": 3765,
+              "sha256": "57df64fd657cddc6f5347ab223500bb8587375526f78258d1b9ac237b0d618ee"
+            },
+            "source_manifest": {
+              "byte_count": 38711,
+              "sha256": "7d957ee2d81eef8b9f610330f09cd6dffc1557806174f624dbd0efc2658e09ca"
+            }
+          },
+          "manifest_path": "/workspace/scratch/316faacc80ea/m3-wheel-acceptance/attempts/3fe6694881564feb82da0b0c2031738c/synthetic/analytics/generations/9d89f369c52d40e59bfda555b74e387d/manifest.json",
+          "previous_generation_id": "886fc441539e4df79c9b743fb2b7bf22",
+          "row_count": 24,
+          "row_digest": "d58864680060c97ebe0c19208829513a2ec5a97110bb15e054408eb854c6dd45",
+          "schema_version": 1,
+          "source_run_id": "48889a067c6c45e48c36147146f4760a",
+          "status": "published",
+          "transformation_journal": "/workspace/scratch/316faacc80ea/m3-wheel-acceptance/attempts/3fe6694881564feb82da0b0c2031738c/synthetic/transformations/6ae9bc2ea0874f2c8ba590e00ee3a5b0.json"
+        },
+        "row_count": 24,
+        "runs": {
+          "failure": "19da14e0b9f04999b5410805e52ab8d7",
+          "initial": "93270ecd31d944deb921c60ba4e25af2",
+          "repeat": "69bc4a3c0b4746e3a69b1f12a50e7d4b",
+          "revision": "48889a067c6c45e48c36147146f4760a"
+        },
+        "status": "passed"
+      },
+      "started_at_utc": "2026-12-19T09:57:52.397077+00:00",
+      "status": "passed",
+      "summary": "24 synthetic observations; unchanged repeat, revisions, and failed-acquisition preservation."
+    }
+  },
+  "external_gates": {
+    "authenticated_api_data": {
+      "reason": "No fresh authenticated API statistical response has been checked in this attempt.",
+      "status": "not_run"
+    },
+    "client_git_delivery": {
+      "reason": "Acceptance does not push code or verify a client-controlled Git remote.",
+      "status": "not_run"
+    },
+    "client_sign_off": {
+      "reason": "Technical execution does not record a client's contractual sign-off.",
+      "status": "not_run"
+    },
+    "windows_execution": {
+      "reason": "Acceptance has not completed on Windows in this attempt.",
+      "status": "not_run"
+    }
+  },
+  "failed_checks": [],
+  "finished_at_utc": "2026-12-19T09:57:55.975315+00:00",
+  "paths": {
+    "attempt_dir": "/workspace/scratch/316faacc80ea/m3-wheel-acceptance/attempts/3fe6694881564feb82da0b0c2031738c",
+    "json": "/workspace/scratch/316faacc80ea/m3-wheel-acceptance/acceptance-report.json",
+    "markdown": "/workspace/scratch/316faacc80ea/m3-wheel-acceptance/acceptance-report.md"
+  },
+  "platform": "Linux",
+  "python": "3.11.18",
+  "report_version": 1,
+  "requirement_evidence": {
+    "backup_and_restore": "recovery",
+    "configured_source_selection": "configuration",
+    "fresh_live_source_access": "live_selection",
+    "incremental_updates_and_failure_recovery": "synthetic_etl",
+    "installation": "runtime",
+    "original_statistical_values": "official_sample",
+    "source_provenance_and_exact_exports": "official_audit"
+  },
+  "scope": "offline",
+  "started_at_utc": "2026-12-19T09:57:52.383821+00:00",
+  "status": "passed"
+}

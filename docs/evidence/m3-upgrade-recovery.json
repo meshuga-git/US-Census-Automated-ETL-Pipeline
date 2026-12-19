@@ -1,0 +1,480 @@
+{
+  "application_version": "1.0.0",
+  "backup": {
+    "analytical_integrity": {
+      "formats_equal": true,
+      "generation_id": "87fb6245c1d744cf99cfd7613e20caf4",
+      "row_count": 52,
+      "status": "verified",
+      "verified_files": 6
+    },
+    "backup_bytes": 9653573,
+    "backup_id": "da046fdc6d5e4989afc852c105beed75",
+    "backup_path": "/workspace/scratch/316faacc80ea/m3-validation/backups/m2-upgraded-with-m3.zip",
+    "backup_sha256": "6998cfb877a7a519b3bf7071c87c82a3081f72ca3eda37487cff0c6adc2c0a4e",
+    "current_generation_id": "87fb6245c1d744cf99cfd7613e20caf4",
+    "evidence_type": "live",
+    "file_count": 184,
+    "raw_integrity": {
+      "history_records": 50,
+      "latest_requests": 50,
+      "run_manifests": 5,
+      "status": "verified",
+      "unique_objects": 50
+    },
+    "status": "created",
+    "total_bytes": 36889206
+  },
+  "inspection": {
+    "backup_id": "da046fdc6d5e4989afc852c105beed75",
+    "backup_path": "/workspace/scratch/316faacc80ea/m3-validation/backups/m2-upgraded-with-m3.zip",
+    "current_generation_id": "87fb6245c1d744cf99cfd7613e20caf4",
+    "evidence_type": "live",
+    "file_count": 184,
+    "status": "verified",
+    "total_bytes": 36889206
+  },
+  "job": {
+    "application_version": "1.0.0",
+    "audit": {
+      "analytical_integrity": {
+        "formats_equal": true,
+        "generation_id": "87fb6245c1d744cf99cfd7613e20caf4",
+        "row_count": 52,
+        "status": "verified",
+        "verified_files": 6
+      },
+      "application_version": "1.0.0",
+      "audit_version": 1,
+      "audited_at_utc": "2026-12-19T09:56:32.374134+00:00",
+      "columns_compared_per_observation": 43,
+      "evidence_type": "live",
+      "generation_id": "87fb6245c1d744cf99cfd7613e20caf4",
+      "input_fingerprint_equal": true,
+      "network_requests": 0,
+      "observation_source_references": 208,
+      "observations_compared": 52,
+      "output_dir": "/workspace/scratch/316faacc80ea/m3-validation/Upgrade copy ירושלים",
+      "publication_metadata_equal": true,
+      "quality_counts_equal": true,
+      "raw_integrity": {
+        "history_records": 50,
+        "latest_requests": 50,
+        "run_manifests": 5,
+        "status": "verified",
+        "unique_objects": 50
+      },
+      "referenced_source_objects": 50,
+      "scalar_comparisons": 2236,
+      "schema_version": 1,
+      "scope": "Current snapshot reconstructed with this application from the generation's archived sources; not an independent statistical estimate or a new source retrieval.",
+      "source_cells": 52,
+      "source_mode": "network",
+      "source_reconstruction_equal": true,
+      "source_run_id": "ed7d0d4ce8e24b86ae026c884237063c",
+      "status": "verified"
+    },
+    "config_path": "/workspace/scratch/316faacc80ea/census-etl-m3/examples/bulk-six-topics.toml",
+    "etl": {
+      "acquisition_manifest": "/workspace/scratch/316faacc80ea/m3-validation/Upgrade copy ירושלים/runs/bceebb007f09460d9ebf6d7ae65529da.json",
+      "completed_source_requests": 24,
+      "errors": [],
+      "evidence_type": "live",
+      "publication": {
+        "application_version": "0.2.0",
+        "changes": {
+          "deleted": 0,
+          "inserted": 0,
+          "unchanged": 52,
+          "updated": 0
+        },
+        "created_at": "2026-12-19T09:13:45.627387+00:00",
+        "evidence_type": "live",
+        "files": {
+          "csv": "/workspace/scratch/316faacc80ea/m3-validation/Upgrade copy ירושלים/analytics/generations/87fb6245c1d744cf99cfd7613e20caf4/observations.csv",
+          "database": "/workspace/scratch/316faacc80ea/m3-validation/Upgrade copy ירושלים/analytics/generations/87fb6245c1d744cf99cfd7613e20caf4/census.duckdb",
+          "parquet": "/workspace/scratch/316faacc80ea/m3-validation/Upgrade copy ירושלים/analytics/generations/87fb6245c1d744cf99cfd7613e20caf4/observations.parquet",
+          "quality": "/workspace/scratch/316faacc80ea/m3-validation/Upgrade copy ירושלים/analytics/generations/87fb6245c1d744cf99cfd7613e20caf4/quality.json",
+          "schema": "/workspace/scratch/316faacc80ea/m3-validation/Upgrade copy ירושלים/analytics/generations/87fb6245c1d744cf99cfd7613e20caf4/schema.json",
+          "source_manifest": "/workspace/scratch/316faacc80ea/m3-validation/Upgrade copy ירושלים/analytics/generations/87fb6245c1d744cf99cfd7613e20caf4/source-manifest.json"
+        },
+        "fingerprint": "6a126f50bc0167bfb7eb88df84d40926452ce66206b7e4aa1962936c60787a48",
+        "generation_dir": "/workspace/scratch/316faacc80ea/m3-validation/Upgrade copy ירושלים/analytics/generations/87fb6245c1d744cf99cfd7613e20caf4",
+        "generation_id": "87fb6245c1d744cf99cfd7613e20caf4",
+        "hashes": {
+          "csv": {
+            "byte_count": 136030,
+            "sha256": "91bffa75dec8791da3e9a7453282b2f5b77be6ece24d8e91991ab84b7e846266"
+          },
+          "database": {
+            "byte_count": 4206592,
+            "sha256": "be02a6d9b61b99c4927342e0096b52410c4128b82f80483a1ed60a842e076816"
+          },
+          "parquet": {
+            "byte_count": 29263,
+            "sha256": "fc65576b8b413879664bb5677128e690219752e0ffbe7caa65c498db87b5bb26"
+          },
+          "quality": {
+            "byte_count": 796,
+            "sha256": "fac5c6c548b1608b0efba4d487cdd97c7ec304cd6c7786b9a39378818e8ea9a5"
+          },
+          "schema": {
+            "byte_count": 3765,
+            "sha256": "57df64fd657cddc6f5347ab223500bb8587375526f78258d1b9ac237b0d618ee"
+          },
+          "source_manifest": {
+            "byte_count": 138395,
+            "sha256": "3005ef00cf62996ea1a8259fcac8b92402cab313c95d23a2aad42a88eb60f83c"
+          }
+        },
+        "manifest_path": "/workspace/scratch/316faacc80ea/m3-validation/Upgrade copy ירושלים/analytics/generations/87fb6245c1d744cf99cfd7613e20caf4/manifest.json",
+        "previous_generation_id": "2e8e7621a5e744a287340147e58dd616",
+        "row_count": 52,
+        "row_digest": "83eeafb0a529f8f30f2968a62678d9905557e69bf1fb5003c2c6d0fcdb69715d",
+        "schema_version": 1,
+        "source_run_id": "ed7d0d4ce8e24b86ae026c884237063c",
+        "status": "unchanged",
+        "transformation_journal": "/workspace/scratch/316faacc80ea/m3-validation/Upgrade copy ירושלים/transformations/ba2e4aec161149b59e1e6c6aa14c4b55.json"
+      },
+      "source_mode": "network",
+      "source_run_id": "bceebb007f09460d9ebf6d7ae65529da",
+      "status": "complete",
+      "warnings": []
+    },
+    "evidence_type": "live",
+    "finished_at": "2026-12-19T09:56:32.374435+00:00",
+    "job_id": "00be33278d6f486ea35e52c619d43838",
+    "output_dir": "/workspace/scratch/316faacc80ea/m3-validation/Upgrade copy ירושלים",
+    "project": "six-topic-two-year-bulk-example",
+    "refresh": false,
+    "report_path": "/workspace/scratch/316faacc80ea/m3-validation/Upgrade copy ירושלים/jobs/00be33278d6f486ea35e52c619d43838.json",
+    "schema_version": 1,
+    "started_at": "2026-12-19T09:56:28.739696+00:00",
+    "status": "passed"
+  },
+  "network_requests_for_upgrade": 0,
+  "original_archive_unchanged": true,
+  "original_audit": {
+    "analytical_integrity": {
+      "formats_equal": true,
+      "generation_id": "87fb6245c1d744cf99cfd7613e20caf4",
+      "row_count": 52,
+      "status": "verified",
+      "verified_files": 6
+    },
+    "application_version": "1.0.0",
+    "audit_version": 1,
+    "audited_at_utc": "2026-12-19T09:56:28.608924+00:00",
+    "columns_compared_per_observation": 43,
+    "evidence_type": "live",
+    "generation_id": "87fb6245c1d744cf99cfd7613e20caf4",
+    "input_fingerprint_equal": true,
+    "network_requests": 0,
+    "observation_source_references": 208,
+    "observations_compared": 52,
+    "output_dir": "/workspace/scratch/316faacc80ea/census-etl-m3/examples/processed",
+    "publication_metadata_equal": true,
+    "quality_counts_equal": true,
+    "raw_integrity": {
+      "history_records": 50,
+      "latest_requests": 50,
+      "run_manifests": 4,
+      "status": "verified",
+      "unique_objects": 50
+    },
+    "referenced_source_objects": 50,
+    "scalar_comparisons": 2236,
+    "schema_version": 1,
+    "scope": "Current snapshot reconstructed with this application from the generation's archived sources; not an independent statistical estimate or a new source retrieval.",
+    "source_cells": 52,
+    "source_mode": "network",
+    "source_reconstruction_equal": true,
+    "source_run_id": "ed7d0d4ce8e24b86ae026c884237063c",
+    "status": "verified"
+  },
+  "original_files": 179,
+  "python": "3.11.18",
+  "restore": {
+    "analytical_integrity": {
+      "formats_equal": true,
+      "generation_id": "87fb6245c1d744cf99cfd7613e20caf4",
+      "row_count": 52,
+      "status": "verified",
+      "verified_files": 6
+    },
+    "backup_id": "da046fdc6d5e4989afc852c105beed75",
+    "backup_path": "/workspace/scratch/316faacc80ea/m3-validation/backups/m2-upgraded-with-m3.zip",
+    "current_generation_id": "87fb6245c1d744cf99cfd7613e20caf4",
+    "evidence_type": "live",
+    "file_count": 184,
+    "output_dir": "/workspace/scratch/316faacc80ea/m3-validation/Restored archive ירושלים",
+    "raw_integrity": {
+      "history_records": 50,
+      "latest_requests": 50,
+      "run_manifests": 5,
+      "status": "verified",
+      "unique_objects": 50
+    },
+    "status": "restored",
+    "total_bytes": 36889206
+  },
+  "restore_path_contains_spaces_and_unicode": true,
+  "restored_audit": {
+    "analytical_integrity": {
+      "formats_equal": true,
+      "generation_id": "87fb6245c1d744cf99cfd7613e20caf4",
+      "row_count": 52,
+      "status": "verified",
+      "verified_files": 6
+    },
+    "application_version": "1.0.0",
+    "audit_version": 1,
+    "audited_at_utc": "2026-12-19T09:56:37.958100+00:00",
+    "columns_compared_per_observation": 43,
+    "evidence_type": "live",
+    "generation_id": "87fb6245c1d744cf99cfd7613e20caf4",
+    "input_fingerprint_equal": true,
+    "network_requests": 0,
+    "observation_source_references": 208,
+    "observations_compared": 52,
+    "output_dir": "/workspace/scratch/316faacc80ea/m3-validation/Restored archive ירושלים",
+    "publication_metadata_equal": true,
+    "quality_counts_equal": true,
+    "raw_integrity": {
+      "history_records": 50,
+      "latest_requests": 50,
+      "run_manifests": 5,
+      "status": "verified",
+      "unique_objects": 50
+    },
+    "referenced_source_objects": 50,
+    "scalar_comparisons": 2236,
+    "schema_version": 1,
+    "scope": "Current snapshot reconstructed with this application from the generation's archived sources; not an independent statistical estimate or a new source retrieval.",
+    "source_cells": 52,
+    "source_mode": "network",
+    "source_reconstruction_equal": true,
+    "source_run_id": "ed7d0d4ce8e24b86ae026c884237063c",
+    "status": "verified"
+  },
+  "restored_file_hashes_equal": true,
+  "source": "delivered M2 representative archive",
+  "source_file_hashes": {
+    "src/census_etl/__init__.py": "eea892a5b5606f5e4b678b10d0c3fc3d75881aacf5a9ba00e08cc4ec6bb4bbc1",
+    "src/census_etl/__main__.py": "dfcdd02f704ea35d89ab9cd3dbf8083222cfd43fbbb87c1fb145ac6eb890f4a9",
+    "src/census_etl/acceptance.py": "0a40ca61d247cc53cc7855578cd009496c5659d01ceb18b4ab85b97ce1eaf325",
+    "src/census_etl/adapters.py": "760d02e5aab6fe2f6793a7b231f6e54a4bd19855b070e82bb3c119e667f86a4d",
+    "src/census_etl/archive.py": "c6a142e502ab665b3c13ac9fd8ece82ce192525b2ecf53d820a9840124fdc988",
+    "src/census_etl/audit.py": "37c9cd34ef37c5e3fbeae320343f8eaa9b9830a18ac1a48ffd1f000306bbbcb0",
+    "src/census_etl/backup.py": "f267b48e34b0bb59469e893d4a5ead48e027b5e5d86ceec538379fb7c0f661a6",
+    "src/census_etl/bulk.py": "de65b4d0d53b1c6561325b9770c8027c6eed2cc797c5f973bcbc50ca06794f67",
+    "src/census_etl/catalog.py": "f8b28a67e34ecd5560d602e54d8a5c27fd2a23757e12aeafb88299622ca2aeef",
+    "src/census_etl/cli.py": "abaa0bf7247ed0b633033ea2b232def5437c51e598d439c6ee5b388e88f70f7b",
+    "src/census_etl/config.py": "f4d2ebd02d52050041c52def01b0bd0789e8a3984fe049b3ed66551f6f26f0cf",
+    "src/census_etl/demo.py": "c95a5264443cb7109eb77db69306602c1df9ea80050ee3e8d5576901e960c601",
+    "src/census_etl/errors.py": "0707cbf6c8732812098ccd90a91a6f841946795b5b89a94eb7f2a5e348672ec6",
+    "src/census_etl/etl.py": "b0502de29d5a00dbe4a6d170f5cdef847612f5be096456d3158c81a97fe1414e",
+    "src/census_etl/files.py": "9d9fe03fd7f1a05664b16b8c8934b66ca6d3dc8fa7a0556243955266b3e33b54",
+    "src/census_etl/http.py": "9cca9956d135b102f9bb13f43ee5c3bd40dfd90ceb34762d2e5d04221b2be933",
+    "src/census_etl/jobs.py": "ec03034b14c03c1fef1107381b0c943f42c32fa2b72ffbdc1f325949a2449ef6",
+    "src/census_etl/m2_demo.py": "3ce2e2f62981f934e9bb1eff3d372f3c3a51a0ff5927cb0a558e140684614033",
+    "src/census_etl/normalize.py": "f435587be97747e7c4da71d675262f3c8609fd654bab136f8fb594db95569624",
+    "src/census_etl/pipeline.py": "4c8412d2d99ea33944ae5433a3e4a575b60da41d363c7e209d17544c1d0de3b0",
+    "src/census_etl/schema.py": "8893d766709493e2ff0a9d738706838251bd1cc0bd5bfd24fb8d4713ba80d9f8",
+    "src/census_etl/warehouse.py": "04e4cb52a4ea0d3bc31e87563745114d50f8b40ccf59db1e43d09fc22e14eab1"
+  },
+  "status": "passed",
+  "status_response": {
+    "acquisition_run_count": 5,
+    "application_version": "1.0.0",
+    "checked_at": "2026-12-19T09:56:32.391787+00:00",
+    "current": {
+      "application_version": "0.2.0",
+      "changes": {
+        "deleted": 0,
+        "inserted": 26,
+        "unchanged": 26,
+        "updated": 0
+      },
+      "created_at": "2026-12-19T09:13:45.627387+00:00",
+      "evidence_type": "live",
+      "files": {
+        "csv": "/workspace/scratch/316faacc80ea/m3-validation/Upgrade copy ירושלים/analytics/generations/87fb6245c1d744cf99cfd7613e20caf4/observations.csv",
+        "database": "/workspace/scratch/316faacc80ea/m3-validation/Upgrade copy ירושלים/analytics/generations/87fb6245c1d744cf99cfd7613e20caf4/census.duckdb",
+        "parquet": "/workspace/scratch/316faacc80ea/m3-validation/Upgrade copy ירושלים/analytics/generations/87fb6245c1d744cf99cfd7613e20caf4/observations.parquet",
+        "quality": "/workspace/scratch/316faacc80ea/m3-validation/Upgrade copy ירושלים/analytics/generations/87fb6245c1d744cf99cfd7613e20caf4/quality.json",
+        "schema": "/workspace/scratch/316faacc80ea/m3-validation/Upgrade copy ירושלים/analytics/generations/87fb6245c1d744cf99cfd7613e20caf4/schema.json",
+        "source_manifest": "/workspace/scratch/316faacc80ea/m3-validation/Upgrade copy ירושלים/analytics/generations/87fb6245c1d744cf99cfd7613e20caf4/source-manifest.json"
+      },
+      "fingerprint": "6a126f50bc0167bfb7eb88df84d40926452ce66206b7e4aa1962936c60787a48",
+      "generation_dir": "/workspace/scratch/316faacc80ea/m3-validation/Upgrade copy ירושלים/analytics/generations/87fb6245c1d744cf99cfd7613e20caf4",
+      "generation_id": "87fb6245c1d744cf99cfd7613e20caf4",
+      "hashes": {
+        "csv": {
+          "byte_count": 136030,
+          "sha256": "91bffa75dec8791da3e9a7453282b2f5b77be6ece24d8e91991ab84b7e846266"
+        },
+        "database": {
+          "byte_count": 4206592,
+          "sha256": "be02a6d9b61b99c4927342e0096b52410c4128b82f80483a1ed60a842e076816"
+        },
+        "parquet": {
+          "byte_count": 29263,
+          "sha256": "fc65576b8b413879664bb5677128e690219752e0ffbe7caa65c498db87b5bb26"
+        },
+        "quality": {
+          "byte_count": 796,
+          "sha256": "fac5c6c548b1608b0efba4d487cdd97c7ec304cd6c7786b9a39378818e8ea9a5"
+        },
+        "schema": {
+          "byte_count": 3765,
+          "sha256": "57df64fd657cddc6f5347ab223500bb8587375526f78258d1b9ac237b0d618ee"
+        },
+        "source_manifest": {
+          "byte_count": 138395,
+          "sha256": "3005ef00cf62996ea1a8259fcac8b92402cab313c95d23a2aad42a88eb60f83c"
+        }
+      },
+      "manifest_path": "/workspace/scratch/316faacc80ea/m3-validation/Upgrade copy ירושלים/analytics/generations/87fb6245c1d744cf99cfd7613e20caf4/manifest.json",
+      "previous_generation_id": "2e8e7621a5e744a287340147e58dd616",
+      "row_count": 52,
+      "row_digest": "83eeafb0a529f8f30f2968a62678d9905557e69bf1fb5003c2c6d0fcdb69715d",
+      "schema_version": 1,
+      "source_run_id": "ed7d0d4ce8e24b86ae026c884237063c",
+      "status": "published"
+    },
+    "evidence_type": "live",
+    "integrity_scope": "Status pointers and manifests only; run audit for source-to-output verification.",
+    "latest_acquisition": {
+      "errors": [],
+      "finished_at": "2026-12-19T09:56:29.541839+00:00",
+      "mode": "fetch",
+      "run_id": "bceebb007f09460d9ebf6d7ae65529da",
+      "source_mode": "network",
+      "started_at": "2026-12-19T09:56:28.742178+00:00",
+      "status": "complete"
+    },
+    "latest_job": {
+      "application_version": "1.0.0",
+      "audit": {
+        "analytical_integrity": {
+          "formats_equal": true,
+          "generation_id": "87fb6245c1d744cf99cfd7613e20caf4",
+          "row_count": 52,
+          "status": "verified",
+          "verified_files": 6
+        },
+        "application_version": "1.0.0",
+        "audit_version": 1,
+        "audited_at_utc": "2026-12-19T09:56:32.374134+00:00",
+        "columns_compared_per_observation": 43,
+        "evidence_type": "live",
+        "generation_id": "87fb6245c1d744cf99cfd7613e20caf4",
+        "input_fingerprint_equal": true,
+        "network_requests": 0,
+        "observation_source_references": 208,
+        "observations_compared": 52,
+        "output_dir": "/workspace/scratch/316faacc80ea/m3-validation/Upgrade copy ירושלים",
+        "publication_metadata_equal": true,
+        "quality_counts_equal": true,
+        "raw_integrity": {
+          "history_records": 50,
+          "latest_requests": 50,
+          "run_manifests": 5,
+          "status": "verified",
+          "unique_objects": 50
+        },
+        "referenced_source_objects": 50,
+        "scalar_comparisons": 2236,
+        "schema_version": 1,
+        "scope": "Current snapshot reconstructed with this application from the generation's archived sources; not an independent statistical estimate or a new source retrieval.",
+        "source_cells": 52,
+        "source_mode": "network",
+        "source_reconstruction_equal": true,
+        "source_run_id": "ed7d0d4ce8e24b86ae026c884237063c",
+        "status": "verified"
+      },
+      "config_path": "/workspace/scratch/316faacc80ea/census-etl-m3/examples/bulk-six-topics.toml",
+      "etl": {
+        "acquisition_manifest": "/workspace/scratch/316faacc80ea/m3-validation/Upgrade copy ירושלים/runs/bceebb007f09460d9ebf6d7ae65529da.json",
+        "completed_source_requests": 24,
+        "errors": [],
+        "evidence_type": "live",
+        "publication": {
+          "application_version": "0.2.0",
+          "changes": {
+            "deleted": 0,
+            "inserted": 0,
+            "unchanged": 52,
+            "updated": 0
+          },
+          "created_at": "2026-12-19T09:13:45.627387+00:00",
+          "evidence_type": "live",
+          "files": {
+            "csv": "/workspace/scratch/316faacc80ea/m3-validation/Upgrade copy ירושלים/analytics/generations/87fb6245c1d744cf99cfd7613e20caf4/observations.csv",
+            "database": "/workspace/scratch/316faacc80ea/m3-validation/Upgrade copy ירושלים/analytics/generations/87fb6245c1d744cf99cfd7613e20caf4/census.duckdb",
+            "parquet": "/workspace/scratch/316faacc80ea/m3-validation/Upgrade copy ירושלים/analytics/generations/87fb6245c1d744cf99cfd7613e20caf4/observations.parquet",
+            "quality": "/workspace/scratch/316faacc80ea/m3-validation/Upgrade copy ירושלים/analytics/generations/87fb6245c1d744cf99cfd7613e20caf4/quality.json",
+            "schema": "/workspace/scratch/316faacc80ea/m3-validation/Upgrade copy ירושלים/analytics/generations/87fb6245c1d744cf99cfd7613e20caf4/schema.json",
+            "source_manifest": "/workspace/scratch/316faacc80ea/m3-validation/Upgrade copy ירושלים/analytics/generations/87fb6245c1d744cf99cfd7613e20caf4/source-manifest.json"
+          },
+          "fingerprint": "6a126f50bc0167bfb7eb88df84d40926452ce66206b7e4aa1962936c60787a48",
+          "generation_dir": "/workspace/scratch/316faacc80ea/m3-validation/Upgrade copy ירושלים/analytics/generations/87fb6245c1d744cf99cfd7613e20caf4",
+          "generation_id": "87fb6245c1d744cf99cfd7613e20caf4",
+          "hashes": {
+            "csv": {
+              "byte_count": 136030,
+              "sha256": "91bffa75dec8791da3e9a7453282b2f5b77be6ece24d8e91991ab84b7e846266"
+            },
+            "database": {
+              "byte_count": 4206592,
+              "sha256": "be02a6d9b61b99c4927342e0096b52410c4128b82f80483a1ed60a842e076816"
+            },
+            "parquet": {
+              "byte_count": 29263,
+              "sha256": "fc65576b8b413879664bb5677128e690219752e0ffbe7caa65c498db87b5bb26"
+            },
+            "quality": {
+              "byte_count": 796,
+              "sha256": "fac5c6c548b1608b0efba4d487cdd97c7ec304cd6c7786b9a39378818e8ea9a5"
+            },
+            "schema": {
+              "byte_count": 3765,
+              "sha256": "57df64fd657cddc6f5347ab223500bb8587375526f78258d1b9ac237b0d618ee"
+            },
+            "source_manifest": {
+              "byte_count": 138395,
+              "sha256": "3005ef00cf62996ea1a8259fcac8b92402cab313c95d23a2aad42a88eb60f83c"
+            }
+          },
+          "manifest_path": "/workspace/scratch/316faacc80ea/m3-validation/Upgrade copy ירושלים/analytics/generations/87fb6245c1d744cf99cfd7613e20caf4/manifest.json",
+          "previous_generation_id": "2e8e7621a5e744a287340147e58dd616",
+          "row_count": 52,
+          "row_digest": "83eeafb0a529f8f30f2968a62678d9905557e69bf1fb5003c2c6d0fcdb69715d",
+          "schema_version": 1,
+          "source_run_id": "ed7d0d4ce8e24b86ae026c884237063c",
+          "status": "unchanged",
+          "transformation_journal": "/workspace/scratch/316faacc80ea/m3-validation/Upgrade copy ירושלים/transformations/ba2e4aec161149b59e1e6c6aa14c4b55.json"
+        },
+        "source_mode": "network",
+        "source_run_id": "bceebb007f09460d9ebf6d7ae65529da",
+        "status": "complete",
+        "warnings": []
+      },
+      "evidence_type": "live",
+      "finished_at": "2026-12-19T09:56:32.374435+00:00",
+      "job_id": "00be33278d6f486ea35e52c619d43838",
+      "output_dir": "/workspace/scratch/316faacc80ea/m3-validation/Upgrade copy ירושלים",
+      "project": "six-topic-two-year-bulk-example",
+      "refresh": false,
+      "report_path": "/workspace/scratch/316faacc80ea/m3-validation/Upgrade copy ירושלים/jobs/00be33278d6f486ea35e52c619d43838.json",
+      "schema_version": 1,
+      "started_at": "2026-12-19T09:56:28.739696+00:00",
+      "status": "passed"
+    },
+    "output_dir": "/workspace/scratch/316faacc80ea/m3-validation/Upgrade copy ירושלים",
+    "status": "available",
+    "writer_lock_present": false
+  },
+  "verified_at_utc": "2026-12-19T09:56:38.003953+00:00"
+}

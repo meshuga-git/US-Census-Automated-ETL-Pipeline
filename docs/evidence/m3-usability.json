@@ -1,0 +1,625 @@
+{
+  "application_version": "1.0.0",
+  "automated_usability_suite": {
+    "command": "python -m pytest -q tests/test_m3_usability.py --junitxml=docs/evidence/m3-usability-pytest.xml",
+    "errors": 0,
+    "failures": 0,
+    "junit_file": "docs/evidence/m3-usability-pytest.xml",
+    "python": "3.11.18",
+    "seconds": 5.989,
+    "skipped": 0,
+    "tests": 8
+  },
+  "evidence_version": 1,
+  "external_checks": {
+    "client_repository_push": {
+      "reason": "No client-controlled Git remote or access was supplied.",
+      "status": "not_run"
+    },
+    "live_api_acceptance": {
+      "reason": "No activated client key or exact client selection was supplied.",
+      "status": "not_run"
+    },
+    "macos_execution": {
+      "reason": "No macOS runtime is available in this environment.",
+      "status": "not_run"
+    },
+    "schedule_registration": {
+      "reason": "No client schedule was requested or installed; the Windows helper previews by default.",
+      "status": "not_run"
+    },
+    "windows_cmd_execution": {
+      "reason": "No Windows runtime is available in this environment.",
+      "status": "not_run"
+    },
+    "windows_powershell_execution": {
+      "reason": "PowerShell is unavailable; the task helper was reviewed against official Microsoft ScheduledTasks documentation, without a task registration.",
+      "status": "not_run"
+    }
+  },
+  "fresh_installation": {
+    "environment_created_from_scratch": true,
+    "path_contains_spaces_and_unicode": true,
+    "project_path": "/workspace/scratch/316faacc80ea/m3-usability-work/Census ETL ירושלים",
+    "python": "3.11.18",
+    "runtime_dependencies": {
+      "duckdb": "2.0.1",
+      "polars": "2.2.0"
+    },
+    "runtime_dependency_installation": "Pinned binary wheels installed with pip into the newly created private .venv. Package access was allowed for setup.",
+    "selected_interpreter": "/home/agent/.local/bin/python3.11",
+    "setup_arguments": [
+      "scripts/setup.py"
+    ],
+    "setup_exit_code": 0,
+    "source_registration": "Local src directory registered by the supplied setup script with an ASCII .pth file.",
+    "source_snapshot_sha256": {
+      "accept-live.sh": "caa9c663761f1515ced5fffcedfd0e06f5599c8c05684eb213839c3bdc183310",
+      "check-kit.sh": "75a818f555d1d15236bb6c3943cc6d3a70a4860bc1835807155a6c297de97118",
+      "deployment/accept_live.py": "7e1dd028060255e1c2cee7ad13632250eb23d6753c1b1b0402a1d7460b152a2b",
+      "deployment/run-job.sh": "2cfea7704d679189f940612d0b141117a288ed4aee585ffaa974c4cb63eda3ee",
+      "scripts/setup.py": "cf84c1c738691de641cfef734d139aefe3e676c80b1d838d47404a5982f799d1",
+      "src/census_etl/acceptance.py": "e091f47c18af0654459bed585c1901253bed2ad871f7fde0aeb47901efefee87",
+      "src/census_etl/audit.py": "0ee667c9565aee142312296b21cec7a958032647c90769ff34e04f7e7107a80d",
+      "src/census_etl/backup.py": "f267b48e34b0bb59469e893d4a5ead48e027b5e5d86ceec538379fb7c0f661a6",
+      "src/census_etl/cli.py": "e65235be734a198f3cc4f53911fcd58665303aa66cc3ffe12fdda9aff191462b",
+      "src/census_etl/jobs.py": "ec03034b14c03c1fef1107381b0c943f42c32fa2b72ffbdc1f325949a2449ef6",
+      "start.sh": "6b6986853a6a60068398027db1729ec37854258453d31a434908e61f445ed048"
+    },
+    "status": "passed"
+  },
+  "offline_checks": {
+    "acceptance": {
+      "application_version": "1.0.0",
+      "attempt_id": "1d21fa537c1a41ed8501c0fc929f1907",
+      "checks": {
+        "configuration": {
+          "reason": "No client configuration was supplied; the bundled examples define this offline scope.",
+          "status": "not_requested"
+        },
+        "live_selection": {
+          "reason": "Live acquisition was not requested or no valid client configuration is available.",
+          "status": "not_run"
+        },
+        "official_audit": {
+          "finished_at_utc": "2026-12-19T09:51:54.121922+00:00",
+          "result": {
+            "analytical_integrity": {
+              "formats_equal": true,
+              "generation_id": "cae416954d954eb58c58b31316b52faf",
+              "row_count": 3,
+              "status": "verified",
+              "verified_files": 6
+            },
+            "application_version": "1.0.0",
+            "audit_version": 1,
+            "audited_at_utc": "2026-12-19T09:51:54.121835+00:00",
+            "columns_compared_per_observation": 43,
+            "evidence_type": "live",
+            "generation_id": "cae416954d954eb58c58b31316b52faf",
+            "network_requests": 0,
+            "observation_source_references": 12,
+            "observations_compared": 3,
+            "output_dir": "/workspace/scratch/316faacc80ea/m3-usability-work/Census ETL ירושלים/output/acceptance/attempts/1d21fa537c1a41ed8501c0fc929f1907/official",
+            "quality_counts_equal": true,
+            "raw_integrity": {
+              "history_records": 3,
+              "latest_requests": 3,
+              "run_manifests": 1,
+              "status": "verified",
+              "unique_objects": 3
+            },
+            "referenced_source_objects": 3,
+            "scalar_comparisons": 129,
+            "schema_version": 1,
+            "scope": "Current snapshot reconstructed with this application from the generation's archived sources; not an independent statistical estimate or a new source retrieval.",
+            "source_cells": 3,
+            "source_mode": "bundled_official",
+            "source_reconstruction_equal": true,
+            "source_run_id": "4becfe26ff3143e5a60bfa63122eafa2",
+            "status": "verified"
+          },
+          "started_at_utc": "2026-12-19T09:51:53.922662+00:00",
+          "status": "passed",
+          "summary": "All current official sample fields reconstructed from original archived bytes."
+        },
+        "official_sample": {
+          "finished_at_utc": "2026-12-19T09:51:53.912576+00:00",
+          "result": {
+            "generation_id": "cae416954d954eb58c58b31316b52faf",
+            "known_source_scalars_compared": 6,
+            "network_requests": 0,
+            "output_dir": "/workspace/scratch/316faacc80ea/m3-usability-work/Census ETL ירושלים/output/acceptance/attempts/1d21fa537c1a41ed8501c0fc929f1907/official",
+            "row_count": 3,
+            "source_mode": "bundled_official",
+            "status": "passed"
+          },
+          "started_at_utc": "2026-12-19T09:51:53.350561+00:00",
+          "status": "passed",
+          "summary": "Three authentic bundled population observations and six known source scalars."
+        },
+        "recovery": {
+          "finished_at_utc": "2026-12-19T09:51:54.730039+00:00",
+          "result": {
+            "audit": {
+              "analytical_integrity": {
+                "formats_equal": true,
+                "generation_id": "cae416954d954eb58c58b31316b52faf",
+                "row_count": 3,
+                "status": "verified",
+                "verified_files": 6
+              },
+              "application_version": "1.0.0",
+              "audit_version": 1,
+              "audited_at_utc": "2026-12-19T09:51:54.729868+00:00",
+              "columns_compared_per_observation": 43,
+              "evidence_type": "live",
+              "generation_id": "cae416954d954eb58c58b31316b52faf",
+              "network_requests": 0,
+              "observation_source_references": 12,
+              "observations_compared": 3,
+              "output_dir": "/workspace/scratch/316faacc80ea/m3-usability-work/Census ETL ירושלים/output/acceptance/attempts/1d21fa537c1a41ed8501c0fc929f1907/restored-official",
+              "quality_counts_equal": true,
+              "raw_integrity": {
+                "history_records": 3,
+                "latest_requests": 3,
+                "run_manifests": 1,
+                "status": "verified",
+                "unique_objects": 3
+              },
+              "referenced_source_objects": 3,
+              "scalar_comparisons": 129,
+              "schema_version": 1,
+              "scope": "Current snapshot reconstructed with this application from the generation's archived sources; not an independent statistical estimate or a new source retrieval.",
+              "source_cells": 3,
+              "source_mode": "bundled_official",
+              "source_reconstruction_equal": true,
+              "source_run_id": "4becfe26ff3143e5a60bfa63122eafa2",
+              "status": "verified"
+            },
+            "backup": {
+              "analytical_integrity": {
+                "formats_equal": true,
+                "generation_id": "cae416954d954eb58c58b31316b52faf",
+                "row_count": 3,
+                "status": "verified",
+                "verified_files": 6
+              },
+              "backup_bytes": 294241,
+              "backup_id": "e4b8dcc55a694700adb71406d50d6b5f",
+              "backup_path": "/workspace/scratch/316faacc80ea/m3-usability-work/Census ETL ירושלים/output/acceptance/attempts/1d21fa537c1a41ed8501c0fc929f1907/official-backup.zip",
+              "backup_sha256": "3996fb45e3dda935b1c6bbb894aaf14ef9292827840a6fd500f77c4e6f040fe5",
+              "current_generation_id": "cae416954d954eb58c58b31316b52faf",
+              "evidence_type": "live",
+              "file_count": 23,
+              "raw_integrity": {
+                "history_records": 3,
+                "latest_requests": 3,
+                "run_manifests": 1,
+                "status": "verified",
+                "unique_objects": 3
+              },
+              "status": "created",
+              "total_bytes": 3975312
+            },
+            "inspection": {
+              "backup_id": "e4b8dcc55a694700adb71406d50d6b5f",
+              "backup_path": "/workspace/scratch/316faacc80ea/m3-usability-work/Census ETL ירושלים/output/acceptance/attempts/1d21fa537c1a41ed8501c0fc929f1907/official-backup.zip",
+              "current_generation_id": "cae416954d954eb58c58b31316b52faf",
+              "evidence_type": "live",
+              "file_count": 23,
+              "manifest": {
+                "analytical_integrity": {
+                  "formats_equal": true,
+                  "generation_id": "cae416954d954eb58c58b31316b52faf",
+                  "row_count": 3,
+                  "status": "verified",
+                  "verified_files": 6
+                },
+                "application_version": "1.0.0",
+                "backup_id": "e4b8dcc55a694700adb71406d50d6b5f",
+                "backup_schema_version": 1,
+                "created_at_utc": "2026-12-19T09:51:54.318383+00:00",
+                "current_generation_id": "cae416954d954eb58c58b31316b52faf",
+                "evidence_type": "live",
+                "file_count": 23,
+                "files": [
+                  {
+                    "byte_count": 53,
+                    "path": ".census-etl-archive.json",
+                    "sha256": "6d7ab36a06d600edb90d0a9655525f6a2a26552d7b188fd00c17fa33ddde3922"
+                  },
+                  {
+                    "byte_count": 261,
+                    "path": "analytics/current.json",
+                    "sha256": "347609d3e60cbe09f7565481a09b9742f16b77c480e64b2c9fbbf50483a19fb4"
+                  },
+                  {
+                    "byte_count": 2371584,
+                    "path": "analytics/generations/cae416954d954eb58c58b31316b52faf/census.duckdb",
+                    "sha256": "c2e1471de04d6c475462f64ee3d734d4f6c8973d5169d91ff29e691c32063c71"
+                  },
+                  {
+                    "byte_count": 1969,
+                    "path": "analytics/generations/cae416954d954eb58c58b31316b52faf/manifest.json",
+                    "sha256": "643ca51034471a8faa8874817cd2800170804fb19f1750537312e9f2da39bf34"
+                  },
+                  {
+                    "byte_count": 8361,
+                    "path": "analytics/generations/cae416954d954eb58c58b31316b52faf/observations.csv",
+                    "sha256": "84423b71c18a40bbcb8cc0d7e486355a6bf8c28cf2bcf5fca161aefb6207b10b"
+                  },
+                  {
+                    "byte_count": 18348,
+                    "path": "analytics/generations/cae416954d954eb58c58b31316b52faf/observations.parquet",
+                    "sha256": "0567c9bc9fcac079e613d393c8e21732ad5b7a610a34dc140da084619058c72c"
+                  },
+                  {
+                    "byte_count": 795,
+                    "path": "analytics/generations/cae416954d954eb58c58b31316b52faf/quality.json",
+                    "sha256": "e172ad0040dd83463035713b7b3d011b9e0be6bc2a237332057a0478975b2400"
+                  },
+                  {
+                    "byte_count": 3765,
+                    "path": "analytics/generations/cae416954d954eb58c58b31316b52faf/schema.json",
+                    "sha256": "57df64fd657cddc6f5347ab223500bb8587375526f78258d1b9ac237b0d618ee"
+                  },
+                  {
+                    "byte_count": 7325,
+                    "path": "analytics/generations/cae416954d954eb58c58b31316b52faf/source-manifest.json",
+                    "sha256": "3bfb721f4534849fd8659cd811c80d8f0f8c3e511884905d211750fa4961278c"
+                  },
+                  {
+                    "byte_count": 1091,
+                    "path": "logs/4becfe26ff3143e5a60bfa63122eafa2.jsonl",
+                    "sha256": "67f2543dcef424ec596f3a6c1f791cc4f23890d6fb9b6627c88e6475e5bdfcf7"
+                  },
+                  {
+                    "byte_count": 899,
+                    "path": "raw/history/0f3486fe078a789604c24358a7ca0af60311a9d73ab6142ef4983e6f4481dc7d/e61b5409ee8941eca87fe5f281c76518.json",
+                    "sha256": "b005b163f26747d5cbfb239ecbdc6d02c10cb91f21bade6db19cf94a14390d8e"
+                  },
+                  {
+                    "byte_count": 1176,
+                    "path": "raw/history/339d5aa363ab313a9fc832df0a5a4ba6e2edad85c31c9675a286542abfafde27/0157bc4ef04540a68281266da344017f.json",
+                    "sha256": "34597d5a324b77e385cb438c62d20bbba1ba6e9045565446ccabbd7d67613a7e"
+                  },
+                  {
+                    "byte_count": 997,
+                    "path": "raw/history/9a35bb1c542deb6d2a6837509cf0019d0e0693008f48572bd1a9163ab29303b1/ee3d322e442146be9f75d6711c2b358e.json",
+                    "sha256": "e19f7e1dfdcb8e9bffaa8b5ad841b2e10cab3abd67788f9947708f5ac3dac36a"
+                  },
+                  {
+                    "byte_count": 1065169,
+                    "path": "raw/objects/21/2155acb3c81672eee9b0bd971cca60cd77d8b66222b34973928f57c087ea4afe.bin",
+                    "sha256": "2155acb3c81672eee9b0bd971cca60cd77d8b66222b34973928f57c087ea4afe"
+                  },
+                  {
+                    "byte_count": 240811,
+                    "path": "raw/objects/3f/3f04d8c2ad77dab54085f014b795c33c19463eede4539e110247bb329d1025fd.bin",
+                    "sha256": "3f04d8c2ad77dab54085f014b795c33c19463eede4539e110247bb329d1025fd"
+                  },
+                  {
+                    "byte_count": 236432,
+                    "path": "raw/objects/44/449a974513cccc0141454d9e57ff56f7acc25c8b7168ce6fe6cb7cc08154e1eb.bin",
+                    "sha256": "449a974513cccc0141454d9e57ff56f7acc25c8b7168ce6fe6cb7cc08154e1eb"
+                  },
+                  {
+                    "byte_count": 899,
+                    "path": "raw/requests/0f3486fe078a789604c24358a7ca0af60311a9d73ab6142ef4983e6f4481dc7d.json",
+                    "sha256": "b005b163f26747d5cbfb239ecbdc6d02c10cb91f21bade6db19cf94a14390d8e"
+                  },
+                  {
+                    "byte_count": 1176,
+                    "path": "raw/requests/339d5aa363ab313a9fc832df0a5a4ba6e2edad85c31c9675a286542abfafde27.json",
+                    "sha256": "34597d5a324b77e385cb438c62d20bbba1ba6e9045565446ccabbd7d67613a7e"
+                  },
+                  {
+                    "byte_count": 997,
+                    "path": "raw/requests/9a35bb1c542deb6d2a6837509cf0019d0e0693008f48572bd1a9163ab29303b1.json",
+                    "sha256": "e19f7e1dfdcb8e9bffaa8b5ad841b2e10cab3abd67788f9947708f5ac3dac36a"
+                  },
+                  {
+                    "byte_count": 7325,
+                    "path": "runs/4becfe26ff3143e5a60bfa63122eafa2.json",
+                    "sha256": "3bfb721f4534849fd8659cd811c80d8f0f8c3e511884905d211750fa4961278c"
+                  },
+                  {
+                    "byte_count": 703,
+                    "path": "sample-config.toml",
+                    "sha256": "df86e5d76d87c32debac3f31fc3d4217cd9209cde44858713dcf860a0f5390e6"
+                  },
+                  {
+                    "byte_count": 4532,
+                    "path": "sample-result.json",
+                    "sha256": "6c269bc021c39d52f2ae986bb96b77c9ab40591379e0f49a66fc1ca6822e4f5d"
+                  },
+                  {
+                    "byte_count": 644,
+                    "path": "transformations/2458004a398543f0b63ab9de110c69a0.json",
+                    "sha256": "75f8e4f7c03653190f01b57b74be0608d201d31a4659ebcfdb02c4b9ba37c788"
+                  }
+                ],
+                "kind": "census-etl-backup",
+                "raw_integrity": {
+                  "history_records": 3,
+                  "latest_requests": 3,
+                  "run_manifests": 1,
+                  "status": "verified",
+                  "unique_objects": 3
+                },
+                "source_basename": "official",
+                "total_bytes": 3975312
+              },
+              "status": "verified",
+              "total_bytes": 3975312
+            },
+            "restoration": {
+              "analytical_integrity": {
+                "formats_equal": true,
+                "generation_id": "cae416954d954eb58c58b31316b52faf",
+                "row_count": 3,
+                "status": "verified",
+                "verified_files": 6
+              },
+              "backup_id": "e4b8dcc55a694700adb71406d50d6b5f",
+              "backup_path": "/workspace/scratch/316faacc80ea/m3-usability-work/Census ETL ירושלים/output/acceptance/attempts/1d21fa537c1a41ed8501c0fc929f1907/official-backup.zip",
+              "current_generation_id": "cae416954d954eb58c58b31316b52faf",
+              "evidence_type": "live",
+              "file_count": 23,
+              "output_dir": "/workspace/scratch/316faacc80ea/m3-usability-work/Census ETL ירושלים/output/acceptance/attempts/1d21fa537c1a41ed8501c0fc929f1907/restored-official",
+              "raw_integrity": {
+                "history_records": 3,
+                "latest_requests": 3,
+                "run_manifests": 1,
+                "status": "verified",
+                "unique_objects": 3
+              },
+              "status": "restored",
+              "total_bytes": 3975312
+            },
+            "status": "passed"
+          },
+          "started_at_utc": "2026-12-19T09:51:54.130623+00:00",
+          "status": "passed",
+          "summary": "Verified backup, restore to a new directory, and complete source reconstruction."
+        },
+        "runtime": {
+          "finished_at_utc": "2026-12-19T09:51:51.217089+00:00",
+          "result": {
+            "application_version": "1.0.0",
+            "executable": "/workspace/scratch/316faacc80ea/m3-usability-work/Census ETL ירושלים/.venv/bin/python",
+            "platform": "Linux",
+            "primary_test_target": "Python 3.11",
+            "python": "3.11.18",
+            "runtime_dependencies": {
+              "duckdb": "2.0.1",
+              "polars": "2.2.0"
+            },
+            "status": "ready",
+            "tls": "OpenSSL 3.5.10 1 Dec 2026"
+          },
+          "started_at_utc": "2026-12-19T09:51:51.049478+00:00",
+          "status": "passed",
+          "summary": "Installed Python, DuckDB, and Polars checks completed."
+        },
+        "synthetic_audit": {
+          "finished_at_utc": "2026-12-19T09:51:53.337769+00:00",
+          "result": {
+            "analytical_integrity": {
+              "formats_equal": true,
+              "generation_id": "377f6948083b40ddb64f4755ef97066a",
+              "row_count": 24,
+              "status": "verified",
+              "verified_files": 6
+            },
+            "application_version": "1.0.0",
+            "audit_version": 1,
+            "audited_at_utc": "2026-12-19T09:51:53.337636+00:00",
+            "columns_compared_per_observation": 43,
+            "evidence_type": "synthetic",
+            "generation_id": "377f6948083b40ddb64f4755ef97066a",
+            "network_requests": 0,
+            "observation_source_references": 120,
+            "observations_compared": 24,
+            "output_dir": "/workspace/scratch/316faacc80ea/m3-usability-work/Census ETL ירושלים/output/acceptance/attempts/1d21fa537c1a41ed8501c0fc929f1907/synthetic",
+            "quality_counts_equal": true,
+            "raw_integrity": {
+              "history_records": 54,
+              "latest_requests": 19,
+              "run_manifests": 4,
+              "status": "verified",
+              "unique_objects": 14
+            },
+            "referenced_source_objects": 16,
+            "scalar_comparisons": 1032,
+            "schema_version": 1,
+            "scope": "Current snapshot reconstructed with this application from the generation's archived sources; not an independent statistical estimate or a new source retrieval.",
+            "source_cells": 24,
+            "source_mode": "synthetic",
+            "source_reconstruction_equal": true,
+            "source_run_id": "142dc9c65afa46acab48103c4e3c3689",
+            "status": "verified"
+          },
+          "started_at_utc": "2026-12-19T09:51:53.070312+00:00",
+          "status": "passed",
+          "summary": "All current synthetic fields reconstructed from archived inputs."
+        },
+        "synthetic_etl": {
+          "finished_at_utc": "2026-12-19T09:51:53.059521+00:00",
+          "result": {
+            "analytical_integrity": {
+              "formats_equal": true,
+              "generation_id": "377f6948083b40ddb64f4755ef97066a",
+              "row_count": 24,
+              "status": "verified",
+              "verified_files": 6
+            },
+            "archive_integrity": {
+              "history_records": 54,
+              "latest_requests": 19,
+              "run_manifests": 4,
+              "status": "verified",
+              "unique_objects": 14
+            },
+            "checks": {
+              "failed_acquisition_kept_previous_generation": true,
+              "initial_publication": true,
+              "repeat_data_requests": 0,
+              "revised_observations": 24,
+              "unchanged_snapshot_reused": true
+            },
+            "evidence_type": "synthetic",
+            "message": "Synthetic fixtures only; no official statistical observations or network requests.",
+            "publication": {
+              "application_version": "1.0.0",
+              "changes": {
+                "deleted": 0,
+                "inserted": 0,
+                "unchanged": 0,
+                "updated": 24
+              },
+              "created_at": "2026-12-19T09:51:52.723129+00:00",
+              "evidence_type": "synthetic",
+              "files": {
+                "csv": "/workspace/scratch/316faacc80ea/m3-usability-work/Census ETL ירושלים/output/acceptance/attempts/1d21fa537c1a41ed8501c0fc929f1907/synthetic/analytics/generations/377f6948083b40ddb64f4755ef97066a/observations.csv",
+                "database": "/workspace/scratch/316faacc80ea/m3-usability-work/Census ETL ירושלים/output/acceptance/attempts/1d21fa537c1a41ed8501c0fc929f1907/synthetic/analytics/generations/377f6948083b40ddb64f4755ef97066a/census.duckdb",
+                "parquet": "/workspace/scratch/316faacc80ea/m3-usability-work/Census ETL ירושלים/output/acceptance/attempts/1d21fa537c1a41ed8501c0fc929f1907/synthetic/analytics/generations/377f6948083b40ddb64f4755ef97066a/observations.parquet",
+                "quality": "/workspace/scratch/316faacc80ea/m3-usability-work/Census ETL ירושלים/output/acceptance/attempts/1d21fa537c1a41ed8501c0fc929f1907/synthetic/analytics/generations/377f6948083b40ddb64f4755ef97066a/quality.json",
+                "schema": "/workspace/scratch/316faacc80ea/m3-usability-work/Census ETL ירושלים/output/acceptance/attempts/1d21fa537c1a41ed8501c0fc929f1907/synthetic/analytics/generations/377f6948083b40ddb64f4755ef97066a/schema.json",
+                "source_manifest": "/workspace/scratch/316faacc80ea/m3-usability-work/Census ETL ירושלים/output/acceptance/attempts/1d21fa537c1a41ed8501c0fc929f1907/synthetic/analytics/generations/377f6948083b40ddb64f4755ef97066a/source-manifest.json"
+              },
+              "fingerprint": "5f9f568d1673f1c31c45649f49d8dc0ba4356aa5e3f46443ca9b7cd9e9a6b978",
+              "generation_dir": "/workspace/scratch/316faacc80ea/m3-usability-work/Census ETL ירושלים/output/acceptance/attempts/1d21fa537c1a41ed8501c0fc929f1907/synthetic/analytics/generations/377f6948083b40ddb64f4755ef97066a",
+              "generation_id": "377f6948083b40ddb64f4755ef97066a",
+              "hashes": {
+                "csv": {
+                  "byte_count": 105026,
+                  "sha256": "fb5fc7c8de80f1734417261759802e12a80fb509d4833406e419aa438539b392"
+                },
+                "database": {
+                  "byte_count": 4206592,
+                  "sha256": "94c9c78d75e30ad85f96794d3b8388642fa531bd6a06f834ff4fc988cf0e300d"
+                },
+                "parquet": {
+                  "byte_count": 21095,
+                  "sha256": "916a8ca7427bd53c3c8f367f2539d406e41fea1037ced8769cae8e815db505c6"
+                },
+                "quality": {
+                  "byte_count": 707,
+                  "sha256": "12ce100ccd1c29b2a48a800a4c3d8dc3d5a99dbd3250e0f611780855a22d7dc1"
+                },
+                "schema": {
+                  "byte_count": 3765,
+                  "sha256": "57df64fd657cddc6f5347ab223500bb8587375526f78258d1b9ac237b0d618ee"
+                },
+                "source_manifest": {
+                  "byte_count": 38795,
+                  "sha256": "05c173287dab44e404ce210322e690655e5a0c50d4bec445eafb2d9f50899470"
+                }
+              },
+              "manifest_path": "/workspace/scratch/316faacc80ea/m3-usability-work/Census ETL ירושלים/output/acceptance/attempts/1d21fa537c1a41ed8501c0fc929f1907/synthetic/analytics/generations/377f6948083b40ddb64f4755ef97066a/manifest.json",
+              "previous_generation_id": "809c7f6afe22408d8becb4dd58ebddda",
+              "row_count": 24,
+              "row_digest": "d58864680060c97ebe0c19208829513a2ec5a97110bb15e054408eb854c6dd45",
+              "schema_version": 1,
+              "source_run_id": "142dc9c65afa46acab48103c4e3c3689",
+              "status": "published",
+              "transformation_journal": "/workspace/scratch/316faacc80ea/m3-usability-work/Census ETL ירושלים/output/acceptance/attempts/1d21fa537c1a41ed8501c0fc929f1907/synthetic/transformations/640b283a77034a2d90c0f33b375a1983.json"
+            },
+            "row_count": 24,
+            "runs": {
+              "failure": "93fe11102ada4459bec1c5c3b557b0ce",
+              "initial": "81a35e30a39849b8868a79ff88fe9dc9",
+              "repeat": "38f234c468f749b4aa440fcbe08e95c0",
+              "revision": "142dc9c65afa46acab48103c4e3c3689"
+            },
+            "status": "passed"
+          },
+          "started_at_utc": "2026-12-19T09:51:51.224424+00:00",
+          "status": "passed",
+          "summary": "24 synthetic observations; unchanged repeat, revisions, and failed-acquisition preservation."
+        }
+      },
+      "external_gates": {
+        "authenticated_api_data": {
+          "reason": "No fresh authenticated API statistical response has been checked in this attempt.",
+          "status": "not_run"
+        },
+        "client_git_delivery": {
+          "reason": "Acceptance does not push code or verify a client-controlled Git remote.",
+          "status": "not_run"
+        },
+        "client_sign_off": {
+          "reason": "Technical execution does not record a client's contractual sign-off.",
+          "status": "not_run"
+        },
+        "windows_execution": {
+          "reason": "Acceptance has not completed on Windows in this attempt.",
+          "status": "not_run"
+        }
+      },
+      "failed_checks": [],
+      "finished_at_utc": "2026-12-19T09:51:54.741509+00:00",
+      "paths": {
+        "attempt_dir": "/workspace/scratch/316faacc80ea/m3-usability-work/Census ETL ירושלים/output/acceptance/attempts/1d21fa537c1a41ed8501c0fc929f1907",
+        "json": "/workspace/scratch/316faacc80ea/m3-usability-work/Census ETL ירושלים/output/acceptance/acceptance-report.json",
+        "markdown": "/workspace/scratch/316faacc80ea/m3-usability-work/Census ETL ירושלים/output/acceptance/acceptance-report.md"
+      },
+      "platform": "Linux",
+      "python": "3.11.18",
+      "report_version": 1,
+      "requirement_evidence": {
+        "backup_and_restore": "recovery",
+        "configured_source_selection": "configuration",
+        "fresh_live_source_access": "live_selection",
+        "incremental_updates_and_failure_recovery": "synthetic_etl",
+        "installation": "runtime",
+        "original_statistical_values": "official_sample",
+        "source_provenance_and_exact_exports": "official_audit"
+      },
+      "scope": "offline",
+      "started_at_utc": "2026-12-19T09:51:51.040956+00:00",
+      "status": "passed"
+    },
+    "api_key_supplied": false,
+    "commands": [
+      {
+        "check": "guard",
+        "exit_code": 0,
+        "log": "/workspace/scratch/316faacc80ea/m3-usability-work/guard.log"
+      },
+      {
+        "check": "doctor",
+        "exit_code": 0,
+        "log": "/workspace/scratch/316faacc80ea/m3-usability-work/doctor.log"
+      },
+      {
+        "check": "offline_check",
+        "exit_code": 0,
+        "log": "/workspace/scratch/316faacc80ea/m3-usability-work/offline_check.log"
+      },
+      {
+        "check": "menu_exit",
+        "exit_code": 0,
+        "log": "/workspace/scratch/316faacc80ea/m3-usability-work/menu_exit.log"
+      },
+      {
+        "check": "live_launcher_cancel",
+        "exit_code": 130,
+        "log": "/workspace/scratch/316faacc80ea/m3-usability-work/live_launcher_cancel.log"
+      }
+    ],
+    "live_launcher_cancel": "EOF at the configuration prompt produced exit 130 before credential prompting or acceptance; no live acquisition was attempted.",
+    "network_control": "A startup sitecustomize hook rejected socket.create_connection, socket.getaddrinfo, socket.socket.connect, and socket.socket.connect_ex. Its activation was checked in the private interpreter before launcher execution."
+  },
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "recorded_at_utc": "2026-12-19T09:53:30.028502+00:00",
+  "scope": "M3 source installation and public launcher usability on the available Linux computer; not Windows, macOS, or authenticated live API execution.",
+  "static_checks": {
+    "posix_shell_syntax_exit_code": 0,
+    "posix_shell_syntax_stderr": "",
+    "python_ruff_lint_and_format": "passed for scripts/setup.py, deployment/accept_live.py, and tests/test_m3_usability.py",
+    "windows_launchers_have_crlf": true
+  }
+}

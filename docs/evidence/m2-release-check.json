@@ -1,0 +1,66 @@
+{
+  "status": "passed",
+  "verified_at_utc": "2026-12-19T09:21:45.718076+00:00",
+  "application_version": "0.2.0",
+  "python": "3.11.18",
+  "platform": "Linux",
+  "pytest": {
+    "tests": "656",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0",
+    "time": "28.697"
+  },
+  "coverage": {
+    "covered_statements": 2297,
+    "total_statements": 2555,
+    "percent": 89.90215264187867
+  },
+  "ruff_lint": "passed",
+  "ruff_format": "passed",
+  "dependency_consistency": "passed",
+  "wheel_build": "passed",
+  "wheel_installed_offline_sample": "passed",
+  "sdist_build": "passed",
+  "bundled_official_resource_files": 4,
+  "sdist_contains_all_representative_raw_objects": true,
+  "representative_archive": {
+    "history_records": 50,
+    "latest_requests": 50,
+    "run_manifests": 4,
+    "unique_objects": 50,
+    "status": "verified"
+  },
+  "representative_analytics": {
+    "status": "verified",
+    "generation_id": "87fb6245c1d744cf99cfd7613e20caf4",
+    "row_count": 52,
+    "verified_files": 6,
+    "formats_equal": true
+  },
+  "live_original_source_scalar_comparisons": 104,
+  "authenticated_api_data_tested": false,
+  "windows_execution_tested": false,
+  "macos_execution_tested": false,
+  "source_files_sha256": {
+    "src/census_etl/__init__.py": "7de33b673ef5a43c2b1fb49f39e122fc764c7e52837d7b00e9b0abe40debc881",
+    "src/census_etl/__main__.py": "dfcdd02f704ea35d89ab9cd3dbf8083222cfd43fbbb87c1fb145ac6eb890f4a9",
+    "src/census_etl/adapters.py": "2de9a918808b8e43f1eafaeabafa82f3af5d47cdb8fb6c82636871d45e0a1d0b",
+    "src/census_etl/archive.py": "c6a142e502ab665b3c13ac9fd8ece82ce192525b2ecf53d820a9840124fdc988",
+    "src/census_etl/bulk.py": "eb0a952db91923a268609590096a29d89ad3e984839410d7ffdc3a25d86f4f8f",
+    "src/census_etl/catalog.py": "f8b28a67e34ecd5560d602e54d8a5c27fd2a23757e12aeafb88299622ca2aeef",
+    "src/census_etl/cli.py": "35d70db35e751d0979c433d78f3cc31d7965b56c4be88712e52a65def44b0f44",
+    "src/census_etl/config.py": "7a0d5ef13e5691f758db507bc055a449438241f4dd578083518d420c45d253d7",
+    "src/census_etl/demo.py": "c95a5264443cb7109eb77db69306602c1df9ea80050ee3e8d5576901e960c601",
+    "src/census_etl/errors.py": "0707cbf6c8732812098ccd90a91a6f841946795b5b89a94eb7f2a5e348672ec6",
+    "src/census_etl/etl.py": "434d2243aabaff30061e425eeda4a001f99a08162f6fac7d083d209dad02fb33",
+    "src/census_etl/files.py": "9d9fe03fd7f1a05664b16b8c8934b66ca6d3dc8fa7a0556243955266b3e33b54",
+    "src/census_etl/http.py": "aadf28cdfdf532cd95da7456f41cdc66162a4c87557ab6da77df1149b39e6891",
+    "src/census_etl/m2_demo.py": "3ce2e2f62981f934e9bb1eff3d372f3c3a51a0ff5927cb0a558e140684614033",
+    "src/census_etl/normalize.py": "0154402c9d0281bb2acbb9f3fcf780211a2df8da6fbb2994c2eaef40d705e27f",
+    "src/census_etl/pipeline.py": "0783d5ab88774867ccd3ded4b91fd79ef86d51792fa300e498c32a0df40a9fc4",
+    "src/census_etl/schema.py": "d9d565c46f338ecc39ade6200bd590463d1e67b75d0fd1546dd03d0d36943a20",
+    "src/census_etl/warehouse.py": "04e4cb52a4ea0d3bc31e87563745114d50f8b40ccf59db1e43d09fc22e14eab1"
+  },
+  "git_original_bytes_preserved": "verified attributes disable text conversion for bundled resources and processed archive"
+}

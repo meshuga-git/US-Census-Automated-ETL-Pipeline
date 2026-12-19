@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "verified_at_utc": "2026-12-19T09:20:44.962301+00:00",
+  "python": "3.11.18",
+  "platform": "Linux",
+  "module_path": "/workspace/scratch/316faacc80ea/m2-wheel-env/lib/python3.11/site-packages/census_etl/__init__.py",
+  "installed_from_wheel": true,
+  "python_isolated_mode": true,
+  "network_blocked": true,
+  "wheel_sha256": "9b616f24705d7bb5772fd3807ac8437e2f924e6b128f9e109b245b4df3a66339",
+  "runtime": {
+    "duckdb": "2.0.1",
+    "polars": "2.2.0"
+  },
+  "official_sample_rows": 3,
+  "formats_equal": true
+}

@@ -1,0 +1,405 @@
+{
+  "analytical_integrity": {
+    "formats_equal": true,
+    "generation_id": "87fb6245c1d744cf99cfd7613e20caf4",
+    "row_count": 52,
+    "status": "verified",
+    "verified_files": 6
+  },
+  "archive_integrity": {
+    "history_records": 50,
+    "latest_requests": 50,
+    "run_manifests": 4,
+    "status": "verified",
+    "unique_objects": 50
+  },
+  "authenticated_api_data_tested": false,
+  "bulk_files": 24,
+  "direct_source_scalar_comparisons": 104,
+  "evidence_type": "live",
+  "expanded": {
+    "acquisition_manifest": "/workspace/scratch/316faacc80ea/verification-m2/live-six-topics/runs/ed7d0d4ce8e24b86ae026c884237063c.json",
+    "completed_source_requests": 24,
+    "errors": [],
+    "evidence_type": "live",
+    "publication": {
+      "application_version": "0.2.0",
+      "changes": {
+        "deleted": 0,
+        "inserted": 26,
+        "unchanged": 26,
+        "updated": 0
+      },
+      "created_at": "2026-12-19T09:13:45.627387+00:00",
+      "evidence_type": "live",
+      "files": {
+        "csv": "/workspace/scratch/316faacc80ea/verification-m2/live-six-topics/analytics/generations/87fb6245c1d744cf99cfd7613e20caf4/observations.csv",
+        "database": "/workspace/scratch/316faacc80ea/verification-m2/live-six-topics/analytics/generations/87fb6245c1d744cf99cfd7613e20caf4/census.duckdb",
+        "parquet": "/workspace/scratch/316faacc80ea/verification-m2/live-six-topics/analytics/generations/87fb6245c1d744cf99cfd7613e20caf4/observations.parquet",
+        "quality": "/workspace/scratch/316faacc80ea/verification-m2/live-six-topics/analytics/generations/87fb6245c1d744cf99cfd7613e20caf4/quality.json",
+        "schema": "/workspace/scratch/316faacc80ea/verification-m2/live-six-topics/analytics/generations/87fb6245c1d744cf99cfd7613e20caf4/schema.json",
+        "source_manifest": "/workspace/scratch/316faacc80ea/verification-m2/live-six-topics/analytics/generations/87fb6245c1d744cf99cfd7613e20caf4/source-manifest.json"
+      },
+      "fingerprint": "6a126f50bc0167bfb7eb88df84d40926452ce66206b7e4aa1962936c60787a48",
+      "generation_dir": "/workspace/scratch/316faacc80ea/verification-m2/live-six-topics/analytics/generations/87fb6245c1d744cf99cfd7613e20caf4",
+      "generation_id": "87fb6245c1d744cf99cfd7613e20caf4",
+      "hashes": {
+        "csv": {
+          "byte_count": 136030,
+          "sha256": "91bffa75dec8791da3e9a7453282b2f5b77be6ece24d8e91991ab84b7e846266"
+        },
+        "database": {
+          "byte_count": 4206592,
+          "sha256": "be02a6d9b61b99c4927342e0096b52410c4128b82f80483a1ed60a842e076816"
+        },
+        "parquet": {
+          "byte_count": 29263,
+          "sha256": "fc65576b8b413879664bb5677128e690219752e0ffbe7caa65c498db87b5bb26"
+        },
+        "quality": {
+          "byte_count": 796,
+          "sha256": "fac5c6c548b1608b0efba4d487cdd97c7ec304cd6c7786b9a39378818e8ea9a5"
+        },
+        "schema": {
+          "byte_count": 3765,
+          "sha256": "57df64fd657cddc6f5347ab223500bb8587375526f78258d1b9ac237b0d618ee"
+        },
+        "source_manifest": {
+          "byte_count": 138395,
+          "sha256": "3005ef00cf62996ea1a8259fcac8b92402cab313c95d23a2aad42a88eb60f83c"
+        }
+      },
+      "manifest_path": "/workspace/scratch/316faacc80ea/verification-m2/live-six-topics/analytics/generations/87fb6245c1d744cf99cfd7613e20caf4/manifest.json",
+      "previous_generation_id": "2e8e7621a5e744a287340147e58dd616",
+      "row_count": 52,
+      "row_digest": "83eeafb0a529f8f30f2968a62678d9905557e69bf1fb5003c2c6d0fcdb69715d",
+      "schema_version": 1,
+      "source_run_id": "ed7d0d4ce8e24b86ae026c884237063c",
+      "status": "published",
+      "transformation_journal": "/workspace/scratch/316faacc80ea/verification-m2/live-six-topics/transformations/881143f1cef94f009a944c923fc4c92a.json"
+    },
+    "source_mode": "network",
+    "source_run_id": "ed7d0d4ce8e24b86ae026c884237063c",
+    "status": "complete",
+    "warnings": []
+  },
+  "first": {
+    "acquisition_manifest": "/workspace/scratch/316faacc80ea/verification-m2/live-six-topics/runs/9afb7f7074d84e8494fbadb4bd888bc5.json",
+    "completed_source_requests": 12,
+    "errors": [],
+    "evidence_type": "live",
+    "publication": {
+      "application_version": "0.2.0",
+      "changes": {
+        "deleted": 0,
+        "inserted": 26,
+        "unchanged": 0,
+        "updated": 0
+      },
+      "created_at": "2026-12-19T09:12:19.446744+00:00",
+      "evidence_type": "live",
+      "files": {
+        "csv": "/workspace/scratch/316faacc80ea/verification-m2/live-six-topics/analytics/generations/2e8e7621a5e744a287340147e58dd616/observations.csv",
+        "database": "/workspace/scratch/316faacc80ea/verification-m2/live-six-topics/analytics/generations/2e8e7621a5e744a287340147e58dd616/census.duckdb",
+        "parquet": "/workspace/scratch/316faacc80ea/verification-m2/live-six-topics/analytics/generations/2e8e7621a5e744a287340147e58dd616/observations.parquet",
+        "quality": "/workspace/scratch/316faacc80ea/verification-m2/live-six-topics/analytics/generations/2e8e7621a5e744a287340147e58dd616/quality.json",
+        "schema": "/workspace/scratch/316faacc80ea/verification-m2/live-six-topics/analytics/generations/2e8e7621a5e744a287340147e58dd616/schema.json",
+        "source_manifest": "/workspace/scratch/316faacc80ea/verification-m2/live-six-topics/analytics/generations/2e8e7621a5e744a287340147e58dd616/source-manifest.json"
+      },
+      "fingerprint": "0423e46a0cfd90f0e64bfed4ba11bbf9503a7f3f65e226073cf9e6f61e50d2f4",
+      "generation_dir": "/workspace/scratch/316faacc80ea/verification-m2/live-six-topics/analytics/generations/2e8e7621a5e744a287340147e58dd616",
+      "generation_id": "2e8e7621a5e744a287340147e58dd616",
+      "hashes": {
+        "csv": {
+          "byte_count": 68351,
+          "sha256": "19380543d971f5bff5e2e273801dfa81e0f4906ae2ad8c58b8040b1f2fb281fa"
+        },
+        "database": {
+          "byte_count": 2371584,
+          "sha256": "70798a29970d65a1187c180d9e8d350e87039775528d6aa9a71af0403caaf613"
+        },
+        "parquet": {
+          "byte_count": 24056,
+          "sha256": "3e8e8bb724298d24e0c1d87b99d58cf3caaf43005cadf5987bb20d2a3c5b8b7a"
+        },
+        "quality": {
+          "byte_count": 794,
+          "sha256": "d73ad70f9844bd285dbd6b877e1b6521bccbbd1419bbb9eb128c8ef679596e81"
+        },
+        "schema": {
+          "byte_count": 3765,
+          "sha256": "57df64fd657cddc6f5347ab223500bb8587375526f78258d1b9ac237b0d618ee"
+        },
+        "source_manifest": {
+          "byte_count": 69886,
+          "sha256": "51e9022a430a05cca2f0725d567bba6a8dd1cc74e0764171baaec66565800a7c"
+        }
+      },
+      "manifest_path": "/workspace/scratch/316faacc80ea/verification-m2/live-six-topics/analytics/generations/2e8e7621a5e744a287340147e58dd616/manifest.json",
+      "previous_generation_id": null,
+      "row_count": 26,
+      "row_digest": "415348ece42616ea2d043179a10e38f4dda9e3b7481aea6b899414a4b57eae7b",
+      "schema_version": 1,
+      "source_run_id": "9afb7f7074d84e8494fbadb4bd888bc5",
+      "status": "published",
+      "transformation_journal": "/workspace/scratch/316faacc80ea/verification-m2/live-six-topics/transformations/3640302428594ab08fad80d29ccd0aee.json"
+    },
+    "source_mode": "network",
+    "source_run_id": "9afb7f7074d84e8494fbadb4bd888bc5",
+    "status": "complete",
+    "warnings": []
+  },
+  "municipalities": 2,
+  "records": 52,
+  "release_years": [
+    2023,
+    2024
+  ],
+  "repeated": {
+    "acquisition_manifest": "/workspace/scratch/316faacc80ea/verification-m2/live-six-topics/runs/a16785e9db7d4c6d80eec88b3510bf24.json",
+    "completed_source_requests": 24,
+    "errors": [],
+    "evidence_type": "live",
+    "publication": {
+      "application_version": "0.2.0",
+      "changes": {
+        "deleted": 0,
+        "inserted": 0,
+        "unchanged": 52,
+        "updated": 0
+      },
+      "created_at": "2026-12-19T09:13:45.627387+00:00",
+      "evidence_type": "live",
+      "files": {
+        "csv": "/workspace/scratch/316faacc80ea/verification-m2/live-six-topics/analytics/generations/87fb6245c1d744cf99cfd7613e20caf4/observations.csv",
+        "database": "/workspace/scratch/316faacc80ea/verification-m2/live-six-topics/analytics/generations/87fb6245c1d744cf99cfd7613e20caf4/census.duckdb",
+        "parquet": "/workspace/scratch/316faacc80ea/verification-m2/live-six-topics/analytics/generations/87fb6245c1d744cf99cfd7613e20caf4/observations.parquet",
+        "quality": "/workspace/scratch/316faacc80ea/verification-m2/live-six-topics/analytics/generations/87fb6245c1d744cf99cfd7613e20caf4/quality.json",
+        "schema": "/workspace/scratch/316faacc80ea/verification-m2/live-six-topics/analytics/generations/87fb6245c1d744cf99cfd7613e20caf4/schema.json",
+        "source_manifest": "/workspace/scratch/316faacc80ea/verification-m2/live-six-topics/analytics/generations/87fb6245c1d744cf99cfd7613e20caf4/source-manifest.json"
+      },
+      "fingerprint": "6a126f50bc0167bfb7eb88df84d40926452ce66206b7e4aa1962936c60787a48",
+      "generation_dir": "/workspace/scratch/316faacc80ea/verification-m2/live-six-topics/analytics/generations/87fb6245c1d744cf99cfd7613e20caf4",
+      "generation_id": "87fb6245c1d744cf99cfd7613e20caf4",
+      "hashes": {
+        "csv": {
+          "byte_count": 136030,
+          "sha256": "91bffa75dec8791da3e9a7453282b2f5b77be6ece24d8e91991ab84b7e846266"
+        },
+        "database": {
+          "byte_count": 4206592,
+          "sha256": "be02a6d9b61b99c4927342e0096b52410c4128b82f80483a1ed60a842e076816"
+        },
+        "parquet": {
+          "byte_count": 29263,
+          "sha256": "fc65576b8b413879664bb5677128e690219752e0ffbe7caa65c498db87b5bb26"
+        },
+        "quality": {
+          "byte_count": 796,
+          "sha256": "fac5c6c548b1608b0efba4d487cdd97c7ec304cd6c7786b9a39378818e8ea9a5"
+        },
+        "schema": {
+          "byte_count": 3765,
+          "sha256": "57df64fd657cddc6f5347ab223500bb8587375526f78258d1b9ac237b0d618ee"
+        },
+        "source_manifest": {
+          "byte_count": 138395,
+          "sha256": "3005ef00cf62996ea1a8259fcac8b92402cab313c95d23a2aad42a88eb60f83c"
+        }
+      },
+      "manifest_path": "/workspace/scratch/316faacc80ea/verification-m2/live-six-topics/analytics/generations/87fb6245c1d744cf99cfd7613e20caf4/manifest.json",
+      "previous_generation_id": "2e8e7621a5e744a287340147e58dd616",
+      "row_count": 52,
+      "row_digest": "83eeafb0a529f8f30f2968a62678d9905557e69bf1fb5003c2c6d0fcdb69715d",
+      "schema_version": 1,
+      "source_run_id": "ed7d0d4ce8e24b86ae026c884237063c",
+      "status": "unchanged",
+      "transformation_journal": "/workspace/scratch/316faacc80ea/verification-m2/live-six-topics/transformations/f4712ed55b9a4682b66741989c71e986.json"
+    },
+    "source_mode": "network",
+    "source_run_id": "a16785e9db7d4c6d80eec88b3510bf24",
+    "status": "complete",
+    "warnings": []
+  },
+  "source_mode": "network",
+  "sources": [
+    {
+      "byte_count": 239251,
+      "fetched_at": "2026-12-19T09:11:03.398770+00:00",
+      "revision": 1,
+      "sha256": "38ca3509acb5d1601a7a03a8e9f562d1f6a121f081f3cbcbc4490176ff723fd9",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b01003.dat"
+    },
+    {
+      "byte_count": 913559,
+      "fetched_at": "2026-12-19T09:11:05.670744+00:00",
+      "revision": 1,
+      "sha256": "2b163b7bb1f7d1cb966f021dd6d54183e978d6308b0caca1f984340eefce90a7",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b11001.dat"
+    },
+    {
+      "byte_count": 222333,
+      "fetched_at": "2026-12-19T09:11:08.666914+00:00",
+      "revision": 1,
+      "sha256": "20530c33c93443062505a438df45917d61195bb07462a69701b4cce793cd556d",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b19013.dat"
+    },
+    {
+      "byte_count": 1481028,
+      "fetched_at": "2026-12-19T09:11:12.655171+00:00",
+      "revision": 1,
+      "sha256": "c29b619cc65424fe4af911389c070db47422333491d4f54df0e56002549ca3cf",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b19001.dat"
+    },
+    {
+      "byte_count": 3969284,
+      "fetched_at": "2026-12-19T09:11:15.332379+00:00",
+      "revision": 1,
+      "sha256": "efb771950eef0eaa221d231b979b9aa8e664679a5fe0718d5eab1cf653ea301b",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b01001.dat"
+    },
+    {
+      "byte_count": 349947,
+      "fetched_at": "2026-12-19T09:11:18.834493+00:00",
+      "revision": 1,
+      "sha256": "b574c75119e57186752b7b7edbe4bd16fd7dc265a5a906de720366f7757c7363",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b01002.dat"
+    },
+    {
+      "byte_count": 1854403,
+      "fetched_at": "2026-12-19T09:11:22.647884+00:00",
+      "revision": 1,
+      "sha256": "6e3c7262a3ad24b8fab39ec87eff3cc1a3646403db8a49cb4ac3ac2390790078",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b15003.dat"
+    },
+    {
+      "byte_count": 219694,
+      "fetched_at": "2026-12-19T09:11:26.290418+00:00",
+      "revision": 1,
+      "sha256": "f723ca4947844d103487f18c48dc9929842a4a2e8039eebe0e52dd68c4fb36ec",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b25001.dat"
+    },
+    {
+      "byte_count": 394063,
+      "fetched_at": "2026-12-19T09:11:28.886429+00:00",
+      "revision": 1,
+      "sha256": "f3304809e2cde465944db94928f70a13e2c12f4d05b7b08b550c31b4f95af9ee",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b25002.dat"
+    },
+    {
+      "byte_count": 404176,
+      "fetched_at": "2026-12-19T09:11:31.559422+00:00",
+      "revision": 1,
+      "sha256": "92fcc05c45c28592796fcbb17a935dac383ab1cd62e0bbd6a7595a48afe209ed",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b25003.dat"
+    },
+    {
+      "byte_count": 196335,
+      "fetched_at": "2026-12-19T09:11:35.350429+00:00",
+      "revision": 1,
+      "sha256": "f45d5674900b087021e00a4c728ae52ff16d5fbeb856ef9198240d45887d376f",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b25064.dat"
+    },
+    {
+      "byte_count": 234323,
+      "fetched_at": "2026-12-19T09:11:39.269114+00:00",
+      "revision": 1,
+      "sha256": "c39987ce683bc4ac8d5831ac9fb67cbcdfaa9bbb81193bc3af4582ad97353723",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b25077.dat"
+    },
+    {
+      "byte_count": 240811,
+      "fetched_at": "2026-12-19T09:13:04.806944+00:00",
+      "revision": 1,
+      "sha256": "3f04d8c2ad77dab54085f014b795c33c19463eede4539e110247bb329d1025fd",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b01003.dat"
+    },
+    {
+      "byte_count": 919567,
+      "fetched_at": "2026-12-19T09:13:07.214648+00:00",
+      "revision": 1,
+      "sha256": "5bd77eb910b50fa49a17c050bed3f7009f738f18cd509cc55b260a12655250c7",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b11001.dat"
+    },
+    {
+      "byte_count": 224344,
+      "fetched_at": "2026-12-19T09:13:10.660162+00:00",
+      "revision": 1,
+      "sha256": "f78748dc0221551890494e08d8239d7aecbfff9777e96a18d24f5df6a570cd86",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b19013.dat"
+    },
+    {
+      "byte_count": 1490162,
+      "fetched_at": "2026-12-19T09:13:15.919562+00:00",
+      "revision": 1,
+      "sha256": "c59b8286c562904a16691eb7164bb6dc955477dbc11ff951007c46c983b8f910",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b19001.dat"
+    },
+    {
+      "byte_count": 4001266,
+      "fetched_at": "2026-12-19T09:13:20.974502+00:00",
+      "revision": 1,
+      "sha256": "84db6a3a8eda54d882b9a5e6a5bb48864fcbb573a262127ed026ae5fb6d6953e",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b01001.dat"
+    },
+    {
+      "byte_count": 352110,
+      "fetched_at": "2026-12-19T09:13:24.027913+00:00",
+      "revision": 1,
+      "sha256": "37845103dfeed27eea1080c5679774a78cea2d7d7fdbb7af69d8f3f97c3876f4",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b01002.dat"
+    },
+    {
+      "byte_count": 1857136,
+      "fetched_at": "2026-12-19T09:13:26.824205+00:00",
+      "revision": 1,
+      "sha256": "0c933281d2c2e673ae9750bb901f4ac30311416d54c70c72a7b05fd14c572202",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b15003.dat"
+    },
+    {
+      "byte_count": 220984,
+      "fetched_at": "2026-12-19T09:13:29.227928+00:00",
+      "revision": 1,
+      "sha256": "3d117f0af1162d4a78ca3fce7b459e83398068d59002a1c14f58c9c3c6c67e45",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25001.dat"
+    },
+    {
+      "byte_count": 396377,
+      "fetched_at": "2026-12-19T09:13:32.110954+00:00",
+      "revision": 1,
+      "sha256": "0bd1e4dd51f8380cd6feaf223b2c1f6c3c3ab6178224be5febde9764e6afe877",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25002.dat"
+    },
+    {
+      "byte_count": 406711,
+      "fetched_at": "2026-12-19T09:13:36.414979+00:00",
+      "revision": 1,
+      "sha256": "944b9d7aa807cc32c50a50b37af0afac50db914f02dc68bafa628e4227a496ad",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25003.dat"
+    },
+    {
+      "byte_count": 198370,
+      "fetched_at": "2026-12-19T09:13:39.209809+00:00",
+      "revision": 1,
+      "sha256": "8624f9775add1e22ac3a015a753207e0d752bc4c967dda04c22cd9e17ac94b57",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25064.dat"
+    },
+    {
+      "byte_count": 236001,
+      "fetched_at": "2026-12-19T09:13:44.246822+00:00",
+      "revision": 1,
+      "sha256": "27120d5d8a5fd1c91619e86dad921179c8ae170d1fa5ee33ec357da4528c7cb3",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25077.dat"
+    }
+  ],
+  "status": "passed",
+  "topics": [
+    "age",
+    "education",
+    "households",
+    "housing",
+    "income",
+    "population"
+  ],
+  "verified_at_utc": "2026-12-19T09:13:48.851985+00:00"
+}

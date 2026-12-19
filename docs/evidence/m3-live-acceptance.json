@@ -1,0 +1,865 @@
+{
+  "application_version": "1.0.0",
+  "attempt_id": "e988afbbdb7140469de5192508a7b7fc",
+  "checks": {
+    "configuration": {
+      "finished_at_utc": "2026-12-19T09:52:45.902530+00:00",
+      "result": {
+        "allow_empty": false,
+        "allow_empty_snapshot": false,
+        "backoff_seconds": 1.0,
+        "bulk_files": [
+          {
+            "format": "acs_table",
+            "geography_labels_url": null,
+            "name": "2023 ACS 1-year B01003",
+            "reporting_period": "",
+            "sha256": null,
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b01003.dat",
+            "variables": [
+              "B01003_001E"
+            ]
+          },
+          {
+            "format": "acs_table",
+            "geography_labels_url": null,
+            "name": "2023 ACS 1-year B11001",
+            "reporting_period": "",
+            "sha256": null,
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b11001.dat",
+            "variables": [
+              "B11001_001E"
+            ]
+          },
+          {
+            "format": "acs_table",
+            "geography_labels_url": null,
+            "name": "2023 ACS 1-year B19013",
+            "reporting_period": "",
+            "sha256": null,
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b19013.dat",
+            "variables": [
+              "B19013_001E"
+            ]
+          },
+          {
+            "format": "acs_table",
+            "geography_labels_url": null,
+            "name": "2023 ACS 1-year B19001",
+            "reporting_period": "",
+            "sha256": null,
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b19001.dat",
+            "variables": [
+              "B19001_001E"
+            ]
+          },
+          {
+            "format": "acs_table",
+            "geography_labels_url": null,
+            "name": "2023 ACS 1-year B01001",
+            "reporting_period": "",
+            "sha256": null,
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b01001.dat",
+            "variables": [
+              "B01001_001E"
+            ]
+          },
+          {
+            "format": "acs_table",
+            "geography_labels_url": null,
+            "name": "2023 ACS 1-year B01002",
+            "reporting_period": "",
+            "sha256": null,
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b01002.dat",
+            "variables": [
+              "B01002_001E"
+            ]
+          },
+          {
+            "format": "acs_table",
+            "geography_labels_url": null,
+            "name": "2023 ACS 1-year B15003",
+            "reporting_period": "",
+            "sha256": null,
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b15003.dat",
+            "variables": [
+              "B15003_001E",
+              "B15003_022E"
+            ]
+          },
+          {
+            "format": "acs_table",
+            "geography_labels_url": null,
+            "name": "2023 ACS 1-year B25001",
+            "reporting_period": "",
+            "sha256": null,
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b25001.dat",
+            "variables": [
+              "B25001_001E"
+            ]
+          },
+          {
+            "format": "acs_table",
+            "geography_labels_url": null,
+            "name": "2023 ACS 1-year B25002",
+            "reporting_period": "",
+            "sha256": null,
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b25002.dat",
+            "variables": [
+              "B25002_002E"
+            ]
+          },
+          {
+            "format": "acs_table",
+            "geography_labels_url": null,
+            "name": "2023 ACS 1-year B25003",
+            "reporting_period": "",
+            "sha256": null,
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b25003.dat",
+            "variables": [
+              "B25003_002E"
+            ]
+          },
+          {
+            "format": "acs_table",
+            "geography_labels_url": null,
+            "name": "2023 ACS 1-year B25064",
+            "reporting_period": "",
+            "sha256": null,
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b25064.dat",
+            "variables": [
+              "B25064_001E"
+            ]
+          },
+          {
+            "format": "acs_table",
+            "geography_labels_url": null,
+            "name": "2023 ACS 1-year B25077",
+            "reporting_period": "",
+            "sha256": null,
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b25077.dat",
+            "variables": [
+              "B25077_001E"
+            ]
+          },
+          {
+            "format": "acs_table",
+            "geography_labels_url": null,
+            "name": "2024 ACS 1-year B01003",
+            "reporting_period": "",
+            "sha256": null,
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b01003.dat",
+            "variables": [
+              "B01003_001E"
+            ]
+          },
+          {
+            "format": "acs_table",
+            "geography_labels_url": null,
+            "name": "2024 ACS 1-year B11001",
+            "reporting_period": "",
+            "sha256": null,
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b11001.dat",
+            "variables": [
+              "B11001_001E"
+            ]
+          },
+          {
+            "format": "acs_table",
+            "geography_labels_url": null,
+            "name": "2024 ACS 1-year B19013",
+            "reporting_period": "",
+            "sha256": null,
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b19013.dat",
+            "variables": [
+              "B19013_001E"
+            ]
+          },
+          {
+            "format": "acs_table",
+            "geography_labels_url": null,
+            "name": "2024 ACS 1-year B19001",
+            "reporting_period": "",
+            "sha256": null,
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b19001.dat",
+            "variables": [
+              "B19001_001E"
+            ]
+          },
+          {
+            "format": "acs_table",
+            "geography_labels_url": null,
+            "name": "2024 ACS 1-year B01001",
+            "reporting_period": "",
+            "sha256": null,
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b01001.dat",
+            "variables": [
+              "B01001_001E"
+            ]
+          },
+          {
+            "format": "acs_table",
+            "geography_labels_url": null,
+            "name": "2024 ACS 1-year B01002",
+            "reporting_period": "",
+            "sha256": null,
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b01002.dat",
+            "variables": [
+              "B01002_001E"
+            ]
+          },
+          {
+            "format": "acs_table",
+            "geography_labels_url": null,
+            "name": "2024 ACS 1-year B15003",
+            "reporting_period": "",
+            "sha256": null,
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b15003.dat",
+            "variables": [
+              "B15003_001E",
+              "B15003_022E"
+            ]
+          },
+          {
+            "format": "acs_table",
+            "geography_labels_url": null,
+            "name": "2024 ACS 1-year B25001",
+            "reporting_period": "",
+            "sha256": null,
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25001.dat",
+            "variables": [
+              "B25001_001E"
+            ]
+          },
+          {
+            "format": "acs_table",
+            "geography_labels_url": null,
+            "name": "2024 ACS 1-year B25002",
+            "reporting_period": "",
+            "sha256": null,
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25002.dat",
+            "variables": [
+              "B25002_002E"
+            ]
+          },
+          {
+            "format": "acs_table",
+            "geography_labels_url": null,
+            "name": "2024 ACS 1-year B25003",
+            "reporting_period": "",
+            "sha256": null,
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25003.dat",
+            "variables": [
+              "B25003_002E"
+            ]
+          },
+          {
+            "format": "acs_table",
+            "geography_labels_url": null,
+            "name": "2024 ACS 1-year B25064",
+            "reporting_period": "",
+            "sha256": null,
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25064.dat",
+            "variables": [
+              "B25064_001E"
+            ]
+          },
+          {
+            "format": "acs_table",
+            "geography_labels_url": null,
+            "name": "2024 ACS 1-year B25077",
+            "reporting_period": "",
+            "sha256": null,
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25077.dat",
+            "variables": [
+              "B25077_001E"
+            ]
+          }
+        ],
+        "config_path": "/workspace/scratch/316faacc80ea/census-etl-m3/examples/bulk-six-topics.toml",
+        "datasets": [],
+        "geographies": [
+          {
+            "code": "44000",
+            "county": null,
+            "level": "place",
+            "name": "Los Angeles city, California",
+            "state": "06"
+          },
+          {
+            "code": "35000",
+            "county": null,
+            "level": "place",
+            "name": "Houston city, Texas",
+            "state": "48"
+          }
+        ],
+        "key_env": "CENSUS_API_KEY",
+        "max_attempts": 3,
+        "max_data_requests": 1000,
+        "max_observations": 10000,
+        "max_response_bytes": 67108864,
+        "output_dir": "/workspace/scratch/316faacc80ea/census-etl-m3/output/bulk-six-topics",
+        "project_name": "six-topic-two-year-bulk-example",
+        "timeout_seconds": 30.0
+      },
+      "started_at_utc": "2026-12-19T09:52:45.900213+00:00",
+      "status": "passed",
+      "summary": "Client settings validated locally; live checks use an isolated output. Source availability is not inferred by this local check."
+    },
+    "live_selection": {
+      "finished_at_utc": "2026-12-19T09:56:01.443893+00:00",
+      "result": {
+        "audit": {
+          "analytical_integrity": {
+            "formats_equal": true,
+            "generation_id": "8d1f2bee6d804fd89e96690b24a6f40b",
+            "row_count": 52,
+            "status": "verified",
+            "verified_files": 6
+          },
+          "application_version": "1.0.0",
+          "audit_version": 1,
+          "audited_at_utc": "2026-12-19T09:56:01.443059+00:00",
+          "columns_compared_per_observation": 43,
+          "evidence_type": "live",
+          "generation_id": "8d1f2bee6d804fd89e96690b24a6f40b",
+          "network_requests": 0,
+          "observation_source_references": 208,
+          "observations_compared": 52,
+          "output_dir": "/workspace/scratch/316faacc80ea/m3-validation/live-acceptance/attempts/e988afbbdb7140469de5192508a7b7fc/live",
+          "quality_counts_equal": true,
+          "raw_integrity": {
+            "history_records": 72,
+            "latest_requests": 50,
+            "run_manifests": 1,
+            "status": "verified",
+            "unique_objects": 50
+          },
+          "referenced_source_objects": 50,
+          "scalar_comparisons": 2236,
+          "schema_version": 1,
+          "scope": "Current snapshot reconstructed with this application from the generation's archived sources; not an independent statistical estimate or a new source retrieval.",
+          "source_cells": 52,
+          "source_mode": "network",
+          "source_reconstruction_equal": true,
+          "source_run_id": "667e19826c904e78ba18944fc7469619",
+          "status": "verified"
+        },
+        "authenticated_api_data_tested": false,
+        "cache_reused": false,
+        "fresh_bulk_responses": 24,
+        "fresh_source_requests": 72,
+        "fresh_statistical_api_responses": 0,
+        "generation_id": "8d1f2bee6d804fd89e96690b24a6f40b",
+        "output_dir": "/workspace/scratch/316faacc80ea/m3-validation/live-acceptance/attempts/e988afbbdb7140469de5192508a7b7fc/live",
+        "row_count": 52,
+        "source_mode": "network",
+        "source_run_id": "667e19826c904e78ba18944fc7469619",
+        "status": "passed"
+      },
+      "started_at_utc": "2026-12-19T09:52:45.917317+00:00",
+      "status": "passed",
+      "summary": "Fresh configured acquisition and complete source reconstruction."
+    },
+    "official_audit": {
+      "finished_at_utc": "2026-12-19T09:52:45.161313+00:00",
+      "result": {
+        "analytical_integrity": {
+          "formats_equal": true,
+          "generation_id": "16dcb2c829b24f68b33f488fa25ab614",
+          "row_count": 3,
+          "status": "verified",
+          "verified_files": 6
+        },
+        "application_version": "1.0.0",
+        "audit_version": 1,
+        "audited_at_utc": "2026-12-19T09:52:45.161203+00:00",
+        "columns_compared_per_observation": 43,
+        "evidence_type": "live",
+        "generation_id": "16dcb2c829b24f68b33f488fa25ab614",
+        "network_requests": 0,
+        "observation_source_references": 12,
+        "observations_compared": 3,
+        "output_dir": "/workspace/scratch/316faacc80ea/m3-validation/live-acceptance/attempts/e988afbbdb7140469de5192508a7b7fc/official",
+        "quality_counts_equal": true,
+        "raw_integrity": {
+          "history_records": 3,
+          "latest_requests": 3,
+          "run_manifests": 1,
+          "status": "verified",
+          "unique_objects": 3
+        },
+        "referenced_source_objects": 3,
+        "scalar_comparisons": 129,
+        "schema_version": 1,
+        "scope": "Current snapshot reconstructed with this application from the generation's archived sources; not an independent statistical estimate or a new source retrieval.",
+        "source_cells": 3,
+        "source_mode": "bundled_official",
+        "source_reconstruction_equal": true,
+        "source_run_id": "8ebe614c82134bd98bed2582d2539c28",
+        "status": "verified"
+      },
+      "started_at_utc": "2026-12-19T09:52:44.947898+00:00",
+      "status": "passed",
+      "summary": "All current official sample fields reconstructed from original archived bytes."
+    },
+    "official_sample": {
+      "finished_at_utc": "2026-12-19T09:52:44.939779+00:00",
+      "result": {
+        "generation_id": "16dcb2c829b24f68b33f488fa25ab614",
+        "known_source_scalars_compared": 6,
+        "network_requests": 0,
+        "output_dir": "/workspace/scratch/316faacc80ea/m3-validation/live-acceptance/attempts/e988afbbdb7140469de5192508a7b7fc/official",
+        "row_count": 3,
+        "source_mode": "bundled_official",
+        "status": "passed"
+      },
+      "started_at_utc": "2026-12-19T09:52:44.411017+00:00",
+      "status": "passed",
+      "summary": "Three authentic bundled population observations and six known source scalars."
+    },
+    "recovery": {
+      "finished_at_utc": "2026-12-19T09:52:45.885993+00:00",
+      "result": {
+        "audit": {
+          "analytical_integrity": {
+            "formats_equal": true,
+            "generation_id": "16dcb2c829b24f68b33f488fa25ab614",
+            "row_count": 3,
+            "status": "verified",
+            "verified_files": 6
+          },
+          "application_version": "1.0.0",
+          "audit_version": 1,
+          "audited_at_utc": "2026-12-19T09:52:45.885838+00:00",
+          "columns_compared_per_observation": 43,
+          "evidence_type": "live",
+          "generation_id": "16dcb2c829b24f68b33f488fa25ab614",
+          "network_requests": 0,
+          "observation_source_references": 12,
+          "observations_compared": 3,
+          "output_dir": "/workspace/scratch/316faacc80ea/m3-validation/live-acceptance/attempts/e988afbbdb7140469de5192508a7b7fc/restored-official",
+          "quality_counts_equal": true,
+          "raw_integrity": {
+            "history_records": 3,
+            "latest_requests": 3,
+            "run_manifests": 1,
+            "status": "verified",
+            "unique_objects": 3
+          },
+          "referenced_source_objects": 3,
+          "scalar_comparisons": 129,
+          "schema_version": 1,
+          "scope": "Current snapshot reconstructed with this application from the generation's archived sources; not an independent statistical estimate or a new source retrieval.",
+          "source_cells": 3,
+          "source_mode": "bundled_official",
+          "source_reconstruction_equal": true,
+          "source_run_id": "8ebe614c82134bd98bed2582d2539c28",
+          "status": "verified"
+        },
+        "backup": {
+          "analytical_integrity": {
+            "formats_equal": true,
+            "generation_id": "16dcb2c829b24f68b33f488fa25ab614",
+            "row_count": 3,
+            "status": "verified",
+            "verified_files": 6
+          },
+          "backup_bytes": 294103,
+          "backup_id": "881831af1ebd4eebae66b8089c832c1c",
+          "backup_path": "/workspace/scratch/316faacc80ea/m3-validation/live-acceptance/attempts/e988afbbdb7140469de5192508a7b7fc/official-backup.zip",
+          "backup_sha256": "918ec5084822fc82be938cc39e71a6a2bd775ee96cafb912754512a260d028f7",
+          "current_generation_id": "16dcb2c829b24f68b33f488fa25ab614",
+          "evidence_type": "live",
+          "file_count": 23,
+          "raw_integrity": {
+            "history_records": 3,
+            "latest_requests": 3,
+            "run_manifests": 1,
+            "status": "verified",
+            "unique_objects": 3
+          },
+          "status": "created",
+          "total_bytes": 3974832
+        },
+        "inspection": {
+          "backup_id": "881831af1ebd4eebae66b8089c832c1c",
+          "backup_path": "/workspace/scratch/316faacc80ea/m3-validation/live-acceptance/attempts/e988afbbdb7140469de5192508a7b7fc/official-backup.zip",
+          "current_generation_id": "16dcb2c829b24f68b33f488fa25ab614",
+          "evidence_type": "live",
+          "file_count": 23,
+          "manifest": {
+            "analytical_integrity": {
+              "formats_equal": true,
+              "generation_id": "16dcb2c829b24f68b33f488fa25ab614",
+              "row_count": 3,
+              "status": "verified",
+              "verified_files": 6
+            },
+            "application_version": "1.0.0",
+            "backup_id": "881831af1ebd4eebae66b8089c832c1c",
+            "backup_schema_version": 1,
+            "created_at_utc": "2026-12-19T09:52:45.437911+00:00",
+            "current_generation_id": "16dcb2c829b24f68b33f488fa25ab614",
+            "evidence_type": "live",
+            "file_count": 23,
+            "files": [
+              {
+                "byte_count": 53,
+                "path": ".census-etl-archive.json",
+                "sha256": "6d7ab36a06d600edb90d0a9655525f6a2a26552d7b188fd00c17fa33ddde3922"
+              },
+              {
+                "byte_count": 261,
+                "path": "analytics/current.json",
+                "sha256": "3f93641dc46c9e5f10d2d2b44bb516793c2e71deb75deeaa658ac5147cd578c6"
+              },
+              {
+                "byte_count": 2371584,
+                "path": "analytics/generations/16dcb2c829b24f68b33f488fa25ab614/census.duckdb",
+                "sha256": "4fd7d8fbda46535a5427d485e0eecc510c6fe087287e54ee499d71216d4742f6"
+              },
+              {
+                "byte_count": 1969,
+                "path": "analytics/generations/16dcb2c829b24f68b33f488fa25ab614/manifest.json",
+                "sha256": "0ef5a6f83d3017b1b41d2900323eece761fe1b9d0570979ccd8ca1482549512d"
+              },
+              {
+                "byte_count": 8361,
+                "path": "analytics/generations/16dcb2c829b24f68b33f488fa25ab614/observations.csv",
+                "sha256": "84423b71c18a40bbcb8cc0d7e486355a6bf8c28cf2bcf5fca161aefb6207b10b"
+              },
+              {
+                "byte_count": 18348,
+                "path": "analytics/generations/16dcb2c829b24f68b33f488fa25ab614/observations.parquet",
+                "sha256": "0567c9bc9fcac079e613d393c8e21732ad5b7a610a34dc140da084619058c72c"
+              },
+              {
+                "byte_count": 795,
+                "path": "analytics/generations/16dcb2c829b24f68b33f488fa25ab614/quality.json",
+                "sha256": "9b1a13c71b3001434bcb32cedc88f2195ccfedd5ab5ed9be61466d2b5eaee8f0"
+              },
+              {
+                "byte_count": 3765,
+                "path": "analytics/generations/16dcb2c829b24f68b33f488fa25ab614/schema.json",
+                "sha256": "57df64fd657cddc6f5347ab223500bb8587375526f78258d1b9ac237b0d618ee"
+              },
+              {
+                "byte_count": 7261,
+                "path": "analytics/generations/16dcb2c829b24f68b33f488fa25ab614/source-manifest.json",
+                "sha256": "eb2caa6fa98f6026a17ec366f45087d43fa75d5c68c2820093e059c3d960cec4"
+              },
+              {
+                "byte_count": 1091,
+                "path": "logs/8ebe614c82134bd98bed2582d2539c28.jsonl",
+                "sha256": "18618f5cc6e078791ae874b34c73e647ddf30e0ff781e76fafb7ea9ddd663e21"
+              },
+              {
+                "byte_count": 899,
+                "path": "raw/history/0f3486fe078a789604c24358a7ca0af60311a9d73ab6142ef4983e6f4481dc7d/ff3df93850264134a8cbc692e6913d4d.json",
+                "sha256": "58c536526f2ff67231c3da2437b97fb26120f8f71c0a91dd97d300f32ae03b4c"
+              },
+              {
+                "byte_count": 1176,
+                "path": "raw/history/339d5aa363ab313a9fc832df0a5a4ba6e2edad85c31c9675a286542abfafde27/19f31b002efb488ea8393f334a1cbbc8.json",
+                "sha256": "db84a15ace04ff742dd43c0ed26be70ade6b056fb38e20a9fa654596e03e935e"
+              },
+              {
+                "byte_count": 997,
+                "path": "raw/history/9a35bb1c542deb6d2a6837509cf0019d0e0693008f48572bd1a9163ab29303b1/38544c24c7de4ef19e7f30f1f54f7e30.json",
+                "sha256": "8f942deb401a7a4995a3243b5a315f9fb4c1d497bb3caefb46db7a6ae675c5c4"
+              },
+              {
+                "byte_count": 1065169,
+                "path": "raw/objects/21/2155acb3c81672eee9b0bd971cca60cd77d8b66222b34973928f57c087ea4afe.bin",
+                "sha256": "2155acb3c81672eee9b0bd971cca60cd77d8b66222b34973928f57c087ea4afe"
+              },
+              {
+                "byte_count": 240811,
+                "path": "raw/objects/3f/3f04d8c2ad77dab54085f014b795c33c19463eede4539e110247bb329d1025fd.bin",
+                "sha256": "3f04d8c2ad77dab54085f014b795c33c19463eede4539e110247bb329d1025fd"
+              },
+              {
+                "byte_count": 236432,
+                "path": "raw/objects/44/449a974513cccc0141454d9e57ff56f7acc25c8b7168ce6fe6cb7cc08154e1eb.bin",
+                "sha256": "449a974513cccc0141454d9e57ff56f7acc25c8b7168ce6fe6cb7cc08154e1eb"
+              },
+              {
+                "byte_count": 899,
+                "path": "raw/requests/0f3486fe078a789604c24358a7ca0af60311a9d73ab6142ef4983e6f4481dc7d.json",
+                "sha256": "58c536526f2ff67231c3da2437b97fb26120f8f71c0a91dd97d300f32ae03b4c"
+              },
+              {
+                "byte_count": 1176,
+                "path": "raw/requests/339d5aa363ab313a9fc832df0a5a4ba6e2edad85c31c9675a286542abfafde27.json",
+                "sha256": "db84a15ace04ff742dd43c0ed26be70ade6b056fb38e20a9fa654596e03e935e"
+              },
+              {
+                "byte_count": 997,
+                "path": "raw/requests/9a35bb1c542deb6d2a6837509cf0019d0e0693008f48572bd1a9163ab29303b1.json",
+                "sha256": "8f942deb401a7a4995a3243b5a315f9fb4c1d497bb3caefb46db7a6ae675c5c4"
+              },
+              {
+                "byte_count": 7261,
+                "path": "runs/8ebe614c82134bd98bed2582d2539c28.json",
+                "sha256": "eb2caa6fa98f6026a17ec366f45087d43fa75d5c68c2820093e059c3d960cec4"
+              },
+              {
+                "byte_count": 671,
+                "path": "sample-config.toml",
+                "sha256": "ce7fda79dedc32dc651985947b888bb00c96f72ab0c72f581a6d79ed17c167df"
+              },
+              {
+                "byte_count": 4212,
+                "path": "sample-result.json",
+                "sha256": "83d24d8f38363573e9f1ddd6e7646fcc5ccf3a92ad06c3ca9f1f745887805b12"
+              },
+              {
+                "byte_count": 644,
+                "path": "transformations/d87e746d17ef4f63a8fb4e67e748d098.json",
+                "sha256": "a878806853fdf2b46148f07bb5ab5b996a4fa747b1b5e353c8abf3469be02934"
+              }
+            ],
+            "kind": "census-etl-backup",
+            "raw_integrity": {
+              "history_records": 3,
+              "latest_requests": 3,
+              "run_manifests": 1,
+              "status": "verified",
+              "unique_objects": 3
+            },
+            "source_basename": "official",
+            "total_bytes": 3974832
+          },
+          "status": "verified",
+          "total_bytes": 3974832
+        },
+        "restoration": {
+          "analytical_integrity": {
+            "formats_equal": true,
+            "generation_id": "16dcb2c829b24f68b33f488fa25ab614",
+            "row_count": 3,
+            "status": "verified",
+            "verified_files": 6
+          },
+          "backup_id": "881831af1ebd4eebae66b8089c832c1c",
+          "backup_path": "/workspace/scratch/316faacc80ea/m3-validation/live-acceptance/attempts/e988afbbdb7140469de5192508a7b7fc/official-backup.zip",
+          "current_generation_id": "16dcb2c829b24f68b33f488fa25ab614",
+          "evidence_type": "live",
+          "file_count": 23,
+          "output_dir": "/workspace/scratch/316faacc80ea/m3-validation/live-acceptance/attempts/e988afbbdb7140469de5192508a7b7fc/restored-official",
+          "raw_integrity": {
+            "history_records": 3,
+            "latest_requests": 3,
+            "run_manifests": 1,
+            "status": "verified",
+            "unique_objects": 3
+          },
+          "status": "restored",
+          "total_bytes": 3974832
+        },
+        "status": "passed"
+      },
+      "started_at_utc": "2026-12-19T09:52:45.186527+00:00",
+      "status": "passed",
+      "summary": "Verified backup, restore to a new directory, and complete source reconstruction."
+    },
+    "runtime": {
+      "finished_at_utc": "2026-12-19T09:52:41.549639+00:00",
+      "result": {
+        "application_version": "1.0.0",
+        "executable": "/workspace/scratch/316faacc80ea/.venv-dev/bin/python",
+        "platform": "Linux",
+        "primary_test_target": "Python 3.11",
+        "python": "3.11.18",
+        "runtime_dependencies": {
+          "duckdb": "2.0.1",
+          "polars": "2.2.0"
+        },
+        "status": "ready",
+        "tls": "OpenSSL 3.5.10 1 Dec 2026"
+      },
+      "started_at_utc": "2026-12-19T09:52:41.204618+00:00",
+      "status": "passed",
+      "summary": "Installed Python, DuckDB, and Polars checks completed."
+    },
+    "synthetic_audit": {
+      "finished_at_utc": "2026-12-19T09:52:44.403371+00:00",
+      "result": {
+        "analytical_integrity": {
+          "formats_equal": true,
+          "generation_id": "0c13c321ca72489c85e0530be20a4f9b",
+          "row_count": 24,
+          "status": "verified",
+          "verified_files": 6
+        },
+        "application_version": "1.0.0",
+        "audit_version": 1,
+        "audited_at_utc": "2026-12-19T09:52:44.403193+00:00",
+        "columns_compared_per_observation": 43,
+        "evidence_type": "synthetic",
+        "generation_id": "0c13c321ca72489c85e0530be20a4f9b",
+        "network_requests": 0,
+        "observation_source_references": 120,
+        "observations_compared": 24,
+        "output_dir": "/workspace/scratch/316faacc80ea/m3-validation/live-acceptance/attempts/e988afbbdb7140469de5192508a7b7fc/synthetic",
+        "quality_counts_equal": true,
+        "raw_integrity": {
+          "history_records": 54,
+          "latest_requests": 19,
+          "run_manifests": 4,
+          "status": "verified",
+          "unique_objects": 14
+        },
+        "referenced_source_objects": 16,
+        "scalar_comparisons": 1032,
+        "schema_version": 1,
+        "scope": "Current snapshot reconstructed with this application from the generation's archived sources; not an independent statistical estimate or a new source retrieval.",
+        "source_cells": 24,
+        "source_mode": "synthetic",
+        "source_reconstruction_equal": true,
+        "source_run_id": "d231fbd8fb384ce6b6f3612d75273235",
+        "status": "verified"
+      },
+      "started_at_utc": "2026-12-19T09:52:44.141933+00:00",
+      "status": "passed",
+      "summary": "All current synthetic fields reconstructed from archived inputs."
+    },
+    "synthetic_etl": {
+      "finished_at_utc": "2026-12-19T09:52:44.130814+00:00",
+      "result": {
+        "analytical_integrity": {
+          "formats_equal": true,
+          "generation_id": "0c13c321ca72489c85e0530be20a4f9b",
+          "row_count": 24,
+          "status": "verified",
+          "verified_files": 6
+        },
+        "archive_integrity": {
+          "history_records": 54,
+          "latest_requests": 19,
+          "run_manifests": 4,
+          "status": "verified",
+          "unique_objects": 14
+        },
+        "checks": {
+          "failed_acquisition_kept_previous_generation": true,
+          "initial_publication": true,
+          "repeat_data_requests": 0,
+          "revised_observations": 24,
+          "unchanged_snapshot_reused": true
+        },
+        "evidence_type": "synthetic",
+        "message": "Synthetic fixtures only; no official statistical observations or network requests.",
+        "publication": {
+          "application_version": "1.0.0",
+          "changes": {
+            "deleted": 0,
+            "inserted": 0,
+            "unchanged": 0,
+            "updated": 24
+          },
+          "created_at": "2026-12-19T09:52:43.771354+00:00",
+          "evidence_type": "synthetic",
+          "files": {
+            "csv": "/workspace/scratch/316faacc80ea/m3-validation/live-acceptance/attempts/e988afbbdb7140469de5192508a7b7fc/synthetic/analytics/generations/0c13c321ca72489c85e0530be20a4f9b/observations.csv",
+            "database": "/workspace/scratch/316faacc80ea/m3-validation/live-acceptance/attempts/e988afbbdb7140469de5192508a7b7fc/synthetic/analytics/generations/0c13c321ca72489c85e0530be20a4f9b/census.duckdb",
+            "parquet": "/workspace/scratch/316faacc80ea/m3-validation/live-acceptance/attempts/e988afbbdb7140469de5192508a7b7fc/synthetic/analytics/generations/0c13c321ca72489c85e0530be20a4f9b/observations.parquet",
+            "quality": "/workspace/scratch/316faacc80ea/m3-validation/live-acceptance/attempts/e988afbbdb7140469de5192508a7b7fc/synthetic/analytics/generations/0c13c321ca72489c85e0530be20a4f9b/quality.json",
+            "schema": "/workspace/scratch/316faacc80ea/m3-validation/live-acceptance/attempts/e988afbbdb7140469de5192508a7b7fc/synthetic/analytics/generations/0c13c321ca72489c85e0530be20a4f9b/schema.json",
+            "source_manifest": "/workspace/scratch/316faacc80ea/m3-validation/live-acceptance/attempts/e988afbbdb7140469de5192508a7b7fc/synthetic/analytics/generations/0c13c321ca72489c85e0530be20a4f9b/source-manifest.json"
+          },
+          "fingerprint": "5f9f568d1673f1c31c45649f49d8dc0ba4356aa5e3f46443ca9b7cd9e9a6b978",
+          "generation_dir": "/workspace/scratch/316faacc80ea/m3-validation/live-acceptance/attempts/e988afbbdb7140469de5192508a7b7fc/synthetic/analytics/generations/0c13c321ca72489c85e0530be20a4f9b",
+          "generation_id": "0c13c321ca72489c85e0530be20a4f9b",
+          "hashes": {
+            "csv": {
+              "byte_count": 105026,
+              "sha256": "ca59bf9ece8701890e700c8cd8eba0231cb07ac7884fc6aed730af53b6c53d39"
+            },
+            "database": {
+              "byte_count": 4206592,
+              "sha256": "13683dc72a85c5e319030e66e208ba445913db71a2a0793950b029c55d6cd4d5"
+            },
+            "parquet": {
+              "byte_count": 21090,
+              "sha256": "58247576e9c66bf84cae66d7999a9e0baac553d20fbe30207ebc445e0c35315b"
+            },
+            "quality": {
+              "byte_count": 707,
+              "sha256": "91604486a1451eee06cc9b8d9f84b9e89231fc35cf7f589b2d82d868b8c73e8e"
+            },
+            "schema": {
+              "byte_count": 3765,
+              "sha256": "57df64fd657cddc6f5347ab223500bb8587375526f78258d1b9ac237b0d618ee"
+            },
+            "source_manifest": {
+              "byte_count": 38731,
+              "sha256": "a7ce171fc1a44ddb0bdee998db5f30059b5050eb34da55521f7c79695a119f88"
+            }
+          },
+          "manifest_path": "/workspace/scratch/316faacc80ea/m3-validation/live-acceptance/attempts/e988afbbdb7140469de5192508a7b7fc/synthetic/analytics/generations/0c13c321ca72489c85e0530be20a4f9b/manifest.json",
+          "previous_generation_id": "9a0ace56476648f995ab0a841dfe5b2d",
+          "row_count": 24,
+          "row_digest": "d58864680060c97ebe0c19208829513a2ec5a97110bb15e054408eb854c6dd45",
+          "schema_version": 1,
+          "source_run_id": "d231fbd8fb384ce6b6f3612d75273235",
+          "status": "published",
+          "transformation_journal": "/workspace/scratch/316faacc80ea/m3-validation/live-acceptance/attempts/e988afbbdb7140469de5192508a7b7fc/synthetic/transformations/dc2534c4442d4877b116c91488d668c5.json"
+        },
+        "row_count": 24,
+        "runs": {
+          "failure": "7acb04690174495789b3fe6686bceb0d",
+          "initial": "9c7f477a7aa54ec4b020647698cb6b08",
+          "repeat": "cee0f2fe12914455a6649094b24a66c5",
+          "revision": "d231fbd8fb384ce6b6f3612d75273235"
+        },
+        "status": "passed"
+      },
+      "started_at_utc": "2026-12-19T09:52:41.561829+00:00",
+      "status": "passed",
+      "summary": "24 synthetic observations; unchanged repeat, revisions, and failed-acquisition preservation."
+    }
+  },
+  "external_gates": {
+    "authenticated_api_data": {
+      "reason": "This live configuration contains bulk files only; authenticated API data was not tested.",
+      "status": "not_requested"
+    },
+    "client_git_delivery": {
+      "reason": "Acceptance does not push code or verify a client-controlled Git remote.",
+      "status": "not_run"
+    },
+    "client_sign_off": {
+      "reason": "Technical execution does not record a client's contractual sign-off.",
+      "status": "not_run"
+    },
+    "windows_execution": {
+      "reason": "Acceptance has not completed on Windows in this attempt.",
+      "status": "not_run"
+    }
+  },
+  "failed_checks": [],
+  "finished_at_utc": "2026-12-19T09:56:01.453045+00:00",
+  "paths": {
+    "attempt_dir": "/workspace/scratch/316faacc80ea/m3-validation/live-acceptance/attempts/e988afbbdb7140469de5192508a7b7fc",
+    "json": "/workspace/scratch/316faacc80ea/m3-validation/live-acceptance/acceptance-report.json",
+    "markdown": "/workspace/scratch/316faacc80ea/m3-validation/live-acceptance/acceptance-report.md"
+  },
+  "platform": "Linux",
+  "python": "3.11.18",
+  "report_version": 1,
+  "requirement_evidence": {
+    "backup_and_restore": "recovery",
+    "configured_source_selection": "configuration",
+    "fresh_live_source_access": "live_selection",
+    "incremental_updates_and_failure_recovery": "synthetic_etl",
+    "installation": "runtime",
+    "original_statistical_values": "official_sample",
+    "source_provenance_and_exact_exports": "official_audit"
+  },
+  "scope": "offline_and_requested_live_selection",
+  "started_at_utc": "2026-12-19T09:52:41.197732+00:00",
+  "status": "passed"
+}
