@@ -1,0 +1,38 @@
+# Check metadata for representative historical ACS and Decennial releases.
+# Fetching data requires your own activated API key; planning does not.
+schema_version = 1
+
+[project]
+name = "historical-municipal-sources"
+output_dir = "../output/historical"
+
+[[datasets]]
+dataset = "acs/acs5"
+years = [2009, 2014, 2019, 2023]
+# B15002 is available in the older releases. These education counts are
+# total population 25+, males with a bachelor's degree, and females with one.
+# Preserve separate source observations without summing or harmonizing them.
+variables = ["B01003_001E", "B11001_001E", "B19013_001E", "B01002_001E", "B15002_001E", "B15002_015E", "B15002_032E", "B25001_001E"]
+include_moe = true
+include_annotations = true
+
+[[datasets]]
+dataset = "dec/sf1"
+years = [2000, 2010]
+# The application selects release-specific population and housing defaults.
+
+[[datasets]]
+dataset = "dec/dhc"
+years = [2020]
+
+[[geographies]]
+level = "place"
+state = "48"
+code = "35000"
+name = "Houston"
+
+[[geographies]]
+level = "place"
+state = "06"
+code = "44000"
+name = "Los Angeles"

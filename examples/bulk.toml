@@ -1,0 +1,26 @@
+# Public ACS table, processed for three municipalities without an API key.
+schema_version = 1
+[project]
+name = "population-bulk-example"
+output_dir = "../output/bulk"
+[[bulk_files]]
+name = "2024 ACS 1-year population"
+url = "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b01003.dat"
+format = "acs_table"
+variables = ["B01003_001E"]
+
+[[geographies]]
+level = "place"
+state = "06"
+code = "00562"
+name = "Alameda city, California"
+[[geographies]]
+level = "place"
+state = "06"
+code = "44000"
+name = "Los Angeles city, California"
+[[geographies]]
+level = "place"
+state = "48"
+code = "35000"
+name = "Houston city, Texas"

@@ -1,0 +1,167 @@
+# Real ACS 1-year tables for two reporting years and six subject areas.
+# Run with: python -m census_etl run --config examples/bulk-six-topics.toml
+# Public bulk downloads and their metadata do not require an API key.
+schema_version = 1
+[project]
+name = "six-topic-two-year-bulk-example"
+output_dir = "../output/bulk-six-topics"
+[api]
+max_response_bytes = 67108864
+max_attempts = 3
+[processing]
+max_observations = 10000
+
+[[geographies]]
+level = "place"
+state = "06"
+code = "44000"
+name = "Los Angeles city, California"
+[[geographies]]
+level = "place"
+state = "48"
+code = "35000"
+name = "Houston city, Texas"
+
+[[bulk_files]]
+name = "2023 ACS 1-year B01003"
+url = "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b01003.dat"
+format = "acs_table"
+variables = ["B01003_001E"]
+
+[[bulk_files]]
+name = "2023 ACS 1-year B11001"
+url = "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b11001.dat"
+format = "acs_table"
+variables = ["B11001_001E"]
+
+[[bulk_files]]
+name = "2023 ACS 1-year B19013"
+url = "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b19013.dat"
+format = "acs_table"
+variables = ["B19013_001E"]
+
+[[bulk_files]]
+name = "2023 ACS 1-year B19001"
+url = "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b19001.dat"
+format = "acs_table"
+variables = ["B19001_001E"]
+
+[[bulk_files]]
+name = "2023 ACS 1-year B01001"
+url = "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b01001.dat"
+format = "acs_table"
+variables = ["B01001_001E"]
+
+[[bulk_files]]
+name = "2023 ACS 1-year B01002"
+url = "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b01002.dat"
+format = "acs_table"
+variables = ["B01002_001E"]
+
+[[bulk_files]]
+name = "2023 ACS 1-year B15003"
+url = "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b15003.dat"
+format = "acs_table"
+variables = ["B15003_001E", "B15003_022E"]
+
+[[bulk_files]]
+name = "2023 ACS 1-year B25001"
+url = "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b25001.dat"
+format = "acs_table"
+variables = ["B25001_001E"]
+
+[[bulk_files]]
+name = "2023 ACS 1-year B25002"
+url = "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b25002.dat"
+format = "acs_table"
+variables = ["B25002_002E"]
+
+[[bulk_files]]
+name = "2023 ACS 1-year B25003"
+url = "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b25003.dat"
+format = "acs_table"
+variables = ["B25003_002E"]
+
+[[bulk_files]]
+name = "2023 ACS 1-year B25064"
+url = "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b25064.dat"
+format = "acs_table"
+variables = ["B25064_001E"]
+
+[[bulk_files]]
+name = "2023 ACS 1-year B25077"
+url = "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b25077.dat"
+format = "acs_table"
+variables = ["B25077_001E"]
+
+[[bulk_files]]
+name = "2024 ACS 1-year B01003"
+url = "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b01003.dat"
+format = "acs_table"
+variables = ["B01003_001E"]
+
+[[bulk_files]]
+name = "2024 ACS 1-year B11001"
+url = "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b11001.dat"
+format = "acs_table"
+variables = ["B11001_001E"]
+
+[[bulk_files]]
+name = "2024 ACS 1-year B19013"
+url = "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b19013.dat"
+format = "acs_table"
+variables = ["B19013_001E"]
+
+[[bulk_files]]
+name = "2024 ACS 1-year B19001"
+url = "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b19001.dat"
+format = "acs_table"
+variables = ["B19001_001E"]
+
+[[bulk_files]]
+name = "2024 ACS 1-year B01001"
+url = "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b01001.dat"
+format = "acs_table"
+variables = ["B01001_001E"]
+
+[[bulk_files]]
+name = "2024 ACS 1-year B01002"
+url = "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b01002.dat"
+format = "acs_table"
+variables = ["B01002_001E"]
+
+[[bulk_files]]
+name = "2024 ACS 1-year B15003"
+url = "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b15003.dat"
+format = "acs_table"
+variables = ["B15003_001E", "B15003_022E"]
+
+[[bulk_files]]
+name = "2024 ACS 1-year B25001"
+url = "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25001.dat"
+format = "acs_table"
+variables = ["B25001_001E"]
+
+[[bulk_files]]
+name = "2024 ACS 1-year B25002"
+url = "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25002.dat"
+format = "acs_table"
+variables = ["B25002_002E"]
+
+[[bulk_files]]
+name = "2024 ACS 1-year B25003"
+url = "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25003.dat"
+format = "acs_table"
+variables = ["B25003_002E"]
+
+[[bulk_files]]
+name = "2024 ACS 1-year B25064"
+url = "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25064.dat"
+format = "acs_table"
+variables = ["B25064_001E"]
+
+[[bulk_files]]
+name = "2024 ACS 1-year B25077"
+url = "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25077.dat"
+format = "acs_table"
+variables = ["B25077_001E"]
