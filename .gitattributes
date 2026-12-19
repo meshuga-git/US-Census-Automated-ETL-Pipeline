@@ -1,0 +1,12 @@
+* text=auto
+*.py text eol=lf
+*.sh text eol=lf
+*.bat text eol=crlf
+*.toml text eol=lf
+examples/official/* -text
+src/census_etl/resources/official/* -text
+examples/processed/** -text
+*.bin -text
+*.parquet -text
+*.duckdb -text
+*.ps1 text eol=crlf

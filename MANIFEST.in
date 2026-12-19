@@ -1,0 +1,11 @@
+include README.md DESIGN.md config.toml requirements-dev.txt requirements-runtime.txt .gitignore .gitattributes
+include *.bat *.sh
+recursive-include src/census_etl *.py
+recursive-include src/census_etl/resources *.json *.dat *.txt
+recursive-include docs *.md *.json *.xml
+recursive-include examples *.toml *.md *.json *.dat *.txt *.csv *.parquet *.duckdb *.bin *.jsonl
+recursive-include scripts *.py
+recursive-include tests *.py
+recursive-include .github *.yml
+recursive-include sql *.sql
+recursive-include deployment *.py *.sh *.ps1

@@ -1,0 +1,43 @@
+# CensusETL M3 configuration. Use quoted FIPS codes to preserve zeroes.
+schema_version = 1
+
+[project]
+name = "municipal-census"
+output_dir = "output"
+
+[api]
+# Set this environment variable or use the local interactive menu.
+key_env = "CENSUS_API_KEY"
+timeout_seconds = 30
+max_attempts = 3
+backoff_seconds = 1
+max_response_bytes = 67108864
+
+[acquisition]
+max_data_requests = 1000
+allow_empty = false
+
+[[datasets]]
+dataset = "acs/acs5"
+# This is the release end year: 2023 means the 2019-2023 period.
+# Also supported: years = "latest", years = "all", or [2021, 2022, 2023].
+years = [2023]
+variables = ["B01003_001E", "B11001_001E", "B19013_001E", "B19001_001E",
+             "B01001_001E", "B01002_001E", "B15003_001E", "B15003_022E",
+             "B25001_001E", "B25002_002E", "B25003_002E", "B25064_001E",
+             "B25077_001E"]
+include_moe = true
+include_annotations = true
+# To acquire complete tables, replace variables with groups = ["B01001"].
+
+[[geographies]]
+level = "place"
+state = "48"
+code = "35000"
+name = "Houston"
+
+[[geographies]]
+level = "place"
+state = "06"
+code = "44000"
+name = "Los Angeles"

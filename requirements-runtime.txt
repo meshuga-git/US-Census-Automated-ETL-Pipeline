@@ -1,0 +1,6 @@
+# Runtime wheels tested on Python 3.11.18. The compatibility runtime supports
+# CPUs without the instruction set required by Polars' default runtime.
+duckdb==2.0.1
+polars[rtcompat]==2.2.0
+polars-runtime-32==2.2.0
+polars-runtime-compat==2.2.0
