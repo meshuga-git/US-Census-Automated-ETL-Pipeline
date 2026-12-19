@@ -1,0 +1,63 @@
+{
+  "files": [
+    {
+      "filename": "acs2024-acs5-B01003-group.json",
+      "source_url": "https://api.census.gov/data/2024/acs/acs5/groups/B01003.json",
+      "retrieved_at_utc": "2026-12-19T08:26:10.336092+00:00",
+      "sha256": "f692fa121bf007948893c312945d86abc83c6bae6420540ccf4c66891467b904",
+      "byte_count": 199994,
+      "response_headers": {
+        "content-type": "application/json;charset=utf-8"
+      },
+      "content_status": "original official response; not synthetic"
+    },
+    {
+      "filename": "acsdt1y2024-b01003.dat",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b01003.dat",
+      "retrieved_at_utc": "2026-12-19T08:26:13.815842+00:00",
+      "sha256": "3f04d8c2ad77dab54085f014b795c33c19463eede4539e110247bb329d1025fd",
+      "byte_count": 240811,
+      "response_headers": {
+        "last-modified": "Thu, 11 Sep 2025 13:00:31 GMT"
+      },
+      "content_status": "original official response; not synthetic"
+    },
+    {
+      "filename": "acs2009-acs5-B15002-group.json",
+      "source_url": "https://api.census.gov/data/2009/acs/acs5/groups/B15002.json",
+      "retrieved_at_utc": "2026-12-19T08:34:30.775437+00:00",
+      "sha256": "4e1b09953a54e8638239ced17bafd394a67355b81916face85c6102780110761",
+      "byte_count": 86934,
+      "response_headers": {
+        "content-type": "application/json;charset=utf-8"
+      },
+      "content_status": "original official response; not synthetic"
+    },
+    {
+      "filename": "acs2024-acs1-B01003-group.json",
+      "source_url": "https://api.census.gov/data/2024/acs/acs1/groups/B01003.json",
+      "retrieved_at_utc": "2026-12-19T09:07:23.360670+00:00",
+      "sha256": "449a974513cccc0141454d9e57ff56f7acc25c8b7168ce6fe6cb7cc08154e1eb",
+      "byte_count": 236432,
+      "response_headers": {
+        "date": "Sat, 19 Dec 2026 09:07:23 GMT",
+        "content-type": "application/json;charset=utf-8"
+      },
+      "content_status": "original official response; not synthetic"
+    },
+    {
+      "filename": "Geos20241YR.txt",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/documentation/Geos20241YR.txt",
+      "retrieved_at_utc": "2026-12-19T09:07:23.979267+00:00",
+      "sha256": "2155acb3c81672eee9b0bd971cca60cd77d8b66222b34973928f57c087ea4afe",
+      "byte_count": 1065169,
+      "response_headers": {
+        "date": "Sat, 19 Dec 2026 09:07:23 GMT",
+        "content-type": "text/plain",
+        "content-length": "1065169",
+        "last-modified": "Thu, 04 Sep 2025 11:47:38 GMT"
+      },
+      "content_status": "original official response; not synthetic"
+    }
+  ]
+}
