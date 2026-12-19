@@ -1,0 +1,33 @@
+name: Test CensusETL
+# This matrix is configured for client use. It was not executed in a hosted
+# repository during delivery; local evidence is documented in VERIFICATION.md.
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        python: ['3.11']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install -r requirements-dev.txt
+      - run: python -m pytest -q
+      - run: python -m ruff check .
+      - run: python -m ruff format --check .
+      - run: python scripts/setup.py
+      - name: Check installed M3 acceptance
+        shell: bash
+        run: |
+          if [ "$RUNNER_OS" = "Windows" ]; then
+            environment_python=".venv/Scripts/python.exe"
+          else
+            environment_python=".venv/bin/python"
+          fi
+          "$environment_python" -m census_etl accept --output output/ci-acceptance
+          "$environment_python" -m census_etl audit --output examples/processed
