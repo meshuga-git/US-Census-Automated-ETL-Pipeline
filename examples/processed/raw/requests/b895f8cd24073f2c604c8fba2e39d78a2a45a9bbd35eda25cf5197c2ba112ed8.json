@@ -1,0 +1,26 @@
+{
+  "attempts": 1,
+  "byte_count": 236968,
+  "context": {
+    "dataset": "acs/acs1",
+    "evidence_type": "live",
+    "group": "B19013",
+    "release_year": 2024,
+    "source_mode": "network"
+  },
+  "event_id": "f25df86ecc3549dba21d1251cb2369c4",
+  "fetched_at": "2026-12-19T09:12:32.422845+00:00",
+  "kind": "variable_metadata",
+  "object_path": "raw/objects/9d/9d9a194bd32e613f3b4c1f5a7b8d43d7c08b65c13278e91537ec8ac7538facb3.bin",
+  "previous_sha256": null,
+  "request_id": "b895f8cd24073f2c604c8fba2e39d78a2a45a9bbd35eda25cf5197c2ba112ed8",
+  "response_headers": {
+    "content-type": "application/json;charset=utf-8",
+    "date": "Sat, 19 Dec 2026 09:12:32 GMT"
+  },
+  "revision": 1,
+  "schema_version": 1,
+  "sha256": "9d9a194bd32e613f3b4c1f5a7b8d43d7c08b65c13278e91537ec8ac7538facb3",
+  "source_url": "https://api.census.gov/data/2024/acs/acs1/groups/B19013.json",
+  "status": 200
+}

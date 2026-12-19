@@ -1,0 +1,27 @@
+{
+  "attempts": 1,
+  "byte_count": 1065169,
+  "context": {
+    "dataset": "acs/acs1",
+    "evidence_type": "live",
+    "release_year": 2024,
+    "source_mode": "network"
+  },
+  "event_id": "0b3ca117a90c4308beec78c236e1cfbc",
+  "fetched_at": "2026-12-19T09:12:24.687089+00:00",
+  "kind": "bulk_geography_metadata",
+  "object_path": "raw/objects/21/2155acb3c81672eee9b0bd971cca60cd77d8b66222b34973928f57c087ea4afe.bin",
+  "previous_sha256": null,
+  "request_id": "9a35bb1c542deb6d2a6837509cf0019d0e0693008f48572bd1a9163ab29303b1",
+  "response_headers": {
+    "content-length": "1065169",
+    "content-type": "text/plain",
+    "date": "Sat, 19 Dec 2026 09:12:24 GMT",
+    "last-modified": "Thu, 04 Sep 2025 11:47:38 GMT"
+  },
+  "revision": 1,
+  "schema_version": 1,
+  "sha256": "2155acb3c81672eee9b0bd971cca60cd77d8b66222b34973928f57c087ea4afe",
+  "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/documentation/Geos20241YR.txt",
+  "status": 200
+}

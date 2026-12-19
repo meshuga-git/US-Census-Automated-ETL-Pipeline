@@ -1,0 +1,34 @@
+{
+  "attempts": 1,
+  "byte_count": 224344,
+  "context": {
+    "dataset": "acs/acs1",
+    "evidence_type": "live",
+    "format": "acs_table",
+    "geography_labels_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/documentation/Geos20241YR.txt",
+    "name": "2024 ACS 1-year B19013",
+    "release_year": 2024,
+    "reporting_period": "",
+    "source_mode": "network",
+    "table": "B19013",
+    "variables": [
+      "B19013_001E"
+    ]
+  },
+  "event_id": "b92e8af28bb64902a64c8d6110f8a66b",
+  "fetched_at": "2026-12-19T09:13:10.660162+00:00",
+  "kind": "bulk",
+  "object_path": "raw/objects/f7/f78748dc0221551890494e08d8239d7aecbfff9777e96a18d24f5df6a570cd86.bin",
+  "previous_sha256": null,
+  "request_id": "e755266b6da57a31268d65c1b9d33e55f3430d7d85a50f05e2c3193abf131d1b",
+  "response_headers": {
+    "content-length": "224344",
+    "date": "Sat, 19 Dec 2026 09:13:10 GMT",
+    "last-modified": "Thu, 11 Sep 2025 13:00:33 GMT"
+  },
+  "revision": 1,
+  "schema_version": 1,
+  "sha256": "f78748dc0221551890494e08d8239d7aecbfff9777e96a18d24f5df6a570cd86",
+  "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b19013.dat",
+  "status": 200
+}
